@@ -286,9 +286,9 @@ Durante il taglio il raggio laser può riflettersi dalla superficie del letto (g
 1. [Letto ad altezza variabile](#letto-ad-altezza-variabile)
 2. [Fori nel fondo del telaio della K40](#fori-nel-fondo-del-telaio-della-k40)
 3. [Rotelle](#rotelle)
-4. [Amperometro(#amperometro)
+4. [Amperometro](#amperometro)
 5. [Fumo e air assist](#fumo-e-aria-assist)
-6. [Telecamera](#telecamera)
+6. [Fotocamera](#Fotocamera)
 
 ## Letto ad altezza variabile
 C'è chi come come @Sophist-UK (curatore della Wiki in inglese) con ingegno e un po' di pazienza si è attrezzato per realizzare un letto ad altezza variabile e chi si rivolge a soluzioni pronte o a progetti sviluppati da altri
@@ -298,9 +298,10 @@ Le alternative sono la griglia, nido d'ape o a coltelli (più barre verticali te
 ## Fori nel fondo del telaio della K40
 Sul fondo delle macchine K40 e non solo c'è un foro, una apertura più o meno grande. Questa apertura permette o può permettere al fascio laser di passare oltre la macchina e colpire la superfice del piano di appoggio, danneggiando la superfice o costituendo un potenziale pericolo. Si consiglia di tappare o comunque interrompere il passaggio del fascio laser pur mantenendo un certo passaggio d'aria, se necessario alla ventilazione (si rammenti i consigli sulla ventilazione ed estrazione dei fumi)
 
+## Rotelle
 Alcune macchine della famiglia K40 sono dotata di rotelle, si consiglia di sostituirle con piedini per mobili M10 recuperabili presso un ferramenta o uno dei tanti centro 'fai da te'.
 
-### Amperometro
+## Amperometro
 Quasi tutte le macchine laser hanno un milliamperometro analogico. Se non ce non presente, non sarebbe male provvedere all'istallazione (anche digitale).
 
 ![immagine](https://user-images.githubusercontent.com/3001893/120121608-47e23c80-c19c-11eb-87b9-186417b41e02.png)
