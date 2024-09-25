@@ -1,0 +1,60 @@
+È possibile eseguire MeerK40t sia da un eseguibile autonomo (per Windows a 32 o 64 bit, MacOS, OSX, Linux, Raspberry Pi a 32 o 64 bit) sia dal codice sorgente Python (forse su altre piattaforme, se i driver sono disponibili).
+
+La maggior parte delle persone tende a eseguire da un eseguibile autonomo, se ne esiste uno per la propria piattaforma.
+
+Una volta letta e digerita questa pagina, il passo successivo dell'esercitazione per principianti consiste nel comprendere le basi della masterizzazione laser.
+
+Se non avete già letto le questioni di sicurezza elencate nella sezione Sicurezza e controllato le questioni relative alla sicurezza dell'hardware elencate nelle pagine dedicate alla preparazione dell'hardware del K40, vi consigliamo di tornare indietro e leggerle.
+
+Per tornare all'indice dei principianti, fare clic qui.
+
+Contenuti
+Quale versione utilizzare
+Binari precompilati
+Esecuzione da sorgente Python
+Quale versione utilizzare
+Al momento dell'ultimo aggiornamento di questo paragrafo, c'erano due rami di MeerK40t in fase di rilascio:
+
+0.6.x - la versione precedente di MeerK40t
+0.7.x - l'ultima versione di produzione
+0.7.x.by - una versione beta di una nuova versione di produzione con piccoli miglioramenti
+0.8.0.bx - una prima versione della prossima iterazione principale, non adatta alla produzione.
+Gli utenti che non sono esperti di MeerK40t, o che eseguono masterizzazioni di produzione in cui vogliono ridurre al minimo i guasti legati al software, dovrebbero utilizzare la versione stabile 0.7.x di MeerK40t.
+
+Binari precompilati
+I binari precompilati sono disponibili all'indirizzo https://github.com/meerk40t/meerk40t/releases.
+
+Nella maggior parte dei casi, dovrebbe essere semplice scaricare i binari e installarli utilizzando le normali funzioni del sistema operativo.
+
+Sono disponibili istruzioni dettagliate per i seguenti sistemi operativi:
+
+ARM: Linux: Raspberry Pi
+Intel: Linux: Mint
+Intel: Linux: Ubuntu
+Intel: Linux: Ubuntu 18.04.03
+Intel: Mac OSX
+Intel: Windows
+TODO: come si può vedere, ci sono alcune duplicazioni. Se siete disposti a dare una mano e potete testare queste istruzioni, qualsiasi eliminazione sarebbe utile.
+
+Note:
+
+I binari precompilati non dispongono di traduzioni per altri locali/lingue molto efficaci. Tuttavia, al momento non sono disponibili traduzioni complete, quindi questo potrebbe non essere un problema. Ma se si vuole contribuire lavorando sulle traduzioni, la situazione potrebbe cambiare.
+Esecuzione dal sorgente Python
+Gli eseguibili preconfezionati di cui sopra consistono in un interprete Python combinato, in qualsiasi pacchetto Python correlato e in un'istantanea del codice sorgente di MeerK40t.
+
+Un'alternativa all'installazione e all'esecuzione di un eseguibile è quella di installare separatamente Python, i pacchetti Python correlati e una copia (snapshot o clone Git) del codice sorgente di MeerK40t.
+
+Perché farlo?
+
+Non è disponibile un eseguibile per l'architettura hardware e il sistema operativo in uso, ma sono disponibili una versione di Python e tutti i pacchetti Python necessari.
+Si vuole contribuire allo sviluppo di MeerK40t stesso o di un plugin.
+Ciò richiede una certa conoscenza tecnica di Python e sarà più difficile da supportare rispetto a un eseguibile confezionato.
+
+Seguire le istruzioni di installazione dettagliate per l'esecuzione da sorgente Python.
+
+Pagina successiva
+Dopo aver installato MeerK40t, il passo successivo del Tutorial per principianti consiste nel comprendere le basi della masterizzazione laser.
+
+Se non avete già letto le questioni di sicurezza elencate nella sezione Sicurezza e controllato le questioni relative alla sicurezza dell'hardware elencate nelle pagine dedicate alla preparazione dell'hardware del K40, vi consigliamo di tornare indietro e leggerle.
+
+Per tornare all'indice dei principianti, fare clic qui.
