@@ -2,39 +2,42 @@
 
 La maggior parte delle persone tende a eseguire da un eseguibile autonomo, se ne esiste uno per la propria piattaforma.
 
-Una volta letta e digerita questa pagina, il passo successivo dell'esercitazione per principianti consiste nel comprendere le basi della masterizzazione laser.
+Una volta letta e assimilata questa pagina, il passo successivo nella formazione per principianti consiste nel [comprendere le basi della masterizzazione laser](./Principianti:-4.-Nozioni-base-sulle-lavorazioni-laser).
 
-Se non avete già letto le questioni di sicurezza elencate nella sezione Sicurezza e controllato le questioni relative alla sicurezza dell'hardware elencate nelle pagine dedicate alla preparazione dell'hardware del K40, vi consigliamo di tornare indietro e leggerle.
+Se non avete già letto le questioni di sicurezza elencate nella sezione [La sicurezza è importante](./Principianti:-1.-Questioni-di-Sicurezza) e controllato le questioni relative alla sicurezza dell'hardware elencate nelle pagine dedicate alla [Preparazione dell'hardware del K40 e non solo](./Principianti:-2.-Preparazione-Hw-K40-e-non-solo), vi consigliamo di tornare indietro e leggerle.
 
-Per tornare all'indice dei principianti, fare clic qui.
+Per tornare all'indice dei principianti, fare clic [qui](./Principianti:-0.-Index).
 
-Contenuti
-Quale versione utilizzare
-Binari precompilati
-Esecuzione da sorgente Python
-Quale versione utilizzare
-Al momento dell'ultimo aggiornamento di questo paragrafo, c'erano due rami di MeerK40t in fase di rilascio:
+## Contenuti
+* [Quale versione utilizzare](quale-versione-utilizzare)
+* [Binari precompilati](binari-precompilati)
+* [Esecuzione da sorgente Python](esecuzione-da-sorgente-Python)
+* [Quale versione utilizzare]([quale-versione-utilizzare)
 
+## Quale versione utilizzare
+Al momento dell'aggiornamento di questo paragrafo, c'erano due rami di MeerK40t in fase di rilascio:
 0.6.x - la versione precedente di MeerK40t
 0.7.x - l'ultima versione di produzione
 0.7.x.by - una versione beta di una nuova versione di produzione con piccoli miglioramenti
 0.8.0.bx - una prima versione della prossima iterazione principale, non adatta alla produzione.
-Gli utenti che non sono esperti di MeerK40t, o che eseguono masterizzazioni di produzione in cui vogliono ridurre al minimo i guasti legati al software, dovrebbero utilizzare la versione stabile 0.7.x di MeerK40t.
 
-Binari precompilati
+Gli utenti che non sono esperti di MeerK40t, o che eseguono lavorazioni di "produzione" in cui vogliono ridurre al minimo i guasti legati al software, dovrebbero utilizzare la versione stabile 0.7.x di MeerK40t.
+
+## Binari precompilati
 I binari precompilati sono disponibili all'indirizzo https://github.com/meerk40t/meerk40t/releases.
 
 Nella maggior parte dei casi, dovrebbe essere semplice scaricare i binari e installarli utilizzando le normali funzioni del sistema operativo.
 
 Sono disponibili istruzioni dettagliate per i seguenti sistemi operativi:
 
-ARM: Linux: Raspberry Pi
-Intel: Linux: Mint
-Intel: Linux: Ubuntu
-Intel: Linux: Ubuntu 18.04.03
-Intel: Mac OSX
-Intel: Windows
-TODO: come si può vedere, ci sono alcune duplicazioni. Se siete disposti a dare una mano e potete testare queste istruzioni, qualsiasi eliminazione sarebbe utile.
+* [ARM: Linux: Raspberry Pi](./Istalla:-Raspberry-Pi)
+* [Intel: Linux: Mint]()
+* [Intel: Linux: Ubuntu]()
+* [Intel: Linux: Ubuntu 18.04.03]()
+* [Intel: Mac OSX]()
+* [Intel: Windows]()
+
+Da fare: come si può vedere, ci sono alcune voci duplicate o non coerenti. Se siete disposti a dare una mano e potete testare queste istruzioni, segnalare o provvedere a eliminare le parti duplicate o correggere incongruenze ed errori.
 
 Note:
 
