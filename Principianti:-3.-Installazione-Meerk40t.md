@@ -11,7 +11,7 @@ Per tornare all'indice dei principianti, fare clic [qui](./Principianti:-0.-Inde
 ## Contenuti
 * [Quale versione utilizzare](quale-versione-utilizzare)
 * [Binari precompilati](binari-precompilati)
-* [Esecuzione da sorgente Python](esecuzione-da-sorgente-Python)
+* [Esecuzione dal sorgente Python](esecuzione-dal-sorgente-Python)
 * [Quale versione utilizzare]([quale-versione-utilizzare)
 
 ## Quale versione utilizzare
@@ -31,33 +31,36 @@ Nella maggior parte dei casi, dovrebbe essere semplice scaricare i binari e inst
 Sono disponibili istruzioni dettagliate per i seguenti sistemi operativi:
 
 * [ARM: Linux: Raspberry Pi](./Istalla:-Raspberry-Pi)
-* [Intel: Linux: Mint]()
-* [Intel: Linux: Ubuntu]()
-* [Intel: Linux: Ubuntu 18.04.03]()
-* [Intel: Mac OSX]()
-* [Intel: Windows]()
+* [Intel: Linux: Mint](./Istalla:-Linux-Mint)
+* [Intel: Linux: Ubuntu](./Istalla:-Linux-Ubunt)
+* [Intel: Linux: Ubuntu 18.04.03](./Istalla:-Linux-Ubuntu-18.04.03)
+* [Intel: Mac OSX](./Istalla:-Mac-OSX)
+* [Intel: Windows](./Istalla:-Windows)
 
-Da fare: come si può vedere, ci sono alcune voci duplicate o non coerenti. Se siete disposti a dare una mano e potete testare queste istruzioni, segnalare o provvedere a eliminare le parti duplicate o correggere incongruenze ed errori.
+Da fare: come si può vedere, ci sono alcune voci duplicate o non coerenti. Se siete disposti a dare una mano e potete testare queste istruzioni, segnalare o provvedere a eliminare le parti duplicate o correggere incongruenze ed errori. Ogni aiuto è gradito
 
-Note:
+## Note:
+I binari precompilati non dispongono di traduzioni complete e/o per tutte le lingue. Sebbene, questo potrebbe non essere un problema, potete fornire il vostro contributo alla [traduzione](./Tech:-Foreign-Language-Translations), in tal modo la situazione potrebbe cambiare.
 
-I binari precompilati non dispongono di traduzioni per altri locali/lingue molto efficaci. Tuttavia, al momento non sono disponibili traduzioni complete, quindi questo potrebbe non essere un problema. Ma se si vuole contribuire lavorando sulle traduzioni, la situazione potrebbe cambiare.
-Esecuzione dal sorgente Python
-Gli eseguibili preconfezionati di cui sopra consistono in un interprete Python combinato, in qualsiasi pacchetto Python correlato e in un'istantanea del codice sorgente di MeerK40t.
+## Esecuzione dal sorgente Python
+Gli eseguibili preconfezionati di cui sopra consistono di interprete Python compilato, in qualsiasi pacchetto Python compilato e in un'istantanea del codice sorgente di MeerK40t.
 
 Un'alternativa all'installazione e all'esecuzione di un eseguibile è quella di installare separatamente Python, i pacchetti Python correlati e una copia (snapshot o clone Git) del codice sorgente di MeerK40t.
 
-Perché farlo?
+## Perché farlo?
 
-Non è disponibile un eseguibile per l'architettura hardware e il sistema operativo in uso, ma sono disponibili una versione di Python e tutti i pacchetti Python necessari.
-Si vuole contribuire allo sviluppo di MeerK40t stesso o di un plugin.
+* Non è disponibile un eseguibile per l'architettura hardware e il sistema operativo in uso, ma sono disponibili una versione di Python e tutti i pacchetti Python necessari.
+* Si vuole contribuire allo sviluppo di MeerK40t stesso o di un plugin.
 Ciò richiede una certa conoscenza tecnica di Python e sarà più difficile da supportare rispetto a un eseguibile confezionato.
 
 Seguire le istruzioni di installazione dettagliate per l'esecuzione da sorgente Python.
 
-Pagina successiva
-Dopo aver installato MeerK40t, il passo successivo del Tutorial per principianti consiste nel comprendere le basi della masterizzazione laser.
+## Pagina successiva
+Dopo aver installato MeerK40t, il passo successivo nella formazione per principianti consiste nel [comprendere le basi della masterizzazione laser](./Principianti:-4.-Nozioni-base-sulle-lavorazioni-laser)
 
-Se non avete già letto le questioni di sicurezza elencate nella sezione Sicurezza e controllato le questioni relative alla sicurezza dell'hardware elencate nelle pagine dedicate alla preparazione dell'hardware del K40, vi consigliamo di tornare indietro e leggerle.
 
-Per tornare all'indice dei principianti, fare clic qui.
+Per tornare all'indice dei principianti, fare clic [qui](./Principianti:-0.-Index).
+
+---
+### Autori
+Il team di MeerK40t è grato per l'aiuto di @Sophist-UK nella creazione di questa pagina. Se **tu** pensi che possa essere migliorata ulteriormente, sentiti libero di modificare la pagina e di aggiungere il tuo userid a questo elenco. 😃
