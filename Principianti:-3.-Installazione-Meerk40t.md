@@ -9,9 +9,9 @@ Se non avete già letto le questioni di sicurezza elencate nella sezione [la sic
 Per tornare all'[indice dei principianti](./Principianti:-0.-Index), fare clic [qui](./Principianti:-0.-Index).
 
 ## Contenuti
-* [Quale versione utilizzare](quale-versione-utilizzare)
-* [Binari precompilati](binari-precompilati)
-* [Esecuzione dal sorgente Python](esecuzione-dal-sorgente-Python)
+* [Quale versione utilizzare](#quale-versione-utilizzare)
+* [Binari precompilati](#binari-precompilati)
+* [Esecuzione dal sorgente Python](#esecuzione-dal-sorgente-Python)
 
 ## Quale versione utilizzare
 Al momento dell'aggiornamento di questo paragrafo, c'erano due rami di MeerK40t in fase di rilascio:
