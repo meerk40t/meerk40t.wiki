@@ -34,4 +34,10 @@ This internal resolution is kept, so if we scale the image to roughly half the s
 ![step1_transformed_682,66_682,66](https://github.com/user-attachments/assets/6b286620-3d87-4e11-934b-081ff0b645db)
 
 - This credo of "size matters" is also used when we change the dpi value of the picture in the picture property dialog: we keep the size but do change the internal resolution of the associated image, so the above picture with a dpi of 500 will have an internal representation of 1001x1001 pixel.
-(Starting with mk 0.95 you can disable the everactive "Keep size" checkbox and then the internal representation will remein at the original value but the overall image size will change (so a 100 dpi image of 100x100 pixels will still be 100x100 pixels but just 1 third of the size if we change the dpi to 300)
+(Starting with mk 0.95 you can disable the everactive "Keep size" checkbox and then the internal representation will remain at the original value but the overall image size will change (so a 100 dpi image of 100x100 pixels will still be 100x100 pixels internally but just 1 third of the size if we change the dpi to 300).
+
+So what does this mean? Well, if you have a picture that should end up smaller as the "original" picture size (derived from the original image dpi value), then choose a higher resolution than the one the picture claims it had:
+
+![grafik](https://github.com/user-attachments/assets/1ddea717-965b-40e8-b1cb-050b79fc5239)
+
+
