@@ -7,6 +7,7 @@ The kernel scheduler is allows for jobs to be scheduled. It launches a thread in
 
 ### Jobs
 Jobs are either called within a context for add_job() or a module can extend the Job and call schedule() and unschedule().
+They are identified by a unique name, so if you plan to use the same job from several instances of a class then you need to consider whether this is truly reentrant. Example: the update job for images was traditionally using the same job, which made parallel updates of multiple images block each other, and let the program freeze. To assign a seperate job (unique id) to the image instances immediately resolved the issue.
 
 ## Timers
 Timers are user set internal commands that execute repeatedly.
