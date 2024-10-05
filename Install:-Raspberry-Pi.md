@@ -20,3 +20,16 @@ Self contained installations can then be created by adding pyinstaller.
 2. cd meerk40t (if you aren't already in the directory)
 3. pyinstaller --windowed --onefile MeerK40t.py
 The compiled application will be placed in a new directory named dist.
+
+## Running from source headless (tiger12506 - 10/4/2024, Raspberry Pi OS Lite, Bookworm)
+```
+git clone https://github.com/meerk40t/meerk40t
+cd meerk40t
+
+python3 -m venv py311
+. py311/bin/activate
+
+sudo apt install libopenblas libopenjp2-7
+pip install ezdxf
+pip install -r requirements-nogui.txt
+```
