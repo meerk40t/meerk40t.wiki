@@ -46,7 +46,7 @@ Non dimenticatevi di controllare anche il cablaggio all'interno dell'unità di v
 #### Messa a terra
 È **essenziale** che la macchina K40 sia collegata correttamente a terra al fine di scongiurare eventuali folgorazioni accidentali causate dal danneggiamento di fili o da errori di cablaggio che possano mettere in contatto lo chassis metallico alla rete elettrica o alla sezione di alta tensioni del laser. Una cattiva messa a terra può ridurre la durata del laser.
 
-L'utilizzo di macchine K40 in ambienti o paesi in cui tutte le spine sono dotate di una messa a terra adeguata è da considerarsi misura sufficiente. In caso contrario se avete dei dubbi sulla bontà della presa di terra, fate controllare da un elettricista e se necessario installare una palina di terra vicino alla macchina K40 così da connetterla alla presa di terra sul reto dello chassis.
+L'utilizzo di macchine K40 (e macchine laser in genere) in ambienti o paesi in cui tutte le spine sono dotate di una messa a terra adeguata è da considerarsi misura sufficiente. In caso contrario se avete dei dubbi sulla bontà della presa di terra, fate controllare da un elettricista e se necessario installare una palina di terra vicino alla macchina K40 così da connetterla alla presa di terra sul reto dello chassis.
 
 In una simile situazione è molto importante verificare che il collegamento a terra sul retro non sia stato isolato dal resto del telaio con la vernice. Svitatelo, raschiate la vernice intorno al foro e riavvitate la vite di serraggio. Verificare con un ohmmetro che la resistenza tra il telaio e il pin della messa a terra della rete sia di 0,0 ohm.
 
@@ -58,16 +58,17 @@ La tossicità dei fumi di una lavorazione laser dipende dal materiale che si sta
 
 La ventola di aspirazione in dotazione è generalmente inadeguata; inoltre, essendo montata sul retro del laser, crea una pressione positiva nel tubo di scarico che va verso l'esterno e qualsiasi perdita in tale tubo immetterà dei fumi nella stanza dove si sta operando. Si consiglia pertanto l'aggiunta di una seconda ventola all'estremità del tubo di scarico per creare una pressione negativa nel tubo ed evitare questo problema. Usare, poi, del nastro isolante in schiuma per sigillare le varie aperture della macchina e per riempire l'ampio spazio tra la ventola (in dotazione) standard e il telaio, questo consente di migliorare il contenimento ed estrazione dei fumi.
 
-Il tubo di scarico, in plastica in dotazione è generalmente di scarsa qualità e abbastanza inutile. Considerando che uno in alluminio espandibile costa solo pochi euro/dollari, è sicuramente una miglioria fortemente consigliata
+Il tubo di scarico, in plastica in dotazione è generalmente di scarsa qualità e abbastanza inutile. Considerando che uno in alluminio espandibile costa solo pochi euro, è sicuramente una miglioria fortemente consigliata
 
-Il condotto metallico che va dal pannello posteriore all'area del letto è generalmente considerato non ottimale. Si estende oltre il bordo posteriore del sistema di traslazione e può impedire l'inserimento di materiali. Alcuni consigliano di rimuovere completamente questo condotto per migliorare il flusso d'aria. Il maggior volume d'aria movimentato può essere non necessariamente positivo, dato che gran parte l'aria viaggia intorno, ai lati del sistema di traslazione anziché attraverso il letto del laser. Un'alternativa è tagliare questo condotto in modo che non sporga oltre il bordo posteriore del sistema di traslazione.
+Il condotto metallico che va dal pannello posteriore o laterale, a seconda delle macchine, modelli ect al piano di lavoro (letto) non è sempre posizionato o assemblato in modo ottimale. Si coniglia di verificare la presenza di documentazione in rete circa le possibili mogliorie e di apportare le modifiche che si reputano migliori per quella specifica macchina. 
+Un consiglio specifico è difficile già solo per la famiglia K40 a causa delle innumerevoli implementazioni presenti sul mercato, a maggior ragione per le altre macchine supportate da Meerk40t.
 
 ## Raffreddamento
 Il tubo laser delle macchine K40 (e di altri laser a CO2) è raffreddato ad acqua. Il flusso del liquido è **essenziale** per evitare guasti dovuti al surriscaldamento. La completa assenza dell'acqua o l'assenza di un flusso di ricircolo o dell'acqua troppo calda, porta ad danneggiamento o addirittura alla **rottura** del tubo. 
 Se il tubo raggiunge temperature troppo elevate, dapprima c'è un calo delle prestazioni, quindi un danneggiamento permanente del tubo stesso che ne accorcia la vita media e nei casi peggiori la rottura fisica del tubo con fuoriuscita del gas.
 
 La maggior parte dei laser della famiglia K40 (ma anche altri) è dotata di tubi per l'acqua e di una pompa per la circolazione dell'acqua. Solitamente non viene fornito alcun serbatoio o un sistema di raffreddamento specifico. 
-Come dicevamo il tubo **deve essere raffreddato** e per evitare di ridurre in modo significativo la durata del tubo laser, è importante mantenerlo al di sotto dei 25°C durante l'uso.
+Come dicevamo il tubo laser **deve essere raffreddato** e per evitare di ridurre in modo significativo la durata dello stesso, è importante mantenerlo al di sotto dei 25°C durante l'uso.
 _In genere si consiglia una temperatura compresa tra i 15°C e i 20°C_, pertanto, anche se questa avvertenza non riguarda la sicurezza in senso stretto, la creazione di un serbatoio d'acqua e i metodi su come mantenere l'acqua all'interno del serbatoio entro l'intervallo di temperatura consigliata sono una parte essenziale della messa in funzione della macchina laser.
 
 Come serbatoio si può utilizzare un contenitore di plastica da 50 litri come questo:
