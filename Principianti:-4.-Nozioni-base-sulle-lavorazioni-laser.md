@@ -64,7 +64,7 @@ Allo stesso modo, se rimani sulla spiaggia troppo a lungo ogni giorno, ti scotte
 TODO: Breve video YouTube che mostra incisioni vettoriali su cartone o legno a diverse velocità e diverse potenze.
 
 ## Salute e Sicurezza
-Non ripeteremo qui le informazioni dalle pagine [Problemi di sicurezza](./Principianti:-1.-Problemi di sicurezza) e [preparazione dell'hardware K40](./Principianti:-2.-Preparazione Hw K40 e non solo), ma se non hai ancora letto queste pagine Wiki riguardanti i potenziali rischi per la salute derivanti dal tuo K40, per favore torna indietro e leggile prima di procedere.
+Non ripeteremo qui le informazioni dalle pagine [Problemi di sicurezza](./Principianti:-1.-Problemi-di-sicurezza) e [preparazione dell'hardware K40](./Principianti:-2.-Preparazione-Hw-K40-e-non-solo), ma se non hai ancora letto queste pagine Wiki riguardanti i potenziali rischi per la salute derivanti dal tuo K40, per favore torna indietro e leggile prima di procedere.
 
 ## Materiali che puoi incidere
 * Legno
