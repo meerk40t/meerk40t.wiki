@@ -82,9 +82,9 @@ Non ripeteremo qui le informazioni dalle pagine [Questioni di sicurezza](./Princ
 ### Ardesia
 
 ## Pagina successiva
-Ora che hai familiarità con i tipi di incisioni laser e i tipi di materiali che puoi incidere, il passo successivo del tutorial per principianti è [comprendere l'interfaccia utente](./Principianti:-5.-Comprendere l'interfaccia utente).
+Ora che hai familiarità con i tipi di incisioni laser e i tipi di materiali che puoi incidere, il passo successivo del tutorial per principianti è [comprendere l'interfaccia utente](./Principianti:-5.-Comprendere-interfaccia-utente).
 
-Se non hai già letto le problematiche di sicurezza elencate nella pagina [Preparazione del tuo laser K40](./Principianti:-1.-Preparazione Hw K40 e non solo), o non hai ancora [installato MeerK40t](./Principianti:-2.-Installing-MeerK40t), ti consigliamo di tornare indietro di uno o due passaggi e leggerle. Se vuoi tornare all'[Indice per principianti](./Principianti:-0.-Index) clicca [qui](./Principianti:-0.-Index).
+Se non hai già letto le problematiche di sicurezza elencate nella pagina [Preparazione del tuo laser K40](./Principianti:-1.-Preparazione-Hw-K40-e-non-solo), o non hai ancora [installato MeerK40t](./Principianti:-2.-Installazione-MeerK40t), ti consigliamo di tornare indietro di uno o due passaggi e leggerle. Se vuoi tornare all'[Indice per principianti](./Principianti:-0.-Index) clicca [qui](./Principianti:-0.-Index).
 
 ---
 ### Autori
