@@ -8,7 +8,7 @@
 2. [Preparazione dell'hardware del K40 e non solo](./Principianti:-2.-Preparazione-Hw-K40-e-non-solo)
 3. [Installazione Meerk40t](./Principianti:-3.-Installazione-Meerk40t)
 4. [Nozioni base sulle lavorazioni laser](./Principianti:-4.-Nozioni-base-sulle-lavorazioni-laser)
-5. [Comprensione dell'interfaccia utente](./Principianti:-5.-Comprensione-dellinterfaccia-utente)
+5. [Descrizione dell'interfaccia utente](./Principianti:-5.-Descrizione-dellinterfaccia-utente)
 
 </details>
 
