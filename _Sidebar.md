@@ -4,7 +4,7 @@
 
 ## [Introduzione](./Introduzione:-0.-Index)
 ## [Aiuto ai principianti](./Principianti:-0.-Index)
-1. [La sicurezza è importante](./Principianti:-1.-Questioni-di-Sicurezza) - **Non saltare questo passaggio**
+1. [La sicurezza è importante](./Principianti:-1.-Problemi-di-sicurezza) - **Non saltare questo passaggio**
 2. [Preparazione dell'hardware del K40 e non solo](./Principianti:-2.-Preparazione-Hw-K40-e-non-solo)
 3. [Installazione Meerk40t](./Principianti:-3.-Installazione-Meerk40t)
 4. [Nozioni base sulle lavorazioni laser](./Principianti:-4.-Nozioni-base-sulle-lavorazioni-laser)
