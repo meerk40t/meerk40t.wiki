@@ -1,27 +1,3 @@
-<details id="myDetails">
-  <summary><img src="https://github.com/user-attachments/assets/a5043471-cf65-4650-80e6-7f4afb343923" height="32">Italiano</summary>
-
-  ## [Introduzione](./Introduzione:-0.-Index)
-  ## [Aiuto ai principianti](./Principianti:-0.-Index)
-  1. [Questioni di sicurezza](./Principianti:-1.-Questioni-di-sicurezza) - **Non saltare questo passaggio**
-  2. [Preparazione dell'hardware del K40 e non solo](./Principianti:-2.-Preparazione-Hw-K40-e-non-solo)
-  3. [Installazione Meerk40t](./Principianti:-3.-Installazione-Meerk40t)
-  4. [Nozioni base sulle lavorazioni laser](./Principianti:-4.-Nozioni-base-sulle-lavorazioni-laser)
-  5. [Descrizione dell'interfaccia utente](./Principianti:-5.-Descrizione-dellinterfaccia-utente)
-
-</details>
-
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const detailsElement = document.getElementById('myDetails');
-    // Apre il menu all'avvio
-    detailsElement.open = true;
-  });
-</script>
-
-
-
-
 # [Other languages](./)
 
 <details><summary><img src="https://github.com/user-attachments/assets/a5043471-cf65-4650-80e6-7f4afb343923" height="32">Italiano</summary>
