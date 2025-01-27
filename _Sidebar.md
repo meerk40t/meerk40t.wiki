@@ -1,8 +1,3 @@
-Il codice che hai fornito utilizza elementi `<details>` e `<summary>` HTML per creare un menu espandibile.  Per mantenere il menu aperto fino a quando non viene chiuso esplicitamente con un altro clic, devi utilizzare JavaScript.  Non è possibile ottenere questo comportamento solo con HTML.
-
-Ecco il codice modificato con l'aggiunta di JavaScript:
-
-```html
 <details id="myDetails">
   <summary><img src="https://github.com/user-attachments/assets/a5043471-cf65-4650-80e6-7f4afb343923" height="32">Italiano</summary>
 
@@ -23,17 +18,7 @@ Ecco il codice modificato con l'aggiunta di JavaScript:
     detailsElement.open = true;
   });
 </script>
-```
 
-**Spiegazione delle modifiche:**
-
-* **`id="myDetails"`:**  È stato aggiunto un attributo `id` all'elemento `<details>`. Questo ID è necessario per poter selezionare l'elemento con JavaScript.  Assicurati che questo ID sia unico nella tua pagina.
-
-* **`<script>` tag:**  È stato aggiunto un blocco `<script>` contenente codice JavaScript. Questo codice viene eseguito dopo che il DOM (Document Object Model) è stato completamente caricato.
-
-* **`document.addEventListener('DOMContentLoaded', ...)`:** Questo assicura che lo script venga eseguito solo dopo che la pagina è stata completamente caricata e il codice può accedere all'elemento `details`.
-
-* **`detailsElement.open = true;`:** Questa riga imposta la proprietà `open` dell'elemento `<details>` a `true`, aprendolo.
 
 
 
