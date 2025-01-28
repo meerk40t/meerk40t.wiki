@@ -4,8 +4,8 @@ Lo scopo di questa pagina Wiki è di far familiarizzare l'utente con l'interfacc
 
 ## Contenuto
 [Introduzione](#introduzione)
-Menu
-Pannelli e Finestre
+[Menu](#menu)
+[Pannelli e Finestre](#Pannelli-e-Finestre)
 
 ### Introduzione
 Quando avvii MeerK40t per la prima volta, dovrebbe apparire più o meno così:
