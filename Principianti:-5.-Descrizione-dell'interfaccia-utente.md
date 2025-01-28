@@ -3,9 +3,9 @@ AVVERTENZA: Questa pagina è attualmente in fase di sviluppo.
 Lo scopo di questa pagina Wiki è di far familiarizzare l'utente con l'interfaccia grafica utente (GUI) di MeerK40t. Se stai leggendo questa pagina, diamo per scontato che tu abbia letto le precedenti pagine wiki per principianti e quindi che tu abbia familiarità con le problematiche di sicurezza e fatto i controlli necessari. Ora è il momento di passare ad imparare ad utilizzare MeerK40t. Se non hai letto le pagine precedenti, ti consigliamo di tornare all'[Indice per principianti](./Principianti:-0.-Index) e leggerle prima di tornare a leggere questa pagina.
 
 ## Contenuto
-[Introduzione](#introduzione)
-[Menu](#menu)
-[Pannelli e Finestre](#Pannelli-e-Finestre)
+* [Introduzione](#introduzione)
+* [Menu](#menu)
+* [Pannelli e Finestre](#Pannelli-e-delle-finestre)
 
 ### Introduzione
 Quando avvii MeerK40t per la prima volta, dovrebbe apparire più o meno così:
@@ -14,23 +14,22 @@ Quando avvii MeerK40t per la prima volta, dovrebbe apparire più o meno così:
 
 Questa schermata è stata scattata su Windows, ma dovrebbe apparire abbastanza simile su altri sistemi operativi. Il layout è composto dai seguenti elementi:
 
-1.  _Barra dei menu_ - con i menu File, Visualizza, Pannello, Strumenti, Aiuto e Lingue.
-2.  _Barra multifunzione_ - con pulsanti per accedere a tutte le principali funzioni di MeerK40t.
-3. _Barre dei pannelli superiore, sinistro, destro e inferiore_ - queste possono essere configurate per mostrare una varietà di pannelli diversi che possono fornire sia il controllo della macchina laser sia informazioni su ciò che MeerK40t sta facendo. I pannelli possono essere 'bloccati' o non, la maggior parte di essi sono disponibili anche come finestre. La differenza chiave tra pannelli e finestre è (secondo l'autore) che i pannelli dovrebbero essere utilizzati per visualizzare controlli o informazioni che si desidera avere sempre disponibili, e le finestre per controlli o informazioni che si desidera vedere occasionalmente. Il numero di pannelli che vorrai visualizzare dipenderà probabilmente dalle dimensioni/risoluzione del tuo display e dalle tue preferenze.
-4. _La "scena"_, ovvero una rappresentazione del piano di lavoro del laser.
-5. _La barra di stato_.
+1. [Barra dei menu](#menu) - con i menu File, Visualizza, Pannello, Strumenti, Aiuto e Lingue.
+2. [Barra multifunzione](#barra-multifunzione) - con pulsanti per accedere a tutte le principali funzioni di MeerK40t.
+3. [Barre dei pannelli superiore, sinistro, destro e inferiore](#Barre-dei-pannelli) - queste possono essere configurate per mostrare una varietà di pannelli diversi che possono fornire sia il controllo della macchina laser sia informazioni su ciò che MeerK40t sta facendo. I pannelli possono essere 'bloccati' o non, la maggior parte di essi sono disponibili anche come finestre. La differenza chiave tra pannelli e finestre è (secondo l'autore) che i pannelli dovrebbero essere utilizzati per visualizzare controlli o informazioni che si desidera avere sempre disponibili, e le finestre per controlli o informazioni che si desidera vedere occasionalmente. Il numero di pannelli che vorrai visualizzare dipenderà probabilmente dalle dimensioni/risoluzione del tuo display e dalle tue preferenze.
+4. [La "scena"](#la-scena), ovvero una rappresentazione del piano di lavoro del laser.
+5. [La barra di stato](#La-barra-di-stato).
 
 ### Menu
 La barra dei menu contiene i seguenti menu:
 
-* **File:** Carica e salva file, esci da MeerK40t.
-* **Modifica:** Copia, incolla, taglia, seleziona, annulla, ripeti, trova e sostituisci.
-
-* **Vista:** Controlla cosa viene mostrato nella "scena".
-* **Pannelli:** Controlla quali pannelli vengono mostrati come standard, sblocca i pannelli in modo da poterli spostare.
-* **Strumenti:** Apre le finestre.
-* **Aiuto:** Accedi a vari siti web di aiuto e supporto.
-* **Lingue:** Imposta la lingua in cui si desidera visualizzare l'interfaccia di MeerK40t.
+* [File:](#File-Menu) Carica e salva file, esci da MeerK40t.
+* [Modifica:](#File-Modifica) Copia, incolla, taglia, seleziona, annulla, ripeti, trova e sostituisci.
+* [Vista:](#Vista-Menu) Controlla cosa viene mostrato nella "scena".
+* [Pannelli:](#Pannelli-Menu) Controlla quali pannelli vengono mostrati come standard, sblocca i pannelli in modo da poterli spostare.
+* [Strumenti:](#Strumenti-Menu) Apre le finestre.
+* [Aiuto:](#Aiuto-Menu) Accedi a vari siti web di aiuto e supporto.
+* [Lingue:](#Lingue-Menu) Imposta la lingua in cui si desidera visualizzare l'interfaccia di MeerK40t.
 
 #### Menu File
 ![image](https://user-images.githubusercontent.com/3001893/127753386-5306bcd9-32ec-40d6-b646-5b275c0433f2.png)
@@ -81,7 +80,17 @@ I seguenti formati di file sono supportati per il salvataggio:
 
 Il menu Vista controlla essenzialmente ciò che viene mostrato nel piano di lavoro e l'aspetto dell'intera finestra di Meerk40t
 * **Zoom:** Ingrandisci, rimpicciolisci o ridimensiona la scena in base allo spazio disponibile.
-* **Mostra o nascondi:** La griglia, l'immagine di sfondo (se impostata), le guide di misurazione nella parte superiore e sinistra della scena, diversi tipi di grafica SVG - Percorsi, Immagini, Testo, Riempimenti, Tratti, larghezze di tratto ridimensionate, animazione di esecuzione - Laserpath (linee blu cumulative che mostrano il percorso della testa laser), Reticolo (piccolo cerchio rosso che mostra la posizione corrente della testa laser), Selezione - nascondi la casella di selezione quando gli oggetti sono selezionati, Icone/Albero, Caching/Aggiornamento/Animazione immagini, Inverti - immagine negativa della scena, Capovolgi XY - capovolgi gli angoli in alto a sinistra e in basso a destra dello schermo - effettivamente capovolto.
+* **Mostra o nascondi:** 
+  * **La griglia,** 
+  * **l'immagine di sfondo (se impostata),** 
+  * **le guide di misurazione nella parte superiore e sinistra della scena,** 
+  * **diversi tipi di grafica SVG - Percorsi, Immagini, Testo, Riempimenti, Tratti,** 
+  * **larghezze di tratto ridimensionate,** 
+  * **animazione di esecuzione - Laserpath (linee blu cumulative che mostrano il percorso della testa laser), Reticolo (piccolo cerchio rosso che mostra la posizione corrente della testa laser),** 
+  * **Selezione - nascondi la casella di selezione quando gli oggetti sono selezionati,** 
+  * **Icone/Albero, Caching/Aggiornamento/Animazione immagini,** 
+  * **Inverti - immagine negativa della scena,** 
+  * **Capovolgi XY - capovolgi gli angoli in alto a sinistra e in basso a destra dello schermo - effettivamente capovolto.** 
 
 #### Menu Pannelli/Strumenti e Barra multifunzione
 ![image](https://user-images.githubusercontent.com/3001893/127766719-ae6a6a57-57e4-4f5b-ab09-f3a67ec09aa8.png) & ![image](https://user-images.githubusercontent.com/3001893/127766818-71c47047-9592-40f1-a9db-9e790b60b52d.png)
@@ -105,7 +114,7 @@ L'elenco dei Pannelli e delle Finestre è il seguente:
 | Console | x | x | x | USB | x | x |  |
 
 
-Ciascuna delle funzioni di cui sopra è rappresentata e brevemente descritta nelle sezioni Funzioni di seguito, con l'intento di fornire solo le informazioni sufficienti per iniziare. I dettagli completi ed esaustivi sono forniti (o saranno forniti una volta scritti) in una pagina del Manuale dettagliato.
+Ciascuna delle funzioni di cui sopra è rappresentata e brevemente descritta nelle sezioni [Funzioni](#Funzioni) di seguito, con l'intento di fornire solo le informazioni sufficienti per iniziare. I dettagli completi ed esaustivi sono forniti (o saranno forniti una volta scritti) in una pagina del Manuale dettagliato.
 
 Ho un display di dimensioni ragionevoli - quindi questo è il layout che utilizzo...
 ![image](https://user-images.githubusercontent.com/3001893/128029043-ff8d2ebe-b79f-4c4b-b5a4-8b5308875756.png)
@@ -113,7 +122,7 @@ Ho un display di dimensioni ragionevoli - quindi questo è il layout che utilizz
 #### Menu Aiuto
 ![image](https://user-images.githubusercontent.com/3001893/127768528-49451473-472b-4ba5-8151-8c427af0ca1a.png)
 
-Il menu Aiuto fornisce principalmente collegamenti a browser a una varietà di risorse web diverse che possono fornire aiuto o dove è possibile porre domande relative a MeerK40t. La mia esperienza (come utente) è stata che lo sviluppatore di MeerK40t (@Taterize) e altri utenti di vecchia data di MeerK40t (di cui io (@Sophist-UK) non sono uno) sono entrambi estremamente competenti (non solo sul software MeerK40t, ma anche sul controller K40) e molto disponibili - e che qualsiasi bug segnalato viene preso sul serio e risolto rapidamente.
+Il menu Aiuto fornisce principalmente collegamenti a browser a una varietà di risorse web diverse che possono fornire aiuto o dove è possibile porre domande relative a MeerK40t. La mia esperienza (come utente) è stata che lo sviluppatore di MeerK40t (@Taterize) e altri utenti di vecchia data di MeerK40t sono estremamente competenti (non solo sul software MeerK40t, ma anche sul controller K40) e molto disponibili - e che qualsiasi bug segnalato viene preso sul serio e risolto rapidamente.
 
 * **Aiuto:** Un collegamento a questa Wiki.
 * **Github:** Il repository per il codice sorgente di questo progetto (open source), e dove è possibile registrare un problema Github per qualsiasi bug o miglioramento che si desidera. Si prega di notare: i problemi di Github sono per bug confermati e richieste di funzionalità che sono già state discusse con esperti e NON sono un luogo per porre domande su "come faccio". Sarà necessario essere registrati su Github per creare un nuovo problema o commentare uno esistente.
