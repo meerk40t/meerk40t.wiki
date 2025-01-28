@@ -1,9 +1,9 @@
 AVVERTENZA: Questa pagina è attualmente in fase di sviluppo.
 
-Lo scopo di questa pagina Wiki è di far familiarizzare l'utente con l'interfaccia grafica utente (GUI) di MeerK40t. Se stai leggendo questa pagina, diamo per scontato che tu abbia letto le precedenti pagine wiki per principianti e quindi che tu abbia familiarità con le problematiche di sicurezza e fatto i controlli necessari. Ora è il momento di passare ad imparare ad utilizzare MeerK40t. Se non hai letto le pagine precedenti, ti consigliamo di tornare all'Indice per principianti e leggerle prima di tornare a leggere questa pagina.
+Lo scopo di questa pagina Wiki è di far familiarizzare l'utente con l'interfaccia grafica utente (GUI) di MeerK40t. Se stai leggendo questa pagina, diamo per scontato che tu abbia letto le precedenti pagine wiki per principianti e quindi che tu abbia familiarità con le problematiche di sicurezza e fatto i controlli necessari. Ora è il momento di passare ad imparare ad utilizzare MeerK40t. Se non hai letto le pagine precedenti, ti consigliamo di tornare all'[Indice per principianti](./Principianti:-0.-Index) e leggerle prima di tornare a leggere questa pagina.
 
 ## Contenuto
-Introduzione
+[Introduzione](#introduzione)
 Menu
 Pannelli e Finestre
 
