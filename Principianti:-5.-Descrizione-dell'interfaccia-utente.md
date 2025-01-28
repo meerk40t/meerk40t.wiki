@@ -10,15 +10,15 @@ Pannelli e Finestre
 ### Introduzione
 Quando avvii MeerK40t per la prima volta, dovrebbe apparire più o meno così:
 
-[immagine]
+![image](https://user-images.githubusercontent.com/3001893/127753148-361eefa5-dad7-4d75-b9d7-05b9739c6062.png)
 
 Questa schermata è stata scattata su Windows, ma dovrebbe apparire abbastanza simile su altri sistemi operativi. Il layout è composto dai seguenti elementi:
 
-* Barra dei menu - con i menu File, Visualizza, Pannello, Strumenti, Aiuto e Lingue.
-* Barra multifunzione - con pulsanti per accedere a tutte le principali funzioni di MeerK40t.
-* Barre dei pannelli superiore, sinistro, destro e inferiore - queste possono essere configurate per mostrare una varietà di pannelli diversi che possono fornire sia il controllo della macchina laser sia informazioni su ciò che MeerK40t sta facendo. I pannelli possono essere 'bloccati' o non, la maggior parte di essi sono disponibili anche come finestre. La differenza chiave tra pannelli e finestre è (secondo l'autore) che i pannelli dovrebbero essere utilizzati per visualizzare controlli o informazioni che si desidera avere sempre disponibili, e le finestre per controlli o informazioni che si desidera vedere occasionalmente. Il numero di pannelli che vorrai visualizzare dipenderà probabilmente dalle dimensioni/risoluzione del tuo display e dalle tue preferenze.
-* La "scena", ovvero una rappresentazione del piano di lavoro del laser.
-* La barra di stato.
+1.  _Barra dei menu_ - con i menu File, Visualizza, Pannello, Strumenti, Aiuto e Lingue.
+2.  _Barra multifunzione_ - con pulsanti per accedere a tutte le principali funzioni di MeerK40t.
+3. _Barre dei pannelli superiore, sinistro, destro e inferiore_ - queste possono essere configurate per mostrare una varietà di pannelli diversi che possono fornire sia il controllo della macchina laser sia informazioni su ciò che MeerK40t sta facendo. I pannelli possono essere 'bloccati' o non, la maggior parte di essi sono disponibili anche come finestre. La differenza chiave tra pannelli e finestre è (secondo l'autore) che i pannelli dovrebbero essere utilizzati per visualizzare controlli o informazioni che si desidera avere sempre disponibili, e le finestre per controlli o informazioni che si desidera vedere occasionalmente. Il numero di pannelli che vorrai visualizzare dipenderà probabilmente dalle dimensioni/risoluzione del tuo display e dalle tue preferenze.
+4. _La "scena"_, ovvero una rappresentazione del piano di lavoro del laser.
+5. _La barra di stato_.
 
 ### Menu
 La barra dei menu contiene i seguenti menu:
@@ -33,10 +33,9 @@ La barra dei menu contiene i seguenti menu:
 * **Lingue:** Imposta la lingua in cui si desidera visualizzare l'interfaccia di MeerK40t.
 
 #### Menu File
-[immagine]
+![image](https://user-images.githubusercontent.com/3001893/127753386-5306bcd9-32ec-40d6-b646-5b275c0433f2.png)
 
 Il menu File permette di:
-
 * **Nuovo:** Pulisce il progetto esistente da MeerK40t.
 * **Apri Progetto:** carica un file vettoriale, immagine o misto.
 * **Recenti:** mostra una lista degli ultimi progetti aperti.
@@ -62,9 +61,11 @@ I seguenti formati di file sono supportati per il caricamento e l'importazione:
 
 I seguenti formati di file sono supportati per il salvataggio:
 
-* SVG
+* **SVG**
 
 #### Menu modifica
+[immagine]
+
 * **Incolla dalla clipboard di sistema** si differenzia da "Incolla" perché usa la clipboard interna del programma. "Incolla dalla clipboard di sistema" usa la clipboard del sistema operativo, permettendo l'incolla da altre applicazioni.
 * **Seleziona tutti i non assegnati** significa selezionare tutti gli elementi grafici (vettori, immagini, testo, ecc.) che non sono ancora stati assegnati a un processo, ad una lavorazione (taglio, incisione, raster, ecc.). Sono elementi presenti nella scena ma non ancora inclusi in Processi.
 * **Gestione dispositivi** Meerk40t permette di avere la lista e la gestione di vari dispositivi fisici.
@@ -79,7 +80,6 @@ I seguenti formati di file sono supportati per il salvataggio:
 [immagine]
 
 Il menu Vista controlla essenzialmente ciò che viene mostrato nella "scena":
-
 * **Zoom:** Ingrandisci, rimpicciolisci o ridimensiona la scena in base allo spazio disponibile.
 * **Mostra o nascondi:** La griglia, l'immagine di sfondo (se impostata), le guide di misurazione nella parte superiore e sinistra della scena, diversi tipi di grafica SVG - Percorsi, Immagini, Testo, Riempimenti, Tratti, larghezze di tratto ridimensionate, animazione di esecuzione - Laserpath (linee blu cumulative che mostrano il percorso della testa laser), Reticolo (piccolo cerchio rosso che mostra la posizione corrente della testa laser), Selezione - nascondi la casella di selezione quando gli oggetti sono selezionati, Icone/Albero, Caching/Aggiornamento/Animazione immagini, Inverti - immagine negativa della scena, Capovolgi XY - capovolgi gli angoli in alto a sinistra e in basso a destra dello schermo - effettivamente capovolto.
 
