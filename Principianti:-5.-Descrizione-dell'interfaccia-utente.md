@@ -79,12 +79,12 @@ I seguenti formati di file sono supportati per il salvataggio:
 #### Menu Vista
 [immagine]
 
-Il menu Vista controlla essenzialmente ciò che viene mostrato nella "scena":
+Il menu Vista controlla essenzialmente ciò che viene mostrato nel piano di lavoro e l'aspetto dell'intera finestra di Meerk40t
 * **Zoom:** Ingrandisci, rimpicciolisci o ridimensiona la scena in base allo spazio disponibile.
 * **Mostra o nascondi:** La griglia, l'immagine di sfondo (se impostata), le guide di misurazione nella parte superiore e sinistra della scena, diversi tipi di grafica SVG - Percorsi, Immagini, Testo, Riempimenti, Tratti, larghezze di tratto ridimensionate, animazione di esecuzione - Laserpath (linee blu cumulative che mostrano il percorso della testa laser), Reticolo (piccolo cerchio rosso che mostra la posizione corrente della testa laser), Selezione - nascondi la casella di selezione quando gli oggetti sono selezionati, Icone/Albero, Caching/Aggiornamento/Animazione immagini, Inverti - immagine negativa della scena, Capovolgi XY - capovolgi gli angoli in alto a sinistra e in basso a destra dello schermo - effettivamente capovolto.
 
 #### Menu Pannelli/Strumenti e Barra multifunzione
-[immagine] e [immagine]
+![image](https://user-images.githubusercontent.com/3001893/127766719-ae6a6a57-57e4-4f5b-ab09-f3a67ec09aa8.png) & ![image](https://user-images.githubusercontent.com/3001893/127766818-71c47047-9592-40f1-a9db-9e790b60b52d.png)
 
 I menu Pannelli e Strumenti consentono di controllare la visibilità dei Pannelli e delle Finestre che forniscono controlli laser e visualizzazione delle informazioni. La maggior parte di essi sono disponibili sia come Pannelli che come Finestre (Pannelli per la visibilità permanente, Finestre per la visibilità temporanea). Il numero di pannelli che si desidera visualizzare dipenderà probabilmente dalle dimensioni/risoluzione del display. I pannelli possono essere posizionati nelle barre dei pannelli sinistro, destro, superiore o inferiore, oppure essere flottanti. È possibile bloccare e sbloccare i movimenti dei pannelli. Le finestre sono sempre flottanti e mobili, e la loro posizione è persistente. La barra multifunzione è un pannello specializzato, ma ci sono anche pannelli barra degli strumenti individuali equivalenti a ciascuna delle barre degli strumenti nella barra multifunzione.
 
@@ -108,11 +108,10 @@ L'elenco dei Pannelli e delle Finestre è il seguente:
 Ciascuna delle funzioni di cui sopra è rappresentata e brevemente descritta nelle sezioni Funzioni di seguito, con l'intento di fornire solo le informazioni sufficienti per iniziare. I dettagli completi ed esaustivi sono forniti (o saranno forniti una volta scritti) in una pagina del Manuale dettagliato.
 
 Ho un display di dimensioni ragionevoli - quindi questo è il layout che utilizzo...
-
-[immagine]
+![image](https://user-images.githubusercontent.com/3001893/128029043-ff8d2ebe-b79f-4c4b-b5a4-8b5308875756.png)
 
 #### Menu Aiuto
-[immagine]
+![image](https://user-images.githubusercontent.com/3001893/127768528-49451473-472b-4ba5-8151-8c427af0ca1a.png)
 
 Il menu Aiuto fornisce principalmente collegamenti a browser a una varietà di risorse web diverse che possono fornire aiuto o dove è possibile porre domande relative a MeerK40t. La mia esperienza (come utente) è stata che lo sviluppatore di MeerK40t (@Taterize) e altri utenti di vecchia data di MeerK40t (di cui io (@Sophist-UK) non sono uno) sono entrambi estremamente competenti (non solo sul software MeerK40t, ma anche sul controller K40) e molto disponibili - e che qualsiasi bug segnalato viene preso sul serio e risolto rapidamente.
 
