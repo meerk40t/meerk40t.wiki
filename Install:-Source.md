@@ -2,6 +2,7 @@
 
 Download Python if you do not already have it installed: https://python.org
 Be sure to check the box to Add to Path when it comes up during install.
+**At the time of writing this article (03/2025) we do not recommend to run MeerK40t under Python 3.13, as this is completely functional but does not support some inline compilation, which will result in poorer performance for image dithering. So our recommendation is to install any Python version bwetween 3.8 and 3.12.**
 
 In the command line console: `pip install meerk40t[all]` then `meerk40t` should launch meerk40t.
 
