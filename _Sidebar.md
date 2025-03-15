@@ -96,7 +96,8 @@ How some Meerk40t internals work for developers.
 * [Signals](./Tech:-Signals)
 * [SVG namespace](./Namespace)
 * [Threading](./Tech:-Threading)
-* [UI Design Guide](./Tech:-UI-Design-Guide)
+* [UI Design Guide](./Tech:-UI-and-UX-Design-Guide)
+
 * [Updater FAQs](./Tech:-Updater-FAQs)
 * [Zingl-Bresenham curve plotting](./Tech:-Zingl-Bresenham-Curve-Plotting)
 
