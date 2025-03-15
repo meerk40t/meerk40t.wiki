@@ -21,7 +21,7 @@ The Beginners' Wiki Pages are as follows:
 * [Step 2: Preparing your K40 hardware](./Beginners:-2.-Preparing-your-K40-hardware)
 * [Step 3: Installing MeerK40t](./Beginners:-3.-Installing-MeerK40t)
 * [Step 4: Laser Burning Basics](./Beginners:-4.-Laser-burning-basics)
-* [Step 5: Understanding the User Interface](./Beginners:-5.-The-User-Interface)
+* [Step 5: Understanding the User Interface](./Beginners:-5.-Understanding-the-User-Interface)
 * [Step 6: Loading a file to burn](./Beginners:-6.-Loading-a-file-to-burn)
 * [Step 7: Setting burn operations](./Beginners:-7.-Setting-burn-operations)
 * [Step 8: Aligning your material](./Beginners:-8.-Aligning-your-material)
