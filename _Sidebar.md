@@ -78,7 +78,7 @@ How some Meerk40t internals work for developers.
 * [Contexts](./Tech:-Contexts)
 * [Generating executables](./Tech:-Generating-executables)
 * [Internal laser commands](./Tech:-Internal-laser-commands)
-* [Kernel APIs](./Tech:-Kernel-APIs)
+* [Kernel APIs](./Tech:-Kernel-API-System)
 * [Lhymicro control protocols](./Tech:-Lhymicro-control-protocols)
 * [Lhymicro M2-Nano hardware](./Tech:-Lhymicro-M2-Nano-hardware)
 * [Lhymicro M2 Nano speeds](./Tech:-Lhymicro-M2-Nano-speeds)
@@ -87,7 +87,7 @@ How some Meerk40t internals work for developers.
 * [Modifiers](./Tech:-Modifiers)
 * [Modules](./Tech:-Modules)
 * [Newlydraw Commands](./Tech:-Newlydraw-Commands)
-* [Persistent settings](./Tech:-Persistent-settings)
+* [Persistent settings](./Tech:-Persistence-Settings)
 * [Plugins](./Tech:-Plugins)
 * [Plugin API examples](./Tech:-Plugin-API-examples)
 * [Registered objects](./Tech:-Registered-objects)
@@ -98,7 +98,7 @@ How some Meerk40t internals work for developers.
 * [Threading](./Tech:-Threading)
 * [UI Design Guide](./Tech:-UI-and-UX-Design-Guide)
 
-* [Updater FAQs](./Tech:-Updater-FAQs)
+* [Updater FAQs](./Updater-FAQs)
 * [Zingl-Bresenham curve plotting](./Tech:-Zingl-Bresenham-Curve-Plotting)
 
 ###### [Wiki change log](./_history)
