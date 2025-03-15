@@ -1,0 +1,8 @@
+* [Source](./Install:-Source)
+* [Linux: Mint](./Install:-Linux-Mint)
+* [Linux: Raspberry Pi](./Install:-Raspberry-Pi)
+* [Linux: Ubuntu](./Install:-Ubuntu-Linux)
+* [Linux: Ubuntu 18.04.03](./Install:-Ubuntu-18.04.3)
+* [Linux: Debian 8 Jessie](./Install:-Linux-Debian)
+* [Mac OS](./Install:-Mac-OS)
+* [Windows](./Install:-Windows)
