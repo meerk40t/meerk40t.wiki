@@ -35,7 +35,7 @@ Detailed instructions are available for the following operating systems:
 * [Intel: Linux: Mint](./Install:-Linux-Mint)
 * [Intel: Linux: Ubuntu](./Install:-Ubuntu-Linux)
 * [Intel: Linux: Ubuntu 18.04.03](./Install:-Ubuntu-18.04.3)
-* [Intel: Mac OSX](./Install:-Mac-OSX)
+* [Intel: Mac OSX](./Install:-Mac-OS)
 * [Intel: Windows](./Install:-Windows)
 
 TODO: As you can see, there is some duplication here. If you are willing to help, and can test these instructions, any de-duplication would be helpful.
