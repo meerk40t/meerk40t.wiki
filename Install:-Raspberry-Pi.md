@@ -29,7 +29,7 @@ cd meerk40t
 python3 -m venv py311
 . py311/bin/activate
 
-sudo apt install libopenblas libopenjp2-7
+sudo apt install libopenblas0 libopenjp2-7
 pip install ezdxf
 pip install -r requirements-nogui.txt
 ```
