@@ -4,9 +4,9 @@ MeerK40t is the extendable laser software for the Stock K40. We hope that you fi
 ## Overview
 **Congratulations on finding MeerK40t.** Perhaps you started with the software supplied with your K40, or perhaps you tried K40 Whisperer first, or maybe knowledge of our existence is spreading and you came here first... Or perhaps you have heard about the industry leading Lightburn software which is the standard to aspire to, but which cannot drive the K40... but regardless of how you got here, a BIG welcome.
 
-Meerk40t is a replacement for both the software supplied with the K40 and the K40 Whisperer software. It is designed specifically to drive the popular K40 class of (chinese built) laser machines which have an Lhymicro controller board. Whilst Meerk40 aspires to be able to drive other controller boards (e.g. Gerbil based boards), this is still to be written, so if you have a different controller board thanks for dropping by now, but please check in occasionally to see if your board is now supported.
+Meerk40t is a replacement for both the software supplied with the K40 and the K40 Whisperer software. It is designed specifically to drive the popular K40 class of (chinese built) laser machines which have an Lhymicro controller board. In the meantime Meerk40 is able to drive other controller boards (e.g. Gerbil based boards, Fibre Lasers and others), and aspires to support even more in the future, so if you have a different controller board thanks for dropping by now, but please check in occasionally to see if your board is now supported.
 
-We hope that you will find Meerl40t to be better than the alternatives for the stock K40, and hope that it allows you to achieve more without having to spend your time and effort **and** a significant proportion of the original cost of your K40 both upgrading your controller and paying for Lightburn.
+We hope that you will find MeerK40t to be better than the alternatives for the stock K40, and hope that it allows you to achieve more without having to spend your time and effort **and** a significant proportion of the original cost of your K40 both upgrading your controller and paying for Lightburn.
 
 So what makes MeerK40t different from the alternatives:
 
