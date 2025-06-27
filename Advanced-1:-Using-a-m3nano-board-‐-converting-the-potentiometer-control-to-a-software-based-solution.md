@@ -20,6 +20,7 @@ To change to the m3nano based power control you need to follow these steps:
 ![psutype](https://github.com/user-attachments/assets/8371aabb-4b94-4acf-a1f8-1692a3a51055)
 - Depending on the PSU type you need to ...
    - for PSU 1 (green terminal with screws)
+
 ![pinout](https://github.com/user-attachments/assets/31aadbd2-b6aa-401f-b339-4f54345d438f)
 
       - remove the existing wires connected to ``5V`` and ``IN`` on the power supply that run to the potentiometer on your laser engraver (#5 and #6)
@@ -27,6 +28,12 @@ To change to the m3nano based power control you need to follow these steps:
       - insert (replace) the ``V+``-wire from your m3nano board to now empty 5V terminal (#6)
       - add the ``GND``-wire from your m3nano board to the existing wire in the GND terminal (#4)
       - add the ``TL``-wire from your m3nano board to the existing wire in the L terminal (#3)
+   - for PSU 2 (two dupont connectors)
+
+![grafik](https://github.com/user-attachments/assets/e6dbbcc6-0145-4fc8-a726-9381450f2516)
+     - remove the two existing JST connectors (JST XH 2 pin connected to K- K+ and JST XH 3 pin connected to G IN 5V)
+     - prepare two new connector: a two pin connector with just one wire coming from the ``TL`` wire on your board (ending up at the right side) and 3 pin connector with the remaining 3 wires from the board ``GND`` ``PWM`` ``V+`` (from left to right)
+     - insert these two new connectors in the now empty slots on the PSU
 
 
 
