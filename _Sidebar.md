@@ -38,6 +38,9 @@ A definitive manual on using Meerk40t. (To be written)
 9. [Element-Generation](./Doc:-9.Element-Generation-and-Manipulation)
 10. [Command Line options](./Doc:-10.-Command-Line)
 
+## Hardware-modifications
+1. [m3nano controlled power](./Advanced-1:-Using-a-m3nano-board-%E2%80%90-converting-the-potentiometer-control-to-a-software-based-solution)
+
 ## Ad-hoc help
 Definitive guides to general laser activities.
 (To be written)
