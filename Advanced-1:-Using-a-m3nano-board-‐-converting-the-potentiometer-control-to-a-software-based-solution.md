@@ -31,10 +31,19 @@ To change to the m3nano based power control you need to follow these steps:
    - for PSU 2 (two dupont connectors)
 
 ![grafik](https://github.com/user-attachments/assets/e6dbbcc6-0145-4fc8-a726-9381450f2516)
+    
      - remove the two existing JST connectors (JST XH 2 pin connected to K- K+ and JST XH 3 pin connected to G IN 5V)
-     - prepare two new connector: a two pin connector with just one wire coming from the ``TL`` wire on your board (ending up at the right side) and 3 pin connector with the remaining 3 wires from the board ``GND`` ``PWM`` ``V+`` (from left to right)
+     - prepare two new connectors: a two pin connector with just one wire coming from the ``TL`` wire on your board (ending up at the right side) and 3 pin connector with the remaining 3 wires from the board ``G`` ``PWM`` ``V+`` (from left to right)
      - insert these two new connectors in the now empty slots on the PSU
 
+You can now control the power via the m3nano controller with MeerK40t (starting from 0.98b1) or with K40whisperer (starting from 0.69)
 
+** A WORD OF CAUTION: YOU CAN EASILY DAMAGE YOUR CO2 TUBE IF YOU ARE SETTING A TOO HIGH MAXIMUM POWER LEVEL **
+ 
+So MeerK40t knows two power settings:
+- a global maximum power setting (think of this as the 1:1 equivalent of your former potentiometer): 
+
+![459572272-4f3749e6-33bf-4675-bb7f-4c99e70cdb0f](https://github.com/user-attachments/assets/91c67383-4ad4-41aa-8c67-9646ed870956)
+- a power setting per operation, usually given as ppi in a range between 0 and 1000. This setting will be treated as a fractional power in thousandths of your maximum power (explained above), so 1000 = full max power, 500 = 50% of your max power, 50 = 5% of your max power
 
 
