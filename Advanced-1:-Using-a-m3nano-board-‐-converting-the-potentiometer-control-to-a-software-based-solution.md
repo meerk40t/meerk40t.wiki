@@ -1,4 +1,5 @@
 A lot of the K40 lasers do come with a hardware panel to control the laser power: either with a knob type potentiometer or with a digital control panel
+
 ![K40-control-panels](https://github.com/user-attachments/assets/6f9299fa-2640-493f-8d11-4bcbd84f6bd4)
 
 If your laser is equipped with a m3nano board (recognizable by its purple colour):
@@ -14,6 +15,7 @@ then you can convert the hardware potentiometer control to a software based cont
 To change to the m3nano based power control you need to follow these steps:
 
 1. Prepare a 4 wire JST connector (JST XH 4 pin) that will go to the laser power control on the top right of the board: 
+
    ![grafik](https://github.com/user-attachments/assets/0cfbba0b-fcf7-4bb9-a93a-d56684b645fb)
 
    (For reference: the pins are from left to right: V+ PWM TL GND)
@@ -25,6 +27,7 @@ To change to the m3nano based power control you need to follow these steps:
    ![psutype](https://github.com/user-attachments/assets/8371aabb-4b94-4acf-a1f8-1692a3a51055)
 
 3. Depending on the PSU type you need to ...
+
    * PSU 1 (green terminal with screws)
 
       ![pinout](https://github.com/user-attachments/assets/31aadbd2-b6aa-401f-b339-4f54345d438f)
@@ -44,6 +47,7 @@ To change to the m3nano based power control you need to follow these steps:
       * insert these two new connectors in the now empty slots on the PSU
 
 ### WARNING
+
 ***A WORD OF CAUTION: YOU CAN EASILY DAMAGE YOUR CO2 TUBE IF YOU ARE SETTING A TOO HIGH MAXIMUM POWER LEVEL***
 
 To ensure that you don't burn out your tube with too much power (and the author of this paragraph burnt out his first tube within 1 hour because he didn't know better):
