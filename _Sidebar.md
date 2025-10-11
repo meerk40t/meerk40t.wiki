@@ -25,6 +25,7 @@
 8. [Aligning your material](./Beginners:-8.-Aligning-your-material)
 9. [Executing a burn](./Beginners:-9.-Executing-a-burn)
 10. [Getting more help](./Beginners:-10.-Getting-more-help)
+
 ## [Detailed Manual (v0.9.0)](OnlineHelp)
 
 ## Hardware-modifications
