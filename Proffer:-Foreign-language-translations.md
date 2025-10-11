@@ -58,18 +58,16 @@ Purpose: Main entry point for translation management.
 
 ---
 
-#### Usage
-
+**Usage**
 Run the script from the project root:
-
 ```
 python translate.py [--force] [--integrate] [locales...]
 ```
 eg ``python translate.py``
 
 ## Workflow
-Let me explain my workflow, maybe that is helpful for you, too
-
-    whenever new translatable strings appear, I do run python translate_check.py all
-
-this creates a couple of new delta_xx.po files with the new stringsif i am not familiar with the language (and that is true for most of them) i open one after the another i do ask github copilot (in agent mode) to deal with them : this is a file with msgid/msgstr pairs in gnu gettext format. Please translate all untranslated entries into Xxxxx. Please use the appropriate terminology for a laser engraving software. Leave all strings in curly brackets as is.i then run python translate.py --integrate to integrate the content of the delta_xx.po files to the corresponding locale meerk40t.po file and to create the translated meerk40t.mo file
+- Whenever new translatable strings appear, I do run ``python translate_check.py all`
+- This creates a couple of new ``delta_xx.po`` files with the new strings
+- If i am not familiar with the language (and that is true for most of them) i open one after the another and do ask github copilot (in agent mode) to deal with them: **this is a file with msgid/msgstr pairs in gnu gettext format. Please translate all untranslated entries into Xxxxx. Please use the appropriate terminology for a laser engraving software. Leave all strings in curly brackets as is.** 
+- I then run ``python translate.py --integrate`` to integrate the content of the delta_xx.po files to the corresponding locale meerk40t.po file and to create the translated meerk40t.mo file
+- These updated meerk40t.po / meerk40t.mo pair can then be provide via a pull request for upstream integration
