@@ -29,16 +29,16 @@ Translations are organized as follows:
 ## Translation Helper Scripts
 MeerK40t provides several scripts to manage translations:
 
-### MeerK40t Translation Quality Control: `translate_check.py`
+### translate_check.py
 
 MeerK40t provides the `translate_check.py` script to help maintainers and translators ensure the quality and completeness of translation files (`.po`). This script is designed to catch common issues and report on translation coverage.
 
 
 #### Purpose
 
-- **Scan `.po` files for errors and inconsistencies**
-- **Report untranslated or missing strings**
-- **Help maintain translation quality and completeness**
+- Scan `.po` files for errors and inconsistencies
+- Report untranslated or missing strings
+- Help maintain translation quality and completeness
 
 ---
 
@@ -49,9 +49,8 @@ MeerK40t provides the `translate_check.py` script to help maintainers and transl
 - **Variable Consistency**: Ensures variables (e.g., `{name}`) in `msgid` are present in `msgstr`.
 - **Formatting Issues**: May check for mismatched braces, smart quotes, or other formatting errors.
 
----
 
-#### Usage*
+#### Usage
 Run the script from the project root:
 
 ```
@@ -59,7 +58,9 @@ python translate_check.py [options] [locales...]
 ```
 
 ### translate.py
-Purpose: Main entry point for translation management.
+
+#### Purpose
+Main entry point for translation management.
 - **Validation of .po files**
   - Checks for mismatched curly braces (important for variable substitution)
   - Detects smart quotes (invalid characters)
@@ -83,7 +84,7 @@ Purpose: Main entry point for translation management.
 
 ---
 
-**Usage**
+#### Usage
 Run the script from the project root:
 ```
 python translate.py [--force] [--integrate] [locales...]
