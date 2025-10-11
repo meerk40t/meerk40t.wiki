@@ -110,7 +110,7 @@ The simulation system works by processing the elements tree and operations throu
 ## Related Topics
 
 - [Online Help: Operations](Online-Help-operations) - Creating and managing laser operations
-- [Online Help: OPTIMISATION](Online-Help-optimisation) - Detailed optimization options and algorithms
+- [Online Help: OPTIMISATION](Online-Help:-OPTIMISATION) - Detailed optimization options and algorithms
 - [Online Help: Spooler](Online-Help-spooler) - Job execution and laser communication
 - [Online Help: Tree](Online-Help-tree) - Elements tree structure and management
 - [Online Help: Device Configuration](Online-Help-deviceconfiguration) - Laser device setup and configuration

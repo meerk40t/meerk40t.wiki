@@ -1,1 +1,1 @@
-## Wordlists
+Relocated [here](Online-Help-wordlist)

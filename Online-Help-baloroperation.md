@@ -3,6 +3,7 @@
 ## Overview
 
 The Balor Operation Properties panel provides operation-specific parameter controls for Balor laser devices in MeerK40t. This panel allows users to override global device settings with custom values for individual laser operations, providing fine-grained control over cutting, engraving, and marking parameters.
+![grafik](https://github.com/meerk40t/meerk40t/assets/2670784/3616a18e-0e3d-4224-a641-def35cc0d67f)
 
 ## Location in MeerK40t
 
