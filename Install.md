@@ -1,4 +1,5 @@
 * [Source](./Install:-Source)
+* [PiPY]  (./Install:-PiPy)
 * [Linux: Mint](./Install:-Linux-Mint)
 * [Linux: Raspberry Pi](./Install:-Raspberry-Pi)
 * [Linux: Ubuntu](./Install:-Ubuntu-Linux)
