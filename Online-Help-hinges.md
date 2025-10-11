@@ -161,12 +161,7 @@ The Living Hinges tool uses sophisticated algorithms to generate flexible patter
 - [[Online Help: K40Operation]]
 
 ## Screenshots
-
-*Living Hinges tool interface showing pattern selection and parameter controls*
-
-*Preview pane displaying hinge pattern on selected shape*
-
-*Generated hinge pattern ready for laser cutting*
+![grafik](https://github.com/meerk40t/meerk40t/assets/2670784/7df42e73-4a9b-418d-976c-503e4f0da1f5)
 
 ---
 

@@ -65,7 +65,7 @@ The Preferences dialog provides comprehensive control over MeerK40t's behavior, 
 ![image](https://github.com/meerk40t/meerk40t/assets/2670784/741b4d31-2169-4dc7-93cc-818ed55e3eba)
 
 ## Classification
-See: [Classification](Online-Help-classification)
+See: [Classification](Online-Help:-CLASSIFICATION)
 
 ### Classification Presets
 - **Automatic**: Optimized settings for automatic element-to-operation assignment

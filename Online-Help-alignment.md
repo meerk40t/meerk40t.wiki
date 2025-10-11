@@ -176,6 +176,7 @@ The Alignment system uses sophisticated geometric algorithms:
 - [Online Help: Selection](Online-Help-selection)
 
 ## Screenshots
+![grafik](https://github.com/meerk40t/meerk40t/assets/2670784/1858ce86-bef4-4205-a0c2-fd6991b1ca72)
 
 *Alignment dialog showing the three tabs: Align, Distribute, and Arrange*
 
