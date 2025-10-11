@@ -42,7 +42,7 @@ Definitive guides to general laser activities.
 ## Installation Guides
 How to install Meerk40t
 * [Source](./Install:-Source)
-* [Linux: Mint](./Install:-Linux-Mint)
+* [PiPy](./Install:-PiPy)
 * [Linux: Raspberry Pi](./Install:-Raspberry-Pi)
 * [Linux: Ubuntu](./Install:-Ubuntu-Linux)
 * [Linux: Ubuntu 18.04.03](./Install:-Ubuntu-18.04.3)
