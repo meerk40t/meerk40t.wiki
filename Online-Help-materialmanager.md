@@ -2,11 +2,7 @@
 
 ## Overview
 
-This help page covers the **Material Manager** functionality in MeerK40t.
-
-The Material Manager is a comprehensive library system for managing material-specific laser cutting and engraving settings. It allows you to create, import, export, and organize material profiles that contain optimized laser parameters for different materials, thicknesses, and laser types.
-
-The system stores material settings in persistent configuration files and provides tools for importing from popular laser software like LightBurn and EZCAD.
+The Material Manager in MeerK40t is a comprehensive library system that helps you manage and organize laser cutting/engraving settings for different materials. It's designed to save you time by storing optimized laser parameters for various materials, thicknesses, and laser types.
 
 ## Location in MeerK40t
 
@@ -21,16 +17,56 @@ This help section is accessed from:
 
 ## Description
 
-The Material Manager serves as a centralized repository for laser material settings, enabling users to:
+## What the Material Manager Does
+Main Purpose: The Material Manager acts as a centralized database for material-specific laser settings, allowing you to:
 
-- **Store Material Profiles**: Save optimized settings for different materials and thicknesses
-- **Import from Other Software**: Load material libraries from LightBurn (.clb), EZCAD (.lib/.ini), and MeerK40t (.cfg) files
-- **Organize by Categories**: Filter and sort materials by name, thickness, or laser type
-- **Apply Settings**: Load material profiles into the operations tree or status bar
-- **Share with Community**: Contribute material settings to the MeerK40t community
-- **Compensate for Hardware**: Adjust settings for different lens sizes and laser power levels
+- Store Material Profiles: Save complete sets of laser operations (cut, engrave, raster, image) with optimized parameters
+- Import from Other Software: Load material libraries from popular laser programs like LightBurn (.clb files) and EZCAD (.lib/.ini files)
+- Apply Settings Quickly: Load material profiles into your operations tree or status bar with just a few clicks
+- Organize and Filter: Browse materials by type, thickness, or laser compatibility
 
-Each material profile contains a complete set of laser operations (cut, engrave, raster, image) with optimized parameters like power, speed, frequency, and passes.
+## What Library Entries Are Used For
+Each library entry (material profile) contains a complete set of laser operations optimized for a specific material. Here's what each entry includes:
+
+### Basic Information
+- Title: Display name for the material profile
+- Material Type: What you're cutting/engraving (Plywood, Acrylic, Leather, etc.)
+- Thickness: Material thickness specification
+- Laser Type: Compatible laser device
+- Power Rating: Laser power (in Watts)
+- Lens Size: Focal lens diameter (in mm)
+- Notes: Additional usage instructions or conversion details
+
+### Laser Operations
+Each material profile contains multiple operations with specific parameters:
+- Cut Operations: For through-cutting materials
+- Engrave Operations: For surface marking
+- Raster Operations: For photo/image engraving
+- Image Operations: For bitmap processing
+
+### Operation Parameters
+For each operation, the library stores:
+- Power (0-1000 ppi): Laser intensity
+- Speed (mm/s): Movement speed
+- Frequency (kHz): Pulse rate (for fiber lasers)
+- Passes: Number of repetitions
+- Effects: Special processing like hatches or wobbles
+- Color Coding: Visual identification in the interface
+
+## How Library Entries Work
+- Storage: All settings are saved in operations.cfg in your MeerK40t working directory
+- Usage: When you select a material profile:
+* Click "Load into Tree" to replace your current operations
+* Click "Use for statusbar" to make operations available as quick-access icons
+The system applies all the optimized parameters automatically
+
+## Import Features
+You can import material libraries from other laser software, with automatic compensation for different lens sizes or laser power levels to ensure settings work correctly with your hardware.
+
+## Practical Benefits
+- Consistency: Get the same results every time with proven settings
+- Time Savings: No need to experiment with parameters for common materials
+- Hardware Optimization: Settings are tailored for specific laser configurations
 
 ## How to Use
 
