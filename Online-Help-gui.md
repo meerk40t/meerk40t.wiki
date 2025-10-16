@@ -6,7 +6,7 @@ We can see the main areas of the UI:
 - The toolbar at the left
 - The design area aka Scene in the center
 - The statusbar at the bottom
-- And the element / operation tree at the right
-- The laser control and selection panel underneath
+- And the element / operation tree at the right: [link](Online-Help-tree)
+- The laser control and selection panel underneath: [link](Online-Help-laserpanel)
 
 The user interface of MeerK40t is highly configurable - you can add additional panes from the pane menu and attach them to the user interface. These panels can either float on top of the main Scene or can dock to any of the edges.
