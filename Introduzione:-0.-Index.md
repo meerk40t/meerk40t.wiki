@@ -1,23 +1,22 @@
 # Benvenuti in MeerK40t!
-MeerK40t è il software scalabile per CNC laser della famiglia K40 (e non solo). Ci auguriamo che troviate questo software **gratuito** utile e facile da imparare e utilizzare.
+MeerK40t è un software scalabile per CNC laser della famiglia K40 e non solo. Ci auguriamo che troviate questo software **gratuito**, utile e facile da imparare e utilizzare.
 Stiamo lavorando per renderlo ancora più semplice e intuitivo, e migliorare la documentazione. Naturalmente è necessario molto lavoro e ci auguriamo che siate disposti ad aiutarci in questo progetto. 
 ## Panoramica
 **Congratulazioni per aver trovato MeerK40t.**  
-Forse avete iniziato con il software fornito insieme al vostro K40, oppure avete provato prima K40 Whisperer, o magari la notizia della nostra esistenza si sta diffondendo e siete arrivati direttamente qui...  
-O forse avete sentito parlare di Lightburn, software leader del settore e punto di riferimento, ma che non è in grado di pilotare il K40...  
+Forse avete iniziato a lavorare con il software fornito insieme alla vostra macchina, oppure avete provato prima K40 Whisperer, o magari la notizia della nostra esistenza si sta diffondendo e siete arrivati direttamente qui...    
 In ogni caso, qualunque sia stato il vostro percorso, un GRANDE benvenuto.
 
-MeerK40t è un'alternativa sia al software originale fornito con il K40 sia a K40 Whisperer. È stato progettato appositamente per controllare la popolare classe di macchine laser K40 (prodotte in Cina) dotate di scheda controller Lhymicro.  
-Nel frattempo, MeerK40t è già in grado di pilotare anche altre schede di controllo (ad esempio quelle basate su Gerbil, laser a fibra e altre), e aspira a supportarne ancora di più in futuro.  
+MeerK40t è un'alternativa sia al software originale fornito con le K40 sia a K40 Whisperer. Il programma è stato progettato appositamente per controllare la popolare classe di macchine laser K40 (prodotte in Cina) dotate di scheda controller Lhymicro.  
+Nel frattempo il progetto si è ampliato fino ad integrare altre macchine e controller (ad esempio quelle basate su Gerbil, laser a fibra e altre), e aspira a supportarne ancora di più in futuro.  
 Quindi, se avete una scheda diversa, grazie per essere passati di qui: vi invitiamo a controllare periodicamente se il vostro controller è stato aggiunto alla lista dei dispositivi supportati.
 
-Ci auguriamo che MeerK40t si dimostri migliore rispetto alle alternative per il K40 standard, e che vi consenta di ottenere di più senza dover investire tempo, energie **e** una quota significativa di denaro pari al costo originale del vostro K40 per aggiornare il controller e acquistare Lightburn.
+Ci auguriamo che MeerK40t si dimostri migliore rispetto alle alternative per il K40 standard, e che vi consenta di ottenere di più senza dover investire tempo, energie **e** una quota significativa di denaro, spesso, pari al costo originale del vostro K40, solo per aggiornare il controller e acquistare Lightburn.
 
-Cosa rende MeerK40t diverso dalle alternative:
+## Cosa rende MeerK40t diverso dalle alternative?
 
 ### Percorsi e immagini  
 MeerK40t supporta 4 tipi di lavorazioni:  
-* Tagli vettoriali / incisioni vettoriali - essenzialmente la stessa cosa. Il laser segue il percorso vettoriale, la differenza sta solo nell'intensità della "bruciatura"  
+* Tagli vettoriali/incisioni vettoriali - essenzialmente la stessa cosa. Il laser segue il percorso vettoriale, la differenza sta solo nell'intensità della "bruciatura"  
 * Raster vettoriale - Il laser "brucia" tutti i punti all'interno di un percorso vettoriale (chiuso).  
 * Immagine raster - La lavorazione di un'immagine raster avviene utilizzando i singoli pixel.
 
@@ -107,4 +106,4 @@ Se hai contribuito, per favore modifica questa pagina e aggiungi il tuo nome all
 
 ---
 ### Autori
-Il team di MeerK40t è grato per l'aiuto di @Taterize, @Joerlane e @Betaeta84 nella creazione di questa pagina. Se pensi che possa essere ulteriormente migliorata, sentiti libero di modificare la pagina e di aggiungere il tuo userid a questo elenco.
+Il team di MeerK40t è grato per l'aiuto di @Taterize, @Joerlane, @Sophist-UK e @Betaeta84 nella creazione di questa pagina. Se pensi che possa essere ulteriormente migliorata, sentiti libero di modificare la pagina e di aggiungere il tuo userid a questo elenco.
