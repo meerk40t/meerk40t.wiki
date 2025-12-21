@@ -107,4 +107,4 @@ Se hai contribuito, per favore modifica questa pagina e aggiungi il tuo nome all
 
 ---
 ### Autori
-Il team di MeerK40t è grato per l'aiuto di @Taterize, @Joerlane e @Sophist-UK nella creazione di questa pagina. Se pensi che possa essere ulteriormente migliorata, sentiti libero di modificare la pagina e di aggiungere il tuo userid a questo elenco. ??
+Il team di MeerK40t è grato per l'aiuto di @Taterize, @Joerlane e @Betaeta84 nella creazione di questa pagina. Se pensi che possa essere ulteriormente migliorata, sentiti libero di modificare la pagina e di aggiungere il tuo userid a questo elenco. ??
