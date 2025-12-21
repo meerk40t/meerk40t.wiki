@@ -3,8 +3,12 @@ Congratulazioni per essere entrati a far parte gruppo dei makers e crafters (_cr
 Ciò che distingue i laser della classe K40 è l'utilizzo di una scheda controller Lhymicro, una scheda a basso costo e dalle potenze laser contenute; il software MeerK40t è stato progettato non solo per gestire questo tipo di scheda/controller ma fornire risultati di alta qualità.
 
 Ci auguriamo che il software MeerK40t vi aiuti nel vostro percorso di apprendimento dell'uso delle cnc laser e vi consenta di creare oggetti funzionali e/o artistici, Speriamo che queste pagine Wiki vi aiutino a familiarizzare con il software MeerK40t il più rapidamente possibile.
-
-XXXXXX
+ 
+> [!NOTE]
+> La wiki originale inglese, non solo è stata riadatta, talvolta integrata nella versione italiana. Non essendo in possesso di una K40
+> non posso certo fornire indicazioni esatte. Pertanto le pagine italiane si limitano a indicazioni generali evitando per quanto possibile riferimenti a  
+> qualsivoglia specifica macchina. Nel "Footer" il nome dell'autore della versione inglese @Sophist-UK, che ringrazio, ed è ringraziato per la 
+> realizzazione di "quelle" pagine è aggiancato con quello dell'autore italiano, appunto perché autore di "queste" pagine (spero nessuno se ne voglia)
 
 ## Ottenere aiuto e dare un contributo
 Il software MeerK40t e le pagine del Wiki sono fruibili gratuitamente, ci auguriamo che possiate trarne beneficio. Speriamo anche che possiate riconoscere i benefici che state ricevendo e che siate disposti a dare qualcosa in cambio alla comunità. Se siete sviluppatori di software, allora siete invitati a contribuire allo sviluppo del software stesso, ma se non lo siete, ci sono altri modi in cui potete contribuire. Ad esempio, potete usare le vostre esperienze per migliorare queste pagine Wiki, o per tradurre l'interfaccia utente del software in diverse altre lingue, o semplicemente contribuire a fornire supporto e aiuto ad altri utenti (proprio come noi speriamo di avervi aiutato in questi primi passi). Ogni contributo è utile alla comunità.
@@ -34,4 +38,4 @@ Gli argomenti trattati sono:
 
 ---
 ### Autori
-Il team di MeerK40t è grato per l'aiuto di @Betaeta nella creazione di questa pagina. Se **tu** pensi che possa essere migliorata ulteriormente, sentiti libero di modificare la pagina e di aggiungere il tuo userid a questo elenco. 😃
+Il team di MeerK40t è grato per l'aiuto di @Sophist-UK e @Betaeta nella creazione di questa pagina. Se **tu** pensi che possa essere migliorata ulteriormente, sentiti libero di modificare la pagina e di aggiungere il tuo userid a questo elenco. 😃
