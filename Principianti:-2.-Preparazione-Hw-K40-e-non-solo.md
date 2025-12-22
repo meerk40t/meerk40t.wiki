@@ -1,14 +1,12 @@
-Una volta che avete tolto gli imballi della macchina K40 (ma vale per qualsiasi altra macchina laser), si potrebbe essere tentati di collegarla direttamente alla rete elettrica e iniziare a usare il laser, ma per una serie di motivi **non è consigliabile**.
+Una volta rimossi gli imballi della vostra macchina laser, si potrebbe essere tentati di collegarla subito alla rete elettrica e iniziare a usarla, ma per diversi motivi **non è consigliabile**.
 
-Come si può vedere dal lungo elenco che segue, le macchine della famiglia K40 non arrivano "esattamente" pronto per l'uso immediato e la quantità di tempo e il livello di abilità tecnica necessaria per preparare la macchina al corretto funzionamento e ad un uso sicuro, è attività tutt'altro che banale.
+Come vedrete nell’elenco che segue, molte macchine laser economiche non arrivano realmente “pronte all’uso”: richiedono tempo, attenzione e un minimo di competenze tecniche per essere preparate al funzionamento corretto e in sicurezza. Si tratta di un’attività tutt’altro che banale.
 
-Inoltre, a causa del numero di elementi presenti, e le piccole differenze fra le macchine k40 (per non parlare delle altri) non possiamo fare molto di più che darvi una panoramica, non esaustiva e vi consigliamo di fare ulteriori e mirate ricerche su ciascun elemento (altrimenti non arriveremmo mai a parlare di Meetk40t). 
-Se trovate risorse utili, durante le vostre ricerche, vi chiediamo di aggiungere i link a questa pagina wiki per aiutare i futuri lettori a risparmiare tempo nelle loro ricerche.
+Inoltre, a causa delle numerose varianti presenti sul mercato e delle differenze tra i vari modelli, possiamo offrirvi **solo** una panoramica generale. Vi consigliamo quindi di approfondire ogni singolo elemento con ricerche mirate. Se durante le vostre ricerche trovate risorse utili, vi invitiamo ad aggiungere i link a questa pagina wiki per aiutare i futuri lettori a risparmiare tempo.
 
-Una volta letta e assimilata questa pagina e preparato l'hardware, il passo successivo del Tutorial per principianti è l'[installazione di MeerK40t](./Principianti:-3.-Installazione-MeerK40t).
+Una volta letta e assimilata questa pagina e completata la preparazione dell’hardware, il passo successivo del Tutorial per principianti è l’[installazione di MeerK40t](./Principianti:-3.-Installazione-MeerK40t).
 
-Se si desidera tornare all'[indice della sezione principianti](./Principianti:-0.-Index) fare clic su [qui](./Principianti:-0.-Index).
-
+Se desiderate tornare all’[indice della sezione principianti](./Principianti:-0.-Index), fate clic su [qui](./Principianti:-0.-Index).
 ## Contenuti
 * [Questioni di sicurezza](#safety-matters)
 * [Fine corsa](#fine-corsa)
@@ -17,13 +15,13 @@ Se si desidera tornare all'[indice della sezione principianti](./Principianti:-0
 * [Carbonizzazione](#charring)
 
 ## Questioni di sicurezza
-Si spera che abbiate già letto la [pagina Wiki - La sicurezza è importante](./Principianti:-1.-Questioni-di-Sicurezza) per avere una conoscenza di base delle principali aree di potenziale pericolo per la vostra salute quando utilizzate una macchina K40 (o altra macchina laser).
+Si spera che abbiate già letto la [pagina Wiki - La sicurezza è importante](./Principianti:-1.-Questioni-di-Sicurezza), così da avere una conoscenza di base delle principali aree di potenziale pericolo quando si utilizza una macchina laser.
 
-La sezione di questa pagina Wiki è stata pensata per fornire informazioni su come controllare e/o modificare l'hardware delle macchine K40 al fine di ridurre questi rischi e poterla utilizzare in modo sicuro.
+Questa sezione è pensata per fornire indicazioni su come controllare e, se necessario, modificare l’hardware delle macchine laser economiche al fine di ridurre i rischi e renderne l’uso più sicuro.
 
-La qualità costruttiva delle macchine K40 può essere estremamente variabile ed in alcuni casi i problemi rilevati, appena dopo aver tolto l'imballo, si possono classificare come gravi. Alcuni di questi, senza esagerare, possono essere considerati pericolosi o addirittura mortali.
+La qualità costruttiva di molte macchine laser di fascia bassa può essere molto variabile e, in alcuni casi, i problemi riscontrati appena tolti gli imballi possono essere seri. Alcuni difetti possono risultare pericolosi o addirittura potenzialmente letali.
 
-Non possiamo fornire in questa sede tutte le risposte ai vari problemi, ma vogliamo darvi almeno un'indicazione sulle cose da fare per evitare che il vostro K40 vi fulmini, vi bruci gli occhi, si danneggi o semplicemente vi deluda con risultati molto scarsi.
+Non possiamo fornire una soluzione completa a ogni possibile problema, ma possiamo offrirvi una panoramica delle verifiche e delle precauzioni fondamentali per evitare rischi come scosse elettriche, danni alla vista, malfunzionamenti o risultati di scarsa qualità.
 
 1. [Sicurezza elettrica](#sicurezza-elettrica)
 2. [Fumi](#fumi)
@@ -32,67 +30,77 @@ Non possiamo fornire in questa sede tutte le risposte ai vari problemi, ma vogli
 5. [Sicurezza sul coperchio](#Sicurezza-coperchio)
 6. [Rischio di incendio](#rischio-di-incendio)
 
-## Sicurezza elettrica
-#### Tensioni del laser
-I laser CO2 funzionano a tensioni **estremamente** elevate, tali che una scarica è in grado di fermare il cuore, e i condensatori dell'alimentatore di una macchina K40 possono mantenere una carica per un periodo di tempo considerevole dopo lo spegnimento o la disconnessione dalla rete elettrica. 
-***Si prega di prestare molta attenzione quando ci si avvicina alle parti ad alta tensione dell'elettronica.*** 
-Lasciare che i condensatori si scarichino per diverse ore dopo aver scollegato l'apparecchio dalla rete elettrica.
+## Questioni di sicurezza
+Si spera che abbiate già letto la [pagina Wiki - La sicurezza è importante](./Principianti:-1.-Questioni-di-Sicurezza), così da avere una conoscenza di base delle principali aree di potenziale pericolo quando si utilizza una macchina laser.
+
+Questa sezione è pensata per offrire indicazioni su come verificare e, quando necessario, migliorare l’hardware delle macchine laser economiche, così da ridurre i rischi e garantirne un utilizzo più sicuro.
+
+La qualità costruttiva di molte macchine laser di fascia bassa può variare notevolmente e, in alcuni casi, i problemi riscontrati subito dopo l’apertura dell’imballo possono essere significativi. Alcuni difetti possono risultare pericolosi o addirittura potenzialmente letali.
+
+Non possiamo fornire una soluzione completa per ogni possibile situazione, ma possiamo offrirvi una panoramica delle verifiche e delle precauzioni essenziali per evitare rischi come scosse elettriche, danni alla vista, malfunzionamenti o risultati di scarsa qualità.
 
 #### Collegamenti elettrici
-Alcuni riferiscono che il cablaggio all'interno delle macchine K40 può essere mal eseguito (l'autore della versione inglese di questa pagina riferisce "_io ho trovato diversi fili non ben serrati quando ho ricevuto il mio_"). Pertanto, prima di alimentare la macchina, Controllate con attenzione i cablaggi, seguite tutti i fili e assicurarsi che i terminali (**tutti**) siano ben serrati.
+Alcuni utenti segnalano che il cablaggio interno delle macchine laser economiche può essere eseguito in modo approssimativo. Per questo motivo, prima di alimentare la macchina, è importante controllare con attenzione tutti i cablaggi: seguite ogni filo e verificate che **tutti** i terminali siano ben serrati.
 
-Non dimenticatevi di controllare anche il cablaggio all'interno dell'unità di ventilazione per verificare che i collegamenti siano corretti.
+Ricordate di controllare anche il cablaggio all’interno dell’unità di ventilazione, per assicurarvi che i collegamenti siano corretti e sicuri.
 
 #### Messa a terra
-È **essenziale** che la macchina K40 sia collegata correttamente a terra al fine di scongiurare eventuali folgorazioni accidentali causate dal danneggiamento di fili o da errori di cablaggio che possano mettere in contatto lo chassis metallico alla rete elettrica o alla sezione di alta tensioni del laser. Una cattiva messa a terra può ridurre la durata del laser.
+È **essenziale** che qualsiasi macchina laser sia collegata correttamente a terra, così da evitare folgorazioni accidentali dovute a cavi danneggiati o errori di cablaggio che potrebbero mettere in contatto lo chassis metallico con la rete elettrica o con la sezione ad alta tensione del laser. Una messa a terra inadeguata può anche ridurre la durata del sistema laser.
 
-L'utilizzo di macchine K40 (e macchine laser in genere) in ambienti o paesi in cui tutte le spine sono dotate di una messa a terra adeguata è da considerarsi misura sufficiente. In caso contrario se avete dei dubbi sulla bontà della presa di terra, fate controllare da un elettricista e se necessario installare una palina di terra vicino alla macchina K40 così da connetterla alla presa di terra sul reto dello chassis.
+L’utilizzo della macchina in paesi o ambienti in cui tutte le prese sono dotate di una messa a terra affidabile è generalmente sufficiente. Se avete dubbi sulla qualità dell’impianto di terra, fate verificare la presa da un elettricista qualificato e, se necessario, installate un punto di terra dedicato vicino alla macchina, collegandolo al terminale di messa a terra presente sul retro dello chassis.
 
-In una simile situazione è molto importante verificare che il collegamento a terra sul retro non sia stato isolato dal resto del telaio con la vernice. Svitatelo, raschiate la vernice intorno al foro e riavvitate la vite di serraggio. Verificare con un ohmmetro che la resistenza tra il telaio e il pin della messa a terra della rete sia di 0,0 ohm.
+In questi casi è importante controllare che il punto di collegamento a terra non sia isolato dal resto del telaio a causa della vernice. Svitate la vite, rimuovete la vernice intorno al foro e riavvitate il terminale. Verificate infine con un ohmmetro che la resistenza tra il telaio e il pin di terra della rete sia pari a 0,0 ohm.
 
 #### Collegamenti ad alta tensione
-Controllate con molta attenzione i cavi dell'alta tensione che collegano il tubo laser. Varie persone in Internet hanno segnalato connessioni di scarsa qualità, comunque sia è sempre bene effettuare un controllo attento. Si tratta di **alta tensione** 
+Controllate con molta attenzione i cavi ad alta tensione che collegano il tubo laser. Alcuni utenti segnalano che, nelle macchine laser economiche, queste connessioni possono essere realizzate in modo approssimativo. In ogni caso, è sempre prudente effettuare un’ispezione accurata.
+
+Ricordate che si tratta di **alta tensione**, quindi qualsiasi difetto o connessione non sicura può rappresentare un rischio significativo.
 
 ## Fumi
-La tossicità dei fumi di una lavorazione laser dipende dal materiale che si sta usando. Alcuni materiali possono essere davvero molto tossici, mentre altri producono solo odori sgradevoli. Sono pochi, se non addirittura nessuno, i materiali che possono essere lavorati in modo completamente sicuro, privi di odori senza il bisogno di un sistema di estrazione dei fumi.
+La tossicità dei fumi generati durante una lavorazione laser dipende dal materiale utilizzato. Alcuni materiali possono produrre vapori realmente pericolosi, mentre altri generano semplicemente odori sgradevoli. In ogni caso, sono pochissimi — se non inesistenti — i materiali che possono essere lavorati in totale sicurezza senza un sistema di estrazione adeguato.
 
-La ventola di aspirazione in dotazione è generalmente inadeguata; inoltre, essendo montata sul retro del laser, crea una pressione positiva nel tubo di scarico che va verso l'esterno e qualsiasi perdita in tale tubo immetterà dei fumi nella stanza dove si sta operando. Si consiglia pertanto l'aggiunta di una seconda ventola all'estremità del tubo di scarico per creare una pressione negativa nel tubo ed evitare questo problema. Usare, poi, del nastro isolante in schiuma per sigillare le varie aperture della macchina e per riempire l'ampio spazio tra la ventola (in dotazione) standard e il telaio, questo consente di migliorare il contenimento ed estrazione dei fumi.
+La ventola di aspirazione fornita con molte macchine laser economiche è generalmente insufficiente; inoltre, essendo spesso montata sul retro della macchina, tende a creare una pressione positiva nel tubo di scarico. Qualsiasi perdita nel condotto può quindi rilasciare fumi nell’ambiente di lavoro. Per questo motivo è consigliabile installare una seconda ventola all’estremità del tubo di scarico, così da creare una pressione negativa e migliorare l’estrazione. È utile anche applicare nastro isolante in schiuma per sigillare le aperture della macchina e ridurre le perdite d’aria, soprattutto nello spazio tra la ventola originale e il telaio.
 
-Il tubo di scarico, in plastica in dotazione è generalmente di scarsa qualità e abbastanza inutile. Considerando che uno in alluminio espandibile costa solo pochi euro, è sicuramente una miglioria fortemente consigliata
+Il tubo di scarico in plastica fornito di serie è spesso di qualità molto bassa e poco efficace. Sostituirlo con un condotto in alluminio flessibile, economico e più robusto, è una miglioria fortemente consigliata.
 
-Il condotto metallico che va dal pannello posteriore o laterale, a seconda delle macchine, modelli ect al piano di lavoro (letto) non è sempre posizionato o assemblato in modo ottimale. Si coniglia di verificare la presenza di documentazione in rete circa le possibili mogliorie e di apportare le modifiche che si reputano migliori per quella specifica macchina. 
-Un consiglio specifico è difficile già solo per la famiglia K40 a causa delle innumerevoli implementazioni presenti sul mercato, a maggior ragione per le altre macchine supportate da Meerk40t.
+Il condotto metallico interno (di alcune macchine, non presente in tutti i modelli e marche) che collega il pannello posteriore o laterale al piano di lavoro non è sempre assemblato o posizionato in modo ottimale. È utile cercare documentazione e suggerimenti online relativi al proprio modello e valutare eventuali modifiche per migliorare il flusso d’aria. Fornire indicazioni precise è difficile, data la grande varietà di configurazioni presenti sul mercato.
 
 ## Raffreddamento
-Il tubo laser delle macchine K40 (e di altri laser a CO2) è raffreddato ad acqua. Il flusso del liquido è **essenziale** per evitare guasti dovuti al surriscaldamento. La completa assenza dell'acqua o l'assenza di un flusso di ricircolo o dell'acqua troppo calda, porta ad danneggiamento o addirittura alla **rottura** del tubo. 
-Se il tubo raggiunge temperature troppo elevate, dapprima c'è un calo delle prestazioni, quindi un danneggiamento permanente del tubo stesso che ne accorcia la vita media e nei casi peggiori la rottura fisica del tubo con fuoriuscita del gas.
+Il tubo laser delle macchine a CO₂ è raffreddato ad acqua. Il flusso del liquido è **essenziale** per evitare guasti dovuti al surriscaldamento. L’assenza di acqua, la mancanza di circolazione o una temperatura dell’acqua troppo elevata possono causare danni gravi, fino alla **rottura** del tubo. 
 
-La maggior parte dei laser della famiglia K40 (ma anche altri) è dotata di tubi per l'acqua e di una pompa per la circolazione dell'acqua. Solitamente non viene fornito alcun serbatoio o un sistema di raffreddamento specifico. 
-Come dicevamo il tubo laser **deve essere raffreddato** e per evitare di ridurre in modo significativo la durata dello stesso, è importante mantenerlo al di sotto dei 25°C durante l'uso.
-_In genere si consiglia una temperatura compresa tra i 15°C e i 20°C_, pertanto, anche se questa avvertenza non riguarda la sicurezza in senso stretto, la creazione di un serbatoio d'acqua e i metodi su come mantenere l'acqua all'interno del serbatoio entro l'intervallo di temperatura consigliata sono una parte essenziale della messa in funzione della macchina laser.
+Quando il tubo raggiunge temperature eccessive, si verifica prima un calo delle prestazioni, poi un danneggiamento permanente che ne riduce drasticamente la durata e, nei casi peggiori, la rottura fisica con fuoriuscita del gas interno.
 
-Come serbatoio si può utilizzare un contenitore di plastica da 50 litri come questo:
+La maggior parte delle macchine laser economiche è dotata di tubi per l’acqua e di una piccola pompa di circolazione, ma raramente viene fornito un serbatoio o un sistema di raffreddamento adeguato. Poiché il tubo laser **deve essere raffreddato**, è importante mantenerlo sotto i 25°C durante l’uso.  
+_In genere si consiglia una temperatura compresa tra 15°C e 20°C._  
+
+Anche se non si tratta di una questione di sicurezza in senso stretto, la realizzazione di un serbatoio d’acqua e l’adozione di un metodo per mantenere la temperatura entro l’intervallo consigliato sono aspetti fondamentali per la corretta messa in funzione della macchina laser.
+
+Come serbatoio si può utilizzare un contenitore di plastica da circa 50 litri, facilmente reperibile ed economico.
 
 ![image](https://user-images.githubusercontent.com/3001893/127775469-04944050-076a-4864-a1d8-904f013b60e9.png)
 
-Ma anche altre soluzioni possono essere adottate. Rimanendo tuttavia all'esempio della foto, possiamo praticare due fori su un'estremità del coperchio per far passare i tubi e quindi collegare il tutto a una pompa ad immersione d'acquario. Questa forse la soluzione più semplice, ma a seconda della manualità e delle capacità personali ci si può dilettare nella soluzione che più ci piace, magari dopo un breve tour informativo in Internet
+Ma esistono naturalmente molte altre soluzioni possibili. Restando sull’esempio illustrato, si possono praticare due fori sul coperchio del serbatoio per far passare i tubi e collegare il tutto a una pompa ad immersione per acquari. Questa è probabilmente la soluzione più semplice, ma in base alla propria manualità e alle proprie preferenze è possibile realizzare sistemi più elaborati, magari dopo un breve giro di ricerca online.
 
-È importante che l'acqua utilizzata sia non conduttiva, acqua distillata, osmotizzata, deionizzata. Il modo più semplice per ottenere questo risultato è utilizzare acqua deionizzata (acquistabile in bottiglie da 5 litri presso negozi e supermercati - presso il LIDL è reperibile circa 0,70 € a bottiglia). 
-Se l'acqua del rubinetto è sufficientemente dolce o addolcita potrebbe essere adatta anche quella (è tuttavia consigliabile un test di conducibilità il risultato dovrebbe essere < 5-10 microSiemens). 
-La lunga permanenza dell'acqua in un serbatoio plastico e trasparente può favorire formazioni algali, per cuoi potrebbe rendersi necessario aggiungere all'acqua un prodotto chimico [antialghe](#Nota) non conduttivo, tuttavia è consigliabile il cambio periodico dell'acqua, che oltre a garantire sempre valori di conducibilità bassi, riduce al minimo il problema delle alghe (magari lavando bene il serbatoio prima di riempirlo di nuovo).
+È importante utilizzare acqua non conduttiva: distillata, osmotizzata o deionizzata. Il metodo più semplice è acquistare acqua deionizzata in bottiglie da 5 litri, facilmente reperibile nei supermercati a basso costo.  
+Se l’acqua del rubinetto è molto dolce o addolcita, potrebbe essere utilizzabile, ma è consigliabile effettuare un test di conducibilità: il valore dovrebbe essere inferiore a 5–10 microSiemens.
 
-Qualora il un clima in cui siete renda difficile mantenere la temperatura dell'acqua al di sotto dei 20°C-25°C, avrete bisogno di una qualche forma di raffreddamento. A tale scopo, per raffreddare l'acqua possiamo usiamo i pacchetti del ghiaccio usati per mantenere il freddo nei contenitori termici. ma anche delle bottiglie d'acqua ghiacciate vanno bene allo scopo. Tuttavia ci sono persone che investono in tecnologia per la refrigerazione dell'acqua. Ecco un elenco non certo esaustivo di possibili soluzioni:
+La permanenza prolungata dell’acqua in un serbatoio plastico e trasparente può favorire la formazione di alghe. In questi casi può essere utile aggiungere un prodotto chimico **antialghe** non conduttivo. Tuttavia, è comunque consigliabile sostituire periodicamente l’acqua: questo mantiene bassa la conducibilità e riduce al minimo la crescita algale (lavando accuratamente il serbatoio prima di riempirlo nuovamente).
 
-* Se l'acqua del rubinetto è sufficientemente dolce e pura, fatela scorrere nel serbatoio e aggiungete un tubo di troppo pieno.
-* Riciclate un refrigeratore per dispenser d'acqua da ufficio.
-* Riciclate un frigorifero in miniatura.
-* Utilizzare pannelli Peltier/elettrotermici (per laser da qualche decina di watt i risultati sono piuttosto inconsistenti, il calore prodotto è molto superiore alla capacità di refrigerazione delle celle).
-* Utilizzare un radiatore per il raffreddamento ad acqua della CPU del computer (dipende sempre dalla potenza e dal tempo di lavoro del laser, video riferiscono di eccelsi risultati, ma la Fisica è Fisica).
-* Utilizzare un “refrigeratore d'acqua” CW-3000 (è refrigeratore con scambio acqua-aria. Limitata efficienza in caso di temperature ambientali sostenute, estive insomma, ma anche primaverili) o CW-5200 (sicuramente più efficiente del precedente, ma molto più costoso. Dotato di sistema di refrigerazione autonomo).
-* Usare un refrigeratore d'acqua per acquari (da ragionare attentamente sulla capacità di refrigerazione, tempo di lavorazione, ambiente).
-* Riciclare un condizionatore d'aria da finestra.
+Se il clima della vostra zona rende difficile mantenere la temperatura dell’acqua sotto i 20–25°C, sarà necessario adottare un sistema di raffreddamento. Una soluzione semplice consiste nell’utilizzare pacchetti di ghiaccio per borse termiche o bottiglie d’acqua congelate.  
+Alcuni utenti preferiscono invece investire in sistemi più avanzati per la refrigerazione dell’acqua. Ecco un elenco non esaustivo di possibili soluzioni:
 
-Poiché l'acqua si espande quando si congela, è consigliabile prestare attenzione a questo fattore. In inverno o in periodi di freddo particolare dovete anche assicurarvi che l'acqua nel tubo laser non congeli, causando la rottura del tubo laser. A scopo cautelativo, possibile aggiungere un antigelo non conduttivo al serbatoio dell'acqua o scaricare l'acqua dal tubo quando si presenta il rischio un simile rischio.
+* Se l’acqua del rubinetto è sufficientemente dolce e pura, è possibile farla scorrere direttamente nel serbatoio e aggiungere un tubo di troppo pieno.
+* Riciclare un refrigeratore per dispenser d’acqua da ufficio.
+* Riciclare un frigorifero in miniatura.
+* Utilizzare pannelli Peltier/elettrotermici (per laser di potenza medio‑bassa i risultati sono spesso deludenti: il calore generato supera la capacità di raffreddamento delle celle).
+* Utilizzare un radiatore per sistemi di raffreddamento a liquido per CPU (l’efficacia dipende dalla potenza del laser e dalla durata delle lavorazioni; alcuni utenti riportano ottimi risultati, ma i limiti fisici restano).
+* Utilizzare un refrigeratore d’acqua tipo CW‑3000 (raffreddamento acqua‑aria, efficienza limitata con temperature ambientali elevate) o CW‑5200 (più efficiente grazie al sistema di refrigerazione attivo, ma anche più costoso).
+* Usare un refrigeratore d’acqua per acquari, valutando attentamente la capacità di raffreddamento in relazione alla potenza del laser, alla durata delle sessioni di lavoro e alla temperatura dell’ambiente.
+* Riciclare un condizionatore d’aria da finestra come sistema di raffreddamento dedicato.
+
+Poiché l’acqua si espande quando congela, è importante prestare attenzione a questo aspetto. Durante l’inverno, o in periodi particolarmente freddi, è necessario assicurarsi che l’acqua all’interno del tubo laser non geli, poiché ciò potrebbe causarne la rottura.
+
+Per precauzione, è possibile aggiungere al serbatoio un antigelo non conduttivo, oppure svuotare completamente il circuito quando esiste il rischio di congelamento.
 
 **Nota**
 Come antialghe e anticongelante si può aggiungere il 10-20% di PURO glicole etilenico o glicole propilenico. Non utilizzare fluidi per automobili o simili in quanto additivati con sostanze elettricamente conduttive. Cambiare l’acqua periodicamente. L’inevitabile aumento della conduttività peggiora le prestazioni dell’alimentatore, soprattutto quando opera a bassa potenza o a impulsi (es. incisione e marcatura)
