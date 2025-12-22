@@ -164,6 +164,8 @@ Alcuni utenti installano anche un piccolo soppressore d’incendio all’interno
 > * Fine corsa
 > * Tensione della cinghia (indicazioni nel dettaglio)
 > * Allineamento del sistema di traslazione e del letto
+> * Messa a fuoco
+> * Fori nel fondo del telaio della K40
  
 ## Qualità del taglio/incisione
 Il raggio emesso dal laser è un fascio di luce invisibile molto sottile, con una lunghezza d’onda costante; questa caratteristica fa sì che non diverga come la luce di una torcia. Il fascio viene riflesso da tre o quattro specchi (a seconda della configurazione della macchina) e attraversa una lente che lo mette a fuoco prima di colpire il materiale in un punto estremamente piccolo.
@@ -213,9 +215,9 @@ In sostanza, i passaggi sono i seguenti:
 
 **b.** Applicare ora del nastro adesivo sul secondo specchio, quello che si muove avanti e indietro sul sistema di traslazione (vale lo stesso accorgimento della monetina). Posizionare il secondo specchio vicino al primo e regolare il primo specchio (tramite le tre viti di basculamento) affinché il fascio colpisca il secondo specchio al centro. Successivamente spostare il secondo specchio nella posizione più lontana e verificare se il punto di bruciatura si sposta. È consigliabile effettuare anche posizioni intermedie con relativi impulsi.
 
-*Un leggero disallineamento può far uscire il fascio dallo specchio, colpendo oggetti nella stanza o chi sta effettuando la regolazione. Per maggiore sicurezza, è utile posizionare un pannello di cartone dietro il secondo specchio come scudo: in caso di deviazioni importanti, protegge persone e oggetti e permette anche di valutare l’entità dello scostamento.
+*Un leggero disallineamento può far uscire il fascio dallo specchio, colpendo oggetti nella stanza o chi sta effettuando la regolazione. Per maggiore sicurezza, è utile posizionare un pannello di cartone dietro il secondo specchio come scudo: in caso di deviazioni importanti, protegge persone e oggetti e permette anche di valutare l’entità dello scostamento.*
 
-Regolare il primo specchio, sia in orizzontale che in verticale, affinché il punto rimanga sempre nella stessa posizione centrale lungo tutto il percorso. Idealmente il fascio dovrebbe colpire il centro del secondo specchio; se ciò non avviene, potrebbe essere necessario regolare la posizione del laser, la base di montaggio del primo specchio o quella del secondo.*
+*Regolare il primo specchio, sia in orizzontale che in verticale, affinché il punto rimanga sempre nella stessa posizione centrale lungo tutto il percorso. Idealmente il fascio dovrebbe colpire il centro del secondo specchio; se ciò non avviene, potrebbe essere necessario regolare la posizione del laser, la base di montaggio del primo specchio o quella del secondo.*
 
 **c.** Applicare del nastro adesivo sull’apertura della testa mobile in cui entrerà il fascio laser. È consigliabile rimuovere lente e specchio della testa per evitare di sporcarli con residui di combustione. Regolare l’angolo del secondo specchio, sia in orizzontale che in verticale, affinché il punto rimanga nella stessa posizione lungo tutto il percorso. Se il punto non è centrato nell’apertura, potrebbe essere necessario regolare la posizione della testa sul sistema di traslazione o intervenire nuovamente sul primo o sul secondo specchio, o sulla posizione del laser stesso.
 
@@ -236,34 +238,34 @@ L’immagine è tratta dal [blog](http://dck40.blogspot.com/2013/02/post-by-nyco
 La lente di focalizzazione delle macchine laser di cui trattiamo su un lato è piatta d'altro convessa. La direzione in cui **deve essere montata** all'interno della testa del laser è con la **parte convessa verso l'alto**, nella direzione  di arrivo del fascio.
 
 ## Messa a fuoco
-Sebbene il fascio laser sia un fascio di luce parallelo e stretto (cioè rimane della stessa larghezza mentre si allontana dal laser), non è abbastanza piccolo per bruciare il materiale in modo davvero efficace. Per questo motivo, le macchine laser sono dotato di una lente nella parte inferiore della testa per mettere a fuoco il raggio laser in un punto ancora più piccolo.
+Sebbene il fascio laser sia un raggio di luce relativamente parallelo e stretto, non è comunque abbastanza piccolo da garantire una combustione efficace del materiale. Per questo motivo le macchine laser sono dotate di una lente, posizionata nella parte inferiore della testa, che concentra il fascio in un punto molto più ridotto.
 
-Su una macchina laser c'è una distanza specifica sotto la testa del laser in cui il fascio è finemente focalizzato in un piccolo punto. Al di sopra o al di sotto di questa distanza, il punto sarà più grande e meno concentrato.
+Ogni macchina laser ha una distanza specifica sotto la testa in cui il fascio risulta perfettamente focalizzato in un punto minimo. Al di sopra o al di sotto di questa distanza, il punto di impatto diventa più grande e meno concentrato, riducendo l’efficacia del taglio o dell’incisione.
 
-L'altezza del piano su cui si appoggia il materiale dovrà ovviamente essere inferiore a tale distanza in base allo spessore del materiale che si sta lavorando e se si utilizzano materiali diversi di spessore diverso, l'altezza del piano dovrà variare di conseguenza. Solitamente il punto di fuoco deve essere posizionato a metà del materia.
+L’altezza del piano su cui poggia il materiale deve quindi essere regolata in funzione dello spessore del materiale stesso: materiali più spessi richiedono un piano più basso, materiali sottili un piano più alto. In generale, il punto di fuoco dovrebbe trovarsi approssimativamente a metà dello spessore del materiale.
 
-Definire “inutile” il piano di lavoro fornito con la K40 (ma anche altre macchine) sarebbe riduttivo. Si tratta di un piano ad altezza fissa con un'apertura rettangolare molto, molto più piccola dell'area del sistema di traslazione del laser.
-
-![image](https://user-images.githubusercontent.com/3001893/120121012-13b94c80-c199-11eb-9296-f68bb4948329.png) ![image](https://user-images.githubusercontent.com/3001893/120121088-7579b680-c199-11eb-8eef-0b612e1e1bb7.png)
-
+Definire “inutile” il piano di lavoro fornito con la K40 (e con molte altre macchine simili) sarebbe eccessivo, ma è innegabile che presenti limiti significativi: è un piano a altezza fissa e con un’apertura rettangolare molto più piccola dell’area effettiva coperta dal sistema di traslazione del laser.
 Alcune persone hanno escogitato metodi elaborati per variare la distanza focale montando l'obiettivo in un supporto mobile. Altri usano un [letto ad altezza variabile](#letto-ad-altezza-variabile) per ottenere lo stesso risultato.
 
 ## Fumo
-L'aspiratore (o gli aspiratori) creeranno un certo flusso d'aria attraverso il letto, ma in genere non è abbastanza forte o lamellare per rimuovere costantemente e rapidamente il fumo dall'area di combustione (dove tra l'altro può disperdere il fascio laser) ed evitare che sporchi gli specchi e la lente. 
+L’aspiratore (o gli aspiratori) genera un certo flusso d’aria attraverso il piano di lavoro (letto in inglese), ma in genere non è né abbastanza forte né sufficientemente lamellare da rimuovere in modo costante e rapido il fumo prodotto dalla combustione. Questo non solo può disperdere il fascio laser, riducendo la qualità del taglio o dell’incisione, ma può anche depositare residui sugli specchi e sulla lente.
 
-Si dovrebbe prendere in considerazione l'installazione di sistemi di [smoke assist e/o air assist](#smoke-and-air-assist). Migliorare il flusso d'aria predefinito allargando le aperture per l'aria nella parte anteriore del coperchio (o mantenendo il coperchio leggermente aperto), anche aggiungendo anche ulteriori ventole e condotti d'aria all'interno del coperchio.
+È consigliabile valutare l’installazione di sistemi di [smoke assist e/o air assist](#smoke-and-air-assist). Anche il flusso d’aria predefinito può essere migliorato ampliando le aperture frontali del coperchio (o mantenendo il coperchio leggermente aperto) e aggiungendo ulteriori ventole o condotti d’aria all’interno della macchina.
 
-La modifica dei flussi d'aria, le migliorie da apportare, dall'estrazione dei fumi alle modifiche al letto, sono da analizzare e perfezionare a seconda della macchina, che può avere notevoli differenze costruttive da quella qui sommariamente descritta. Si rammenta che anche all'interno della famiglia K40 vi sono grandi differenze a maggior ragione per le altre macchine supportate da Meerk40t.
-Un manuale completo ed esaustivo sarebbe piuttosto difficile da realizzare, anche se _non impossibile con il contributo di tutti._
+Le modifiche ai flussi d’aria — dall’estrazione dei fumi alle modifiche del piano di lavoro — devono essere analizzate e ottimizzate in base alla macchina specifica, che può presentare differenze costruttive significative rispetto al modello qui descritto. Si ricorda che anche all’interno della famiglia K40 esistono varianti molto diverse tra loro, e ciò vale ancor più per le altre macchine supportate da Meerk40t.
+
+Un manuale completo ed esaustivo sarebbe difficile da realizzare, anche se *non impossibile con il contributo di tutti*.
 
 ### Bruciatura con carbonizzazione
-Quando si esegue una lavorazione, invece di bruciare il materiale e rilasciare piccole particelle sotto forma di ceneri, il raggio laser può far sì che il materiale prenda fuoco nel punto in cui si trova il raggio laser, dando origine a una fiamma visibile (come quella di una candela) anziché a un semplice punto luminoso.
+Durante la lavorazione può accadere che, invece di bruciare il materiale rilasciando piccole particelle sotto forma di cenere, il raggio laser inneschi una vera e propria fiamma nel punto di impatto. In questo caso si osserva una fiamma visibile (simile a quella di una candela) anziché un semplice punto luminoso.
 
-Esistono vari modi per attenuare questo fenomeno:
+Esistono diversi modi per attenuare questo fenomeno:
 
-* Ridurre la potenza o aumentare la velocità di movimento del laser per ridurre il tempo necessario al materiale per riscaldarsi e prendere fuoco. Tuttavia, poiché lo scopo del laser è quello di bruciare, questo è controproducente. O va valutato con attenzione. Piccole variazione sono tollerate e magati migliorano i risultati della lavorazione, ma è probabile che anche che soprattutto nelle lavorazioni di taglio l'operazione non si esegua correttamente.
-* Inumidire il materiale, il laser è ancora abbastanza potente da bruciare il materiale nel punto in cui viene colpito. Se è umido il rischio di fiamme si riduce, tuttavia un eccesso di l'umidità del materiale impedisce di catturare la luce.
-* Un forte getto d'aria diretto verso il punto in cui il laser colpisce il materiale spegne efficacemente la fiamma.
+* Ridurre la potenza o aumentare la velocità di movimento del laser, così da diminuire il tempo necessario al materiale per surriscaldarsi e prendere fuoco. Tuttavia, poiché lo scopo del laser è comunque bruciare il materiale, questa soluzione va valutata con attenzione: piccole variazioni possono migliorare il risultato, ma soprattutto nelle operazioni di taglio è probabile che la lavorazione non venga completata correttamente.
+
+* Inumidire leggermente il materiale. Il laser è comunque abbastanza potente da bruciarlo nel punto di impatto, ma l’umidità riduce il rischio di fiamme. Un eccesso di umidità, però, impedisce al materiale di assorbire correttamente la luce, compromettendo la qualità della lavorazione.
+
+* Utilizzare un forte getto d’aria diretto sul punto in cui il laser colpisce il materiale: questo spegne efficacemente eventuali fiamme e riduce la carbonizzazione.
 
 ## Carbonizzazione per riflessione
 Durante il taglio il raggio laser può riflettersi dalla superficie del letto (griglia, coltelli, ecc.) e quindi sulla  parte inferiore del materiale, carbonizzando in parte le aree che poggiano sulla griglia. Questo fenomeno è particolarmente evidente quando si taglia il legno.
@@ -278,41 +280,50 @@ Durante il taglio il raggio laser può riflettersi dalla superficie del letto (g
 6. [Fotocamera](#Fotocamera)
 
 ## Letto ad altezza variabile
-C'è chi come come @Sophist-UK (curatore della Wiki in inglese) con ingegno e un po' di pazienza si è attrezzato per realizzare un letto ad altezza variabile e chi si rivolge a soluzioni pronte o a progetti sviluppati da altri
-Un letto 'solido', una lamiera non è generalmente considerato una buona scelta perché non c'è spazio sotto la parte inferiore del materiale e si può ottenere una carbonizzazione importante per riflessione importante quando si taglia. 
-Le alternative sono la griglia, nido d'ape o a coltelli (più barre verticali tenute insieme da tondi metalli orizzontali che le attraversano). Quale sia la scelta migliore per voi, dipende dai materiali che userete e da quanto sono flessibili. 
+C’è chi, come @Sophist-UK (curatore della Wiki in inglese), con ingegno e un po’ di pazienza si è costruito un letto ad altezza variabile, e chi preferisce affidarsi a soluzioni già pronte o a progetti sviluppati da altri.
+
+Un letto “solido”, ad esempio una semplice lamiera, non è generalmente una buona scelta: non lascia spazio sotto la parte inferiore del materiale e può causare una carbonizzazione significativa per riflessione durante il taglio.
+
+Le alternative più comuni sono la griglia a nido d’ape o il piano a coltelli (costituito da più barre verticali tenute insieme da tondi metallici orizzontali). La scelta migliore dipende dai materiali che utilizzerete e dalla vostre specifiche necessità.
 
 ## Fori nel fondo del telaio della K40
-Sul fondo delle macchine K40 e non solo c'è un foro, una apertura più o meno grande. Questa apertura permette o può permettere al fascio laser di passare oltre la macchina e colpire la superfice del piano di appoggio, danneggiando la superfice o costituendo un potenziale pericolo. Si consiglia di tappare o comunque interrompere il passaggio del fascio laser pur mantenendo un certo passaggio d'aria, se necessario alla ventilazione (si rammenti i consigli sulla ventilazione ed estrazione dei fumi)
+A prescindere dal tipo di macchina, fori, aperture e qualsiasi altra apertura deve essere valutata nell’ottica della sicurezza e della ventilazione. Le aperture presenti di serie non garantiscono sempre un flusso d’aria adeguato o un livello adeguato di sicurezza. Per le K40 si rimanda alla wiki inglese o a ricerche mirate basate sul proprio modello.
 
 ## Rotelle
-Alcune macchine della famiglia K40 sono dotata di rotelle, si consiglia di sostituirle con piedini per mobili M10 recuperabili presso un ferramenta o uno dei tanti centro 'fai da te'.
+Alcune macchine della famiglia K40 sono dotate di rotelle; si consiglia di sostituirle con piedini per mobili M10, facilmente reperibili presso un ferramenta o nei comuni centri “fai da te”.
 
 ## Amperometro
-Quasi tutte le macchine laser hanno un milliamperometro analogico. Se non ce non presente, non sarebbe male provvedere all'istallazione (anche digitale).
+Quasi tutte le macchine laser sono dotate di un milliamperometro analogico. Se non è presente, è consigliabile installarne uno (anche digitale), poiché consente di monitorare correttamente la corrente del tubo laser.
 
 ![immagine](https://user-images.githubusercontent.com/3001893/120121608-47e23c80-c19c-11eb-87b9-186417b41e02.png)
 
-Per non accorciare la vita del laser, si deve mantenere la corrente al di sotto di circa 15-20 mA (dipende dai tubi. Si faccia una specifica ricerca per il modello di tubo montato). 
-Tuttavia, il display digitale di potenza di alcune macchine K40 indicano il valore in percentuale della potenza teorica totale (il laser K40 è solitamente un laser da 35 W nonostante il nome), e questa potenza è estremamente fuorviante poiché ha poca relazione con la potenza laser effettivamente generata e che comunque è abbastanza fluttuante. 
-Alcune persone che hanno comparato il valore di potenza con quello in milliampere affermano che con livello di potenza del 30% registrato sul display si può raggiungere la corrente massima. In tale modalità operativa, la durata del tubo può ridursi rapidamente. 
-Quindi, se non hai un misuratore di milliampere, ti consigliamo di mantenerti sotto il 30% a meno che tu non voglia acquistare nuovo tubo laser.
+Per non accorciare la vita del laser, è necessario mantenere la corrente al di sotto di circa 15–20 mA (il valore esatto dipende dal modello di tubo; è quindi opportuno effettuare una ricerca specifica per il tubo installato).
+
+Il display digitale di potenza presente su alcune macchine K40 indica una percentuale della potenza teorica totale (il laser K40 è solitamente un 35 W, nonostante il nome), ma questo valore è estremamente fuorviante: ha poca relazione con la potenza laser effettivamente generata, che peraltro può variare in modo significativo.
+
+Alcuni utenti che hanno confrontato la percentuale indicata dal display con la corrente reale misurata in milliampere riportano che, con un valore del 30% sul display, si può già raggiungere la corrente massima consentita dal tubo. In queste condizioni la durata del tubo può ridursi rapidamente.
+
+Pertanto, se non si dispone di un misuratore di milliampere, è prudente mantenersi sotto il 30% di potenza, a meno di essere pronti a sostituire il tubo laser.
+
+[Aggiungere articolo a riguardo]
 
 ### Fumo e aria assist
-L'assiste ad aria è un piccolo getto d'aria aria diretto nel punto focale del laser per soffiare via il fumo e aiutare il raggio laser a colpire il materiale in modo pulito senza fumo. Evitando problemi quali la riduzione della potenza o sfocando il fascio che con dimensioni maggiorate perdi di efficienza. Inoltre aiuta a spegnere eventuali fiamme che causano carbonizzazione. 
-L'assiste ad aria può essere integrato nella testa o aggiunto con un cappuccio che si adatta alla testa esistente. In alternativa un getto d'aria altamente direzionale posizionato con cura al lato della testa svolge questo compito.
-L'assiste al fumo è simile ma con un getto d'aria più ampio progettato per soffiare via il fumo dalla lente e dagli specchi verso lo sfiato di estrazione e ridurre le macchie di fumo sul materiale. È in genere fornito da ventole aggiuntive montate sulla custodia (ad esempio all'interno del coperchio dove presenti i fori di sfiato) e/o con un getto d'aria più ampio da un tubo montato sulla testa laser.
+L’air assist è un piccolo getto d’aria diretto nel punto focale del laser, con lo scopo di soffiare via il fumo e permettere al raggio di colpire il materiale in modo pulito. In questo modo si evitano problemi come la riduzione della potenza effettiva o l’allargamento del fascio, che ne diminuisce l’efficienza. Inoltre, il getto d’aria aiuta a spegnere eventuali fiamme che possono generare carbonizzazione.
+
+L’air assist può essere integrato direttamente nella testa del laser oppure aggiunto tramite un cappuccio che si adatta alla testa esistente. In alternativa, un getto d’aria molto direzionale, posizionato con cura lateralmente alla testa, può svolgere la stessa funzione.
+
+Lo smoke assist è simile, ma utilizza un getto d’aria più ampio, progettato per allontanare il fumo dalla lente e dagli specchi e convogliarlo verso lo sfiato di estrazione, riducendo anche le macchie di fumo sul materiale. È generalmente ottenuto tramite ventole aggiuntive montate sulla custodia (ad esempio all’interno del coperchio, in corrispondenza dei fori di sfiato) e/o tramite un getto d’aria più ampio proveniente da un tubo montato sulla testa laser.
 
 ### Fotocamera
-MeerK40t ha la capacità di usare una fotocamera installata nel coperchio della tua macchina laser per aiutarti a allineare il disegno su un punto specifico del materiale in modo esatto.
+MeerK40t può utilizzare una fotocamera installata nel coperchio della macchina laser per aiutarti ad allineare con precisione il disegno sul punto desiderato del materiale.
 
 ## Pagina successiva
-Ci auguriamo che questo ti abbia aiutato a preparare l'hardware della tua macchina per la tua prima masterizzazione. Ora è il momento di [Installare MeerK40t](./Principianti:-3.-Installare-MeerK40t).
+Ci auguriamo che questa sezione ti abbia aiutato a preparare l’hardware della tua macchina per la tua prima lavorazione. Ora è il momento di procedere con l’installazione di MeerK40t: [Installare MeerK40t](./Principianti:-3.-Installare-MeerK40t).
 
-Se si desidera tornare all'[indice della sezione principianti](./Principianti:-0.-Index) fare clic su [qui](./Principianti:-0.-Index).
+Per tornare all'[indice della sezione principianti](./Principianti:-0.-Index) 
 
 
 ---
 ### Autori
-Il team di MeerK40t è grato per l'aiuto di [@Sophist-UK](https://github.com/Sophist-UK) e [@tiger12506](https://github.com/tiger12506) nella creazione di questa pagina. Se **pensi** che possa essere ulteriormente migliorata, sentiti libero di modificare la pagina e aggiungere il tuo userid a questa lista. 😃
+Il team di MeerK40t è grato per l'aiuto di [@Sophist-UK](https://github.com/Sophist-UK), [@tiger12506](https://github.com/tiger12506) e @Betaeta per la creazione di questa pagina. Se **pensi** che possa essere ulteriormente migliorata, sentiti libero di modificare la pagina e aggiungere il tuo userid a questa lista. 😃
 
