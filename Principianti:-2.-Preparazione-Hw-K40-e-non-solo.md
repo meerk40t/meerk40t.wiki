@@ -109,8 +109,7 @@ Come antialghe e anticongelante è possibile aggiungere al circuito il 10–20% 
 
 Sarebbe preferibile fissare il termistore a un tratto di tubo metallico, così da garantire una buona conducibilità termica. Per farlo, si può inserire un breve segmento di tubo metallico sulla linea di uscita dell’acqua, interrompendo il tubo in gomma o silicone. Il termistore può quindi essere fissato saldamente al tubo con nastro o fascette, e successivamente isolato con neoprene, nastro isolante in schiuma o altro materiale termoisolante.
 
-Un’altra soluzione consiste nell’utilizzare un supporto che permetta di posizionare il sensore a diretto contatto con l’acqua, migliorando la precisione della misurazione. Un esempio è il dispositivo progettato da **@Sophist** (curatore della MKwiki inglese), disponibile su Thingiverse:  
-https://www.thingiverse.com/thing:4565279  
+Un’altra soluzione consiste nell’utilizzare un supporto che permetta di posizionare il sensore a diretto contatto con l’acqua, migliorando la precisione della misurazione. Un esempio è il dispositivo progettato da *@Sophist* (curatore della MKwiki inglese), disponibile su [Thingiverse](https://www.thingiverse.com/thing:4565279)  
 Questa soluzione consente al termistore di misurare la temperatura dell’acqua in modo molto più accurato rispetto al semplice contatto esterno con il tubo.
 
 ![image](https://user-images.githubusercontent.com/3001893/127776127-7d0c0c64-3fc9-4cb6-96b3-4c5d60a6889b.png)
@@ -134,8 +133,7 @@ A seconda dell’intensità della combustione e del materiale trattato, la zona 
 Anche con il coperchio abbassato, questo punto può risultare visibile attraverso la finestra “protettiva” e può comunque **danneggiare gli occhi**.
 
 Questo è probabilmente l’aspetto più pericoloso per la salute tra quelli legati all’uso di una macchina laser, ed è anche uno dei più semplici da gestire con le giuste precauzioni.  
-Se non siete certi della pericolosità della luce emessa, potete guardare questo video dimostrativo:  
-https://www.youtube.com/watch?v=-wXApAAh8xA
+Se non siete certi della pericolosità della luce emessa, potete guardare questo [video](https://www.youtube.com/watch?v=-wXApAAh8xA) dimostrativo.  
 
 Assicuratevi quindi di tenere sempre il coperchio abbassato durante la lavorazione e procuratevi occhiali di sicurezza specifici per laser CO₂, da indossare ogni volta che osservate l’interno della macchina attraverso la finestra.
 
@@ -156,8 +154,7 @@ Le precauzioni minime da adottare per ridurre il rischio di incendio sono:
 * Rimanere nella stessa stanza della macchina laser durante il funzionamento, così da poter intervenire immediatamente in caso di problemi.
 * Tenere un estintore a CO₂ a portata di mano.
 
-Alcuni utenti installano anche un piccolo soppressore d’incendio all’interno della macchina. L’argomento è trattato più in dettaglio qui:  
-https://github.com/meerk40t/meerk40t/wiki/Principianti:-1.-Questioni-di-Sicurezza#Rischio-di-incendio
+Alcuni utenti installano anche un piccolo soppressore d’incendio all’interno della macchina. L’argomento è trattato più in dettaglio [qui](https://github.com/meerk40t/meerk40t/wiki/Principianti:-1.-Questioni-di-Sicurezza#Rischio-di-incendio).  
 
 > [!NOTE]
 > L’autore della wiki inglese tratta una serie di aspetti legati alla K40, molti dei quali sono applicabili anche ad altre macchine della stessa
@@ -165,56 +162,45 @@ https://github.com/meerk40t/meerk40t/wiki/Principianti:-1.-Questioni-di-Sicurezz
 > generare errori o ambiguità. Si consiglia quindi di consultare la versione inglese originale o di effettuare ricerche specifiche sugli argomenti 
 > trattati, che riporto comunque nell’elenco seguente.
 > * Fine corsa
+> * Tensione della cinghia (indicazioni nel dettaglio)
+> * Allineamento del sistema di traslazione e del letto
  
 ## Qualità del taglio/incisione
-Il raggio che esce dal laser è un fascio di luce invisibile molto sottile e con con una lunghezza d'onda constate (questo fa si che non diverga come il fascio di luce di una torcia). Viene riflesso da tre/quattro specchi (dipende dalle configurazioni/macchine), passa attraverso una lente che lo mette a fuoco prima di colpire il materiale in un piccolo, piccolissimo punto. Ci sono diversi fattori che possono causare un problemi:
+Il raggio emesso dal laser è un fascio di luce invisibile molto sottile, con una lunghezza d’onda costante; questa caratteristica fa sì che non diverga come la luce di una torcia. Il fascio viene riflesso da tre o quattro specchi (a seconda della configurazione della macchina) e attraversa una lente che lo mette a fuoco prima di colpire il materiale in un punto estremamente piccolo.
 
+Esistono diversi fattori che possono compromettere la qualità del taglio o dell’incisione:
 1. [Pulizia degli specchi e delle lenti](#pulizia-degli-specchi-e-delle-lenti)
 2. [Tensione della cinghia](#tensione-della-cinghia)
 3. [Allineamento del sistema di traslazione e del letto](#allineamento-del-sistema-di-traslazione-e-del-letto)
-4. [Allineamento di laser e specchi](#Allineamento-di-laser-e-specchi)
-5. [Orientamento lente](#Orientamento-lente)
-6. [Messa a fuoco](#Messa-a-fuoco)
+4. [Allineamento di laser e specchi](#allineamento-di-laser-e-specchi)
+5. [Orientamento della lente](#orientamento-della-lente)
+6. [Messa a fuoco](#messa-a-fuoco)
 7. [Fumo](#fumo)
-8. [Bruciatura carbonizzazione](#bruciatura-carbonizzazione)
-9. [Riflesso carbonizzato](#riflessione-caratterizzazione)
+8. [Bruciatura / carbonizzazione](#bruciatura-carbonizzazione)
+9. [Riflesso carbonizzato](#riflesso-carbonizzato)
 
 ## Pulizia degli specchi e della lente
-All'arrivo della macchina laser, è molto probabile che gli specchi e la lente siano piuttosto sporchi. Se si accende il laser con le parti ottiche sporche, la sporcizia presente sulla superficie assorbe l'energia del laser nel punto in cui colpisce lo specchio, lente o entrambi, ciò può causare, come minimo, macchie di bruciatura ma si può portare alla rottura dello specchio o della lente. 
+All’arrivo della macchina laser è molto probabile che gli specchi e la lente siano piuttosto sporchi. Se si accende il laser con le parti ottiche contaminate, la sporcizia presente sulla superficie assorbe l’energia del fascio nel punto in cui colpisce specchi o lente. Questo può causare, nel migliore dei casi, macchie di bruciatura e, nei casi peggiori, la rottura degli elementi ottici.
 
-Pertanto, prima di allinearli, è necessario pulire gli specchi e la lente con alcol o acetone (controllare che non vi siano aloni). Meglio sarebbe usare alcol isopropilico o alcol non denaturato. 
-Per esegue questa operazione se, prima dell'operazione di allineamento, è necessario svitare gli anelli di serraggio degli specchi ed estrarre gli specchi per pulirli completamente. Dopo l'allineamento, si può anche usare un Cotton Fioc al fine di pulirli senza rimuoverli dalla sede. 
-Tuttavia avendo cura, un po' di manualità e attenzione una pulizia con la rimozione dalla sede sarebbe auspicabile.
+Prima di procedere all’allineamento è quindi necessario pulire accuratamente specchi e lente utilizzando alcol o acetone, verificando che non rimangano aloni. Ancora meglio sarebbe impiegare alcol isopropilico o alcol non denaturato. Per una pulizia completa, prima dell’allineamento è opportuno svitare gli anelli di serraggio ed estrarre gli specchi. Dopo l’allineamento, è possibile effettuare piccole pulizie anche senza rimuoverli, ad esempio con un cotton fioc, purché si operi con estrema delicatezza. Tuttavia, quando possibile, una pulizia con rimozione dalla sede rimane preferibile.
 
-Anche il fumo proveniente dalla combustione delle lavorazioni contribuisce a far sì che gli specchi e la lente si in particolare si sporchino abbastanza rapidamente con l'uso. 
-La pulizia deve essere un'attività abbastanza regolare. Per ridurre la frequenza di pulizia della lente (più esposta ai fumi) si può installare un dispositivo di assistenza ad l'aria. 
-Un flusso d'aria diretto nel punto di combustione per protegge la lente dalla risalita del fumo, verso la lente stessa.
+Anche il fumo generato durante le lavorazioni contribuisce a sporcare rapidamente specchi e lente. La pulizia deve quindi essere un’attività regolare. Per ridurre la frequenza di intervento sulla lente — la parte più esposta ai fumi — è possibile installare un sistema di assistenza d’aria. Un flusso d’aria diretto nel punto di combustione aiuta infatti a impedire che il fumo risalga verso la lente.
 
 ## Tensione della cinghia
-La testa del laser si muove nelle direzioni X e Y, grazie a due motori passo-passo e delle cinghie (tre nel caso della K40).
-Per garantire l'accuratezza della posizione della testa laser ed evitare che le cinghie scivolino sulle ruote dentate dei motori passo-passo, queste, devono essere ragionevolmente tese. 
-In teoria questo può essere fatto con un cacciavite a croce abbastanza lungo, ma se si hanno difficoltà, si può smontare l'intero blocco del sistema di traslazione per meglio raggiungere le viti di tensionamento. 
-A causa della necessità di questo intervento un po' più invasivo, la regolazione delle cinghie dovrebbe essere effettuato **prima** dell'allineamento del laser e degli specchi. 
-Se si fosse già effettuata questa operazione, sarà necessario ripeterla perché è molto improbabile che il riposizionamento del sistema di traslazione non sia **esattamente** nella medesima posizione in cui era (pochi decimi di millimetro creano una notevole deviazione del fascio). 
+La testa del laser si muove nelle direzioni X e Y grazie a due motori passo‑passo e a un sistema di cinghie (tre nel caso della K40). Per garantire la precisione del posizionamento della testa ed evitare che le cinghie scivolino sulle ruote dentate dei motori, queste devono essere adeguatamente tese.
 
-**Le indicazioni come detto fanno prevalentemente riferimento alla K40, ma non tutte le macchine della famiglia K40 sono identiche e le differenze possono accentuarsi ancora con altre macchine laser. Si consiglia pertanto sempre pertanto di fare ricerche specifiche**
+In teoria la regolazione può essere effettuata con un cacciavite a croce sufficientemente lungo; tuttavia, se l’accesso risulta difficoltoso, può essere necessario smontare l’intero blocco del sistema di traslazione per raggiungere più agevolmente le viti di tensionamento.
 
-Le tre cinghie e i relativi accessi di regolazione sono i seguenti:
-* Cinghia movimento asse Y 1: sul lato sinistro del portello. Si regola attraverso un foro sul retro del sistema di traslazione del K40, sotto il vano del laser.
-* Cinghia movimento asse Y 2: sul lato destro del portello. SI regola attraverso un foro sul retro del sistema di traslazione del K40, sotto lo scomparto del laser.
-* Cinghia movimento asse X: Sotto la barra dell'asse X. Spegnere la macchina e lasciare che i condensatori si scarichino. Quindi aprire il coperchio principale e quello dell'elettronica. Spostare la barra dell'asse X in modo che sia opposta al foro tra i due scomparti. Dovrebbe essere possibile vedere la vite di regolazione. 
+Poiché questo intervento è piuttosto invasivo, la regolazione delle cinghie dovrebbe essere eseguita **prima** dell’allineamento del laser e degli specchi. Se la regolazione viene effettuata dopo l’allineamento, sarà necessario ripetere la procedura, poiché è molto improbabile che il sistema di traslazione venga riposizionato **esattamente** nella stessa posizione precedente: anche pochi decimi di millimetro possono causare una deviazione significativa del fascio.
+In generale, le cinghie devono essere sufficientemente tese da vibrare leggermente quando vengono pizzicate. In caso di dubbio, è preferibile tenerle un po’ più tirate piuttosto che troppo lente.
 
-Le cinghie devono essere strette in modo da farle vibrare quando vengono pizzicate. In caso di dubbio, un po' più tirate  è meglio che il contrario.
+**Le indicazioni sopra riportate, pur essendo generalizzate, si riferiscono principalmente alla K40. Non tutte le macchine della famiglia K40 sono identiche e le differenze possono essere ancora più marcate in altri modelli di laser. Si consiglia pertanto di effettuare sempre ricerche specifiche in base alla propria macchina.**
 
 ## Allineamento del sistema di traslazione e del letto
-Per avere un movimento accurato e quindi un lavoro (di taglio o incisione) preciso è necessario che il sistema di traslazione sia in squadro.
-* sistema di traslazione deve avere tutti e 4 gli angoli a 90°
-* Il sistema di traslazione asse x deve essere in squadro rispetto ai lati e parallelo ad entrambe le guide anteriori e posteriori - potrebbe essere necessario qualche piccola regolazione.
-* La testa del laser è ad angolo retto rispetto al sistema di traslazione dell'asse x, lo specchio è a 45°, il raggio laser è quindi riflesso in verticale sul letto (piano di lavoro).
-Bisogna anche assicurarsi che il letto sia perfettamente in piano e parallelo sistema di traslazione, in modo che la distanza tra la testa del laser e il letto sia la stessa in tutti i punti a sinistra-destra e davanti-indietro.
+Problema riscontrato prevalentemente sulle macchine K40. Si consiglia di fare riferimento alla versione inglese o di effettuare ricerche specifiche in base al proprio modello.
 
 ## Allineamento di laser e specchi
-L'idea è che, indipendentemente dalla posizione della testa del laser rispetto all'area di lavoro (area del letto), la luce laser deve entrare nella testa esattamente nella stessa posizione e con lo stesso angolo. Al fine di raggiungere questo obbiettivo è necessario che il laser e gli specchi siano allineati. 
+L'idea è che, indipendentemente dalla posizione della testa del laser rispetto all'area di lavoro (area del letto, piano di lavoro), la luce laser deve entrare nella testa esattamente nella stessa posizione e con lo stesso angolo. Al fine di raggiungere questo obbiettivo è necessario che il laser e gli specchi siano allineati. 
 Una volta compresa la procedura, non è poi così difficile, ma è una parte essenziale della configurazione del laser.
 
 Prima di tentare di allineare il laser e gli specchi, è necessario intraprendere qualsiasi attività che richieda la rimozione del sistema di traslazione, ad esempio il taglio del condotto interno, l'allineamento del sistema di traslazione, la tensione della cinghia (ne abbiamo già parlato).
@@ -223,22 +209,23 @@ Su YouTube sono disponibili diversi video su come eseguire questa operazione. Un
 
 In sostanza, i passaggi sono i seguenti:
 
-a. Applicare del nastro adesivo sul primo specchio (meglio nastro carta, tenendo conto che il nastro bruciando sporca la lente, è consigliabile frapporre fra specchio e nastro una monetina da un centesimo di euro che si adatta perfettamente al foro sulla ghiera di fissaggio) vicino all'estremità del laser, dopo un primo rapido "impulso" (molto breve) a bassa potenza, giusto a segnare il nastro, regolare lo specchi in modo che al successivo impulso colpisca perfettamente il centro dello specchio.
+**a.** Applicare del nastro adesivo sul primo specchio (preferibilmente nastro di carta). Poiché il nastro, bruciando, può sporcare la superficie dello specchio, è consigliabile frapporre tra specchio e nastro una monetina da un centesimo di euro, che si adatta perfettamente al foro della ghiera di fissaggio presente su gran parte delle macchine laser trattate. Dopo un primo breve impulso a bassa potenza, sufficiente a segnare il nastro, regolare i supporti dello specchio in modo che al successivo impulso il fascio colpisca esattamente il centro dello specchio.
 
-b. Applicare un nastro adesivo sul 2° specchio che si muove avanti e indietro sul sistema di traslazione (vale lo stesso consiglio di cui sopra). Posizionare lo specchio 2 vicino allo 1° specchio 1° regolare la posizione del 1° in modo che il fascio colpisca il 2° spazio al centro, quindi spostare il 2° specchio nella posizione più lontana dal 1° controllando se il punto di bruciatura si sposta. Si consiglia di fare degli spostamenti intermedi con altrettanti impulsi. 
-(Un leggere disallineamento può proiettare il fascio fuori dallo specchio e colpire oggetti nella stanza o chi si sta occupando della regolazione. Un metodo per incrementare la sicurezza è porre un pannello di cartone o altro dietro lo specchio 2 come uno scudo. In caso di una divergenza importante, saremo non solo in grado di proteggere persone o cose, ma anche di valutare quantitativamente il valore).
-Regolare se necessario del 1° specchio sia in orizzontale che in verticale in modo che il punto rimanga nella stessa posizione centrale. Il centro deve essere mantenuto sempre lungo l'intero percorso.
-Ci si augura di trovare il centro del 2° specchio, ma potrebbe essere necessario regolare la posizione del laser, la base di montaggio del 1° specchio o la base di montaggio del 2° specchio per far sì che fascio rimanga invariato e si trovi approssimativamente al centro del 2° specchio.
+**b.** Applicare ora del nastro adesivo sul secondo specchio, quello che si muove avanti e indietro sul sistema di traslazione (vale lo stesso accorgimento della monetina). Posizionare il secondo specchio vicino al primo e regolare il primo specchio (tramite le tre viti di basculamento) affinché il fascio colpisca il secondo specchio al centro. Successivamente spostare il secondo specchio nella posizione più lontana e verificare se il punto di bruciatura si sposta. È consigliabile effettuare anche posizioni intermedie con relativi impulsi.
 
-c. Applicare del nastro adesivo sull'apertura della testa mobile in cui entrerà il raggio laser (si consiglia di rimuovere la lente e lo specchio per evitare di sporcare le componenti ottiche in questione con residui di combustione). Regolare l'angolo del 2° specchio sia in orizzontale che in verticale in modo che il punto rimanga nella stessa posizione. La regolazione va effettuata in modo il raggio si mantenga al centro per l'intero percorso. 
-Se il punto non si trova al centro dell'apertura, potrebbe essere necessario regolare la posizione della testa sul sistema di traslazione o del 1°/2° specchio o del laser per renderlo approssimativamente centrale.
+*Un leggero disallineamento può far uscire il fascio dallo specchio, colpendo oggetti nella stanza o chi sta effettuando la regolazione. Per maggiore sicurezza, è utile posizionare un pannello di cartone dietro il secondo specchio come scudo: in caso di deviazioni importanti, protegge persone e oggetti e permette anche di valutare l’entità dello scostamento.
 
-d. Il 3° specchio (agganciato alla testa stessa) di solito non è regolabile.
+Regolare il primo specchio, sia in orizzontale che in verticale, affinché il punto rimanga sempre nella stessa posizione centrale lungo tutto il percorso. Idealmente il fascio dovrebbe colpire il centro del secondo specchio; se ciò non avviene, potrebbe essere necessario regolare la posizione del laser, la base di montaggio del primo specchio o quella del secondo.*
 
-e. La lente nella parte inferiore della testa non è regolabile 
+**c.** Applicare del nastro adesivo sull’apertura della testa mobile in cui entrerà il fascio laser. È consigliabile rimuovere lente e specchio della testa per evitare di sporcarli con residui di combustione. Regolare l’angolo del secondo specchio, sia in orizzontale che in verticale, affinché il punto rimanga nella stessa posizione lungo tutto il percorso. Se il punto non è centrato nell’apertura, potrebbe essere necessario regolare la posizione della testa sul sistema di traslazione o intervenire nuovamente sul primo o sul secondo specchio, o sulla posizione del laser stesso.
 
-_Non lasciatevi prendere dal panico, documentatevi, guardate qualche tutoria prima di cominciare a muovere tutto_
-L'immagine è tratta dal [blog](http://dck40.blogspot.com/2013/02/post-by-nycon-how-to-adjust-mirrors-for.html) ed è molto utile per capire l'effetto sul movimento del fascio dato dalle tre viti. Un consiglio: muovete il meno possibile la regolazione diagonale
+**d.** Il terzo specchio, montato direttamente sulla testa, di solito non è regolabile.
+
+**e.** Anche la lente nella parte inferiore della testa non è regolabile.
+
+*Non lasciatevi prendere dal panico: documentatevi, guardate qualche tutorial prima di iniziare a muovere qualsiasi regolazione.*
+
+L’immagine è tratta dal [blog](http://dck40.blogspot.com/2013/02/post-by-nycon-how-to-adjust-mirrors-for.html) ed è molto utile per comprendere l’effetto delle tre viti sul movimento del fascio. Un consiglio: intervenite il meno possibile sulla regolazione diagonale.
 
 ![3 1](https://github.com/user-attachments/assets/cafde7e9-85bd-43ec-b004-bd342634b9f5)
 ![3 2](https://github.com/user-attachments/assets/65259acf-7b1f-4fcb-b4d0-33b83f86a9b0)
