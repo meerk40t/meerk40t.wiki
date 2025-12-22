@@ -103,78 +103,69 @@ Poiché l’acqua si espande quando congela, è importante prestare attenzione a
 Per precauzione, è possibile aggiungere al serbatoio un antigelo non conduttivo, oppure svuotare completamente il circuito quando esiste il rischio di congelamento.
 
 **Nota**
-Come antialghe e anticongelante si può aggiungere il 10-20% di PURO glicole etilenico o glicole propilenico. Non utilizzare fluidi per automobili o simili in quanto additivati con sostanze elettricamente conduttive. Cambiare l’acqua periodicamente. L’inevitabile aumento della conduttività peggiora le prestazioni dell’alimentatore, soprattutto quando opera a bassa potenza o a impulsi (es. incisione e marcatura)
+Come antialghe e anticongelante è possibile aggiungere al circuito il 10–20% di glicole etilenico o glicole propilenico **puro**. Non utilizzare fluidi per automobili o prodotti simili, poiché contengono additivi elettricamente conduttivi. È importante sostituire periodicamente l’acqua: l’aumento inevitabile della conducibilità peggiora le prestazioni dell’alimentatore, soprattutto quando lavora a bassa potenza o a impulsi (ad esempio durante incisioni e marcature).
 
-È utile disporre di un termometro per misurare la temperatura dell'acqua e verificare che non superi i 25°C. Il laser K40 è dotato di un display digitale della temperatura sul pannello principale, utilizza per il rilevamento della temperatura un termistore fissato (o da fissare) al tubo di uscita dell'acqua di raffreddamento, appena fuori dall'estremità del laser. 
+È utile disporre di un termometro per monitorare la temperatura dell’acqua e verificare che non superi i 25°C. Alcune macchine laser sono dotate di un display digitale che rileva la temperatura tramite un termistore fissato al tubo di uscita dell’acqua di raffreddamento, appena dopo il tubo laser.
 
-Sarebbe meglio fissare il termistore a un tubo metallico (per garantire una buona conducibilità elettrica). Per ottenere questo risultato si consiglia di inserire un pezzo di tubo metallico sulla linea di uscita "spezzando" di fatto il tubo in gomma o silicone, quindi fissare con nastro o fascette il termistore saldamente al tubo e quindi isolare il tutto con del neoprene, nastro isolante in schiuma (quello per sigillare la ventola di estrazione fumi) o altro materiale isolante. Altra soluzione possibile è di inserire un dispositivo come quello disegnato da @Sophist (curatore della MKwiki inglese), che riscontrando problemi, con la precedente posizione del termistore lo ha inserito a diretto contatto con l'acqua (https://www.thingiverse.com/thing:4565279) registrando in tal modo misurazioni di temperature significativamente più precise. 
+Sarebbe preferibile fissare il termistore a un tratto di tubo metallico, così da garantire una buona conducibilità termica. Per farlo, si può inserire un breve segmento di tubo metallico sulla linea di uscita dell’acqua, interrompendo il tubo in gomma o silicone. Il termistore può quindi essere fissato saldamente al tubo con nastro o fascette, e successivamente isolato con neoprene, nastro isolante in schiuma o altro materiale termoisolante.
+
+Un’altra soluzione consiste nell’utilizzare un supporto che permetta di posizionare il sensore a diretto contatto con l’acqua, migliorando la precisione della misurazione. Un esempio è il dispositivo progettato da **@Sophist** (curatore della MKwiki inglese), disponibile su Thingiverse:  
+https://www.thingiverse.com/thing:4565279  
+Questa soluzione consente al termistore di misurare la temperatura dell’acqua in modo molto più accurato rispetto al semplice contatto esterno con il tubo.
 
 ![image](https://user-images.githubusercontent.com/3001893/127776127-7d0c0c64-3fc9-4cb6-96b3-4c5d60a6889b.png)
 
-Un'altra miglioria potrebbe essere aggiungere un termometro economico per acquari, dotato di una ventosa, da posizionare sulla parete esterna del serbatoio per avere anche un riscontro della temperatura dell'acqua nel serbatoio.
+Un’altra miglioria utile consiste nell’aggiungere un termometro economico per acquari, dotato di ventosa, da applicare sulla parete esterna del serbatoio. In questo modo si può avere un riscontro immediato della temperatura dell’acqua all’interno del contenitore.
 
-Sebbene sia improbabile che la pompa si guasti, alcune persone fanno passare il tubo attraverso un misuratore di portata meccanico e/o elettronico (che può anche avere un indicatore di temperatura integrato). 
-Bisogna comunque tener conto che le pompe per acquario in dotazione, piuttosto economiche, con gli anni hanno problemi di cristallizzazione della plastica e conseguente rottura di alcune (o tutte nel caso peggiore) palette della girante. Questo può ridurre il flusso del liquido di raffreddamento e compromettere l'efficienza, danneggiare il tubo o addirittura portare alla rottura del tubo stesso (argomento già affrontato). Quindi meglio prevenire, magari pianificare, se non subito, l'acquisto uno di questi dispositivi. 
-Nei _chiller_ tipo CW3000 o CW-5200 sono presenti già presenti nell'apparato stesso.
+Sebbene sia raro che la pompa si guasti improvvisamente, alcuni utenti preferiscono far passare il tubo attraverso un misuratore di portata meccanico o elettronico, talvolta dotato anche di un indicatore di temperatura integrato. È bene ricordare che le pompe per acquari fornite con molte macchine laser sono piuttosto economiche e, con il tempo, possono subire fenomeni di cristallizzazione della plastica, con conseguente rottura di alcune — o, nei casi peggiori, di tutte — le palette della girante. Questo può ridurre il flusso dell’acqua di raffreddamento, comprometterne l’efficienza e, nei casi estremi, causare danni al tubo laser.
+
+Per questo motivo è consigliabile prevenire il problema pianificando, se non subito, l’acquisto di un misuratore di portata o di una pompa di qualità superiore. Nei sistemi di raffreddamento dedicati, come i chiller tipo CW‑3000 o CW‑5200, questi dispositivi sono già integrati nell’unità.
 
 ![image](https://user-images.githubusercontent.com/3001893/120121463-81667800-c19b-11eb-88e9-d4f3133e334e.png)
 
-Infine, una volta che il sistema di raffreddamento ad acqua funziona, si consiglia di verificare che nel tubo non vi siano bolle d'aria, se necessario si può inclinare la macchina per far uscire le bolle d'aria dal tubo del laser. L'alternativa, se si ha sufficiente pratica e un po' di tempo per la taratura degli specchi, conviene ruotare il tubo in modo che i tubi dell'acqua entrino o escano dal laser dalla parte superiore, questo accorgimento aiuta a evitare le bolle, quindi procedere all'allineamento degli specchi.
+Infine, una volta che il sistema di raffreddamento ad acqua è in funzione, è consigliabile verificare che nel tubo non siano presenti bolle d’aria. Se necessario, si può inclinare la macchina per facilitare la fuoriuscita delle bolle dal tubo del laser.
+
+In alternativa, se si ha sufficiente esperienza e un po’ di tempo per la successiva taratura degli specchi, è possibile ruotare il tubo laser in modo che i tubi dell’acqua entrino o escano dalla parte superiore. Questo accorgimento riduce la formazione di bolle d’aria nel circuito. Dopo la rotazione sarà necessario procedere con il riallineamento degli specchi.
 
 ## Proteggere gli occhi
-Le macchine laser dovrebbe essere dotate di una finestra acrilica colorata di rosso sul coperchio. L'acrilico blocca la luce laser a infrarossi e la colorazione rossa è progettata per filtrare le altre frequenze di luce pericolose (come gli ultravioletti) che il tubo laser produce, insomma della normale luce radiante (non laser). Tuttavia, questo pannello non è così scuro come, ad esempio, quello di un casco per la saldatura ad arco e non è sufficiente ad attenuare la luce intensa che si crea quando il laser brucia alcuni materiali.
+Le macchine laser dovrebbero essere dotate di una finestra con acrilico colorato sul coperchio. L’acrilico blocca la luce laser a infrarossi, mentre la colorazione è progettata per filtrare altre frequenze potenzialmente pericolose (come gli ultravioletti) generate dal tubo laser, cioè la normale luce radiante non coerente. Tuttavia, questo pannello non è scuro come quello di un casco da saldatura ad arco e non è sufficiente ad attenuare la forte luminosità prodotta durante la lavorazione di alcuni materiali.
 
-A seconda dell'intensità della "bruciatura" e del materiale che si sta lavorando, la la zona di combustione creerà un punto molto **luminoso** sul materiale. 
-Anche con il coperchio abbassato, attraverso la finestra “protettiva”, questo punto luminoso può **danneggiare gli occhi.
+A seconda dell’intensità della combustione e del materiale trattato, la zona di incisione può generare un punto estremamente **luminoso**.  
+Anche con il coperchio abbassato, questo punto può risultare visibile attraverso la finestra “protettiva” e può comunque **danneggiare gli occhi**.
 
-Questo è forse l'aspetto delle macchine laser potenzialmente più pericoloso per la salute e il più facile da gestire quando si usa regolarmente una CNC laser. 
-Se non siete sicuri di quanto possa essere pericoloso, guardate [questo video](https://www.youtube.com/watch?v=-wXApAAh8xA).
+Questo è probabilmente l’aspetto più pericoloso per la salute tra quelli legati all’uso di una macchina laser, ed è anche uno dei più semplici da gestire con le giuste precauzioni.  
+Se non siete certi della pericolosità della luce emessa, potete guardare questo video dimostrativo:  
+https://www.youtube.com/watch?v=-wXApAAh8xA
 
-Assicuratevi pertanto, di tenere il coperchio del vostro laser abbassato quando lavorate qualche materiale, e procuratevi degli occhiali di sicurezza laser (adatti ai laser CO2) e indossateli quando guardate attraverso la finestra.
+Assicuratevi quindi di tenere sempre il coperchio abbassato durante la lavorazione e procuratevi occhiali di sicurezza specifici per laser CO₂, da indossare ogni volta che osservate l’interno della macchina attraverso la finestra.
 
 ## Sicurezza sul coperchio
-Alcuni aggiungono un microinterruttore di protezione al coperchio del vano laser, in modo che il laser si spenga se si solleva il coperchio, e questo è particolarmente importante se si hanno bambini curiosi. È chiaro che se si interrompe il laser a metà del lavoro si rischia di non riprendere il lavoro da quel punto e di dover ricominciare dall'inizio con nuovo materiale. 
-Tuttavia c'è chi preferisce non avere questo tipo di protezione. 
-I motivi possono essere: 
-* non ci sono bambini per casa che possano sollevare il coperchio
-* Il coperchio leggermente aperto, può favorire un flusso d'aria laminare sul letto.
-* Avendo cura della vista, può esservi la necessità di controllare come procede la lavorazione e verificare la qualità
-* Se si sta cercando di allineare il materiale e ad esempio, si vuole eseguire una breve incisione a bassa potenza con l'interruttore di sicurezza, sarà scomodo e più difficile vedere dove il laser colpisce e quindi eseguire agevolmente l'allineamento. 
+Alcuni utenti (o produttori) scelgono di aggiungere un microinterruttore di sicurezza al coperchio del vano laser, in modo che il laser si spenga automaticamente quando il coperchio viene sollevato. Questa soluzione è particolarmente utile in presenza di bambini curiosi. È bene ricordare, tuttavia, che interrompere il laser a metà lavorazione può rendere impossibile riprendere il lavoro dallo stesso punto, costringendo a ricominciare con nuovo materiale.
 
-Cercate di essere attenti, di prestare molta attenzione. Noi possiamo solo indirizzarvi, suggerire soluzioni, fornirvi consigli, ma il compito si gestire in sicurezza la vostra attività e la vostra salute sta nelle vostre mani. 
+Altri preferiscono non installare questo tipo di protezione. I motivi possono essere:
+* non ci sono bambini o persone che potrebbero sollevare accidentalmente il coperchio;
+* lasciare il coperchio leggermente aperto può favorire un flusso d’aria laminare sul piano di lavoro;
+* può essere necessario osservare da vicino l’avanzamento della lavorazione per verificarne la qualità;
+* durante l’allineamento del materiale o per brevi incisioni a bassa potenza, l’interruttore di sicurezza può rendere più difficile vedere il punto esatto in cui il laser colpisce.
+
+In ogni caso, è fondamentale prestare attenzione e operare con prudenza. Possiamo suggerire soluzioni e fornire indicazioni, ma la responsabilità di utilizzare la macchina in modo sicuro — e di proteggere la vostra salute — resta sempre nelle vostre mani.
 
 ## Rischio di incendio
-Le precauzioni minime da adottare in caso di incendio sono:
+Le precauzioni minime da adottare per ridurre il rischio di incendio sono:
 
-* Rimanere con nella stanza della macchina laser per controllare che non si verifichi un incendio quando è in funzione.
-* Tenere un estintore a CO2 a portata di mano.
+* Rimanere nella stessa stanza della macchina laser durante il funzionamento, così da poter intervenire immediatamente in caso di problemi.
+* Tenere un estintore a CO₂ a portata di mano.
 
-Alcuni montano anche una sorta di soppressore d'incendio all'interno del proprio macchina. Ne abbiamo parlato [Riscio di incendio](https://github.com/meerk40t/meerk40t/wiki/Principianti:-1.-Questioni-di-Sicurezza#Rischio-di-incendio)
+Alcuni utenti installano anche un piccolo soppressore d’incendio all’interno della macchina. L’argomento è trattato più in dettaglio qui:  
+https://github.com/meerk40t/meerk40t/wiki/Principianti:-1.-Questioni-di-Sicurezza#Rischio-di-incendio
+
+> [!NOTE]
+> L’autore della wiki inglese tratta una serie di aspetti legati alla K40, molti dei quali sono applicabili anche ad altre macchine della stessa
+> famiglia. Poiché non conosco direttamente questo tipo di macchine, una traduzione letterale senza una piena comprensione del contesto potrebbe 
+> generare errori o ambiguità. Si consiglia quindi di consultare la versione inglese originale o di effettuare ricerche specifiche sugli argomenti 
+> trattati, che riporto comunque nell’elenco seguente.
+> * Fine corsa
  
-## Fine corsa
-Non si tratta in questo caso di un vero e proprio problema di sicurezza, ma è logico che venga menzionato prima della sezione sull'allineamento del sistema di traslazione.
-
-Le CNC laser (e i software come Meerk40t) devono stabilire una posizione nota della "testa" (laser) in modo da poter tenere traccia dei vari spostamenti evitando collisioni con i bordi. Non è improbabile che questo accada prima o poi. Un colpo, un urto seguito poi da un rumore ritmico. 
-Nella maggior parte dei casi non si verificano danni permanenti la macchina ha semplicemente perso la posizione e le future lavorazioni avvengono in punti sbagliati. Spegnete e tutto torna a posto. Avete solo sprecato del materiale e perso del tempo!
-
-Per stabilire la corretta posizione si deve fare “homing”, ovvero la macchina sposta lentamente la testa nell'angolo in alto a sinistra del letto (la maggior parte delle macchine K40 ma anche molti altri assumono questa posizione come "home"). 
-Nelle macchine K40 in questa posizione ci sono due sensori di fine corsa x e y separati che indicano alla scheda dove e quando fermarsi. 
-Spesso (ma non sempre) si tratta di sensori ottici, costituiti da un sensore opto-elettronico di plastica a forma di U in posizione fissa.
- Mentre all'altra estremità, quella mobile, una striscia metallica o plastica, entrando nella U interrompe la comunicazione luminosa fra i due bracci della U del sensore segnalando di essere in posizione.
-
-** Nota **
-Problemi simili al non corretto funzionamento dei fine corsa o del non corretto "homing" possono verificarsi nel corso del funzionamento se si impostano velocità troppo alte per il tipo di motori passo-passo o per problemi al controller. 
-A causa di una "perdita del passo" insomma la macchina non ha più la situazione della reale posizione. Tal caso, se le lavorazioni sono vicino ai bordi è possibile percepire i rumori descritti sopra, altrimenti si avrà una deformazione, più o meno evidente a seconda della "perdita di passo", della lavorazione. 
-Insomma tanto maggiore sarà l'errore nel conteggio sei "passi" tanto più grande il difetto di movimento.
-
-Fine corsa ottici:
-![Fine corsa Y](https://lh3.googleusercontent.com/pw/AIL4fc-3R58LSWHXHz8BN-GPk6IR1j5WpgMB__L6_rgexAzvOCbBIBv4GaqoE6wfZvjRckv-gVu3xELx7rEoqayYrNEGzJkyxUsXg4Or_145TLRbWCx1sds_J6mF3zMYybB_qARYA1j5LOz_F-Mashu6m-5x=w919-h1236-s-no?authuser=0) 
-![fine corsa X e Y](https://lh3.googleusercontent.com/pw/AIL4fc8qEMTHBa_6Zu2z4a8dXgi-Zm1KoL7TI54-PbbLBl0we5lrgpbCkGwO8LOOb4FrKXiuIb-hycUdm332dVfCmueSpKBvzK3DN8t4LaO_wUpKZHjVotGc8mHpcE-WrN5fmOE3T2qUXRWkVvLfyJHAwdMr=w1745-h1236-s-no?authuser=0)
-
-Non è raro che il le macchine K40 arrivino con una o entrambe le strisce metalliche fuori posizione, in modo da non interrompere il fascio di luce. Se questa situazione è il vostro caso, la prima volta che la si accende si può andare nel panico a causa del colpo metallico che si sente seguito da una specie ci mitragliata metallica. La testa del laser che batte ciclicamente sul fondo corsa.
-
-Per evitare tutto questo, prima di accendere la macchina dopo averla tolta dall'imballo, controllate che la striscia metallica non sia piegata o fuori posizione e, se lo è, sistematela nella posizione corretta.
-
 ## Qualità del taglio/incisione
 Il raggio che esce dal laser è un fascio di luce invisibile molto sottile e con con una lunghezza d'onda constate (questo fa si che non diverga come il fascio di luce di una torcia). Viene riflesso da tre/quattro specchi (dipende dalle configurazioni/macchine), passa attraverso una lente che lo mette a fuoco prima di colpire il materiale in un piccolo, piccolissimo punto. Ci sono diversi fattori che possono causare un problemi:
 
