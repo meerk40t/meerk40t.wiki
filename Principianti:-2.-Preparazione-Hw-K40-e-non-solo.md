@@ -157,10 +157,11 @@ Le precauzioni minime da adottare per ridurre il rischio di incendio sono:
 Alcuni utenti installano anche un piccolo soppressore d’incendio all’interno della macchina. L’argomento è trattato più in dettaglio [qui](https://github.com/meerk40t/meerk40t/wiki/Principianti:-1.-Questioni-di-Sicurezza#Rischio-di-incendio).  
 
 > [!NOTE]
-> L’autore della wiki inglese tratta una serie di aspetti legati alla K40, molti dei quali sono applicabili anche ad altre macchine della stessa
-> famiglia. Poiché non conosco direttamente questo tipo di macchine, una traduzione letterale senza una piena comprensione del contesto potrebbe 
-> generare errori o ambiguità. Si consiglia quindi di consultare la versione inglese originale o di effettuare ricerche specifiche sugli argomenti 
-> trattati, che riporto comunque nell’elenco seguente.
+> L’autore della wiki inglese tratta diversi aspetti relativi alla K40, molti dei quali risultano applicabili anche ad altre macchine non della stessa
+> famiglia. Poiché non conosco direttamente questo tipo di macchine, una traduzione letterale senza una piena comprensione del contesto potrebbe
+> generare errori o ambiguità; per questo motivo ho omesso le parti che fanno riferimento in modo specifico alle sole K40. 
+> Si consiglia quindi di consultare la versione inglese originale (qualora si operi una K40) o di effettuare ricerche mirate sugli argomenti.
+> trattati in specifico. Che riporto comunque nell’elenco seguente.
 > * Fine corsa
 > * Tensione della cinghia (indicazioni nel dettaglio)
 > * Allineamento del sistema di traslazione e del letto
