@@ -1,14 +1,14 @@
-Prima di iniziare a lavorare con un laser della famiglia K40 (o altro), consigliamo vivamente di leggere questa pagina sulla sicurezza.
+Prima di iniziare a lavorare con un laser della famiglia K40 (o altro tipo), consigliamo vivamente di leggere questa pagina sulla sicurezza.
 
-Le macchine per il taglio/incisione laser CO2 (ma molte regole e considerazioni valgono anche per i laser a semiconduttori) possono essere estremamente pericolose per la salute se non si presta **molta** attenzione. I tubi laser funzionano con tensioni estremamente elevate che possono uccidere. Il raggio laser può accecare quasi istantaneamente se viene riflesso direttamente negli occhi. I fumi di alcuni materiali possono essere altamente tossici se non velenosi.
+Le macchine per il taglio/incisione laser CO2 (molte di queste regole e considerazioni valgono anche per i laser a semiconduttori) possono essere estremamente pericolose per la salute se non si presta **molta** attenzione. I tubi laser funzionano con tensioni estremamente elevate che possono uccidere. Il raggio laser può **accecare** quasi istantaneamente anche se si tratta solo di un riflesso che colpisce gli occhi. I fumi di alcuni materiali possono essere altamente tossici se non velenosi.
 
-Tuttavia, se si è attenti a comprendere i rischi, della messa in funzione, della manutenzione e dell'uso, le macchine K40 e CNC laser in genere possono essere utilizzati in modo sicuro.
+Tuttavia, se si è attenti e si comprendono i rischi, della messa in funzione, della manutenzione e dell'uso, le macchine K40 e CNC laser in genere, queste macchine possono essere utilizzate in modo sicuro e dare grandi soddisfazioni.
 
-Questa pagina wiki è stata redatta per fornire una panoramica di base di come una macchina laser possa potenzialmente nuocere all'utente, perché come si usa dire _"chi ben comincia è a metà dell'opera"_ **Siete avvisati.**
+Questa pagina wiki offre una panoramica dei potenziali rischi legati all’uso di una macchina laser. Come si suol dire, chi ben comincia è a metà dell’opera. **Consideratelo un avviso**.
 
-Una volta letta e assimilata questa sezione, quella successiva vi mostrerà come preparare il vostro laser per assicurarvi che sia sicuro da usare e per aiutarvi a ottenere risultati di qualità in fase di lavorazione.
+Dopo aver letto e compreso questa sezione, la successiva vi guiderà nella preparazione del vostro laser, così da garantirne l’uso in sicurezza e ottenere risultati di qualità durante la lavorazione
 
-Si consiglia vivamente di **NON UTILIZZARE MACCHINE LASER** prima di aver compreso questa bene queste pagine e di aver effettuato tutti i controlli di sicurezza che vi verranno indicati.
+Si consiglia vivamente di **NON UTILIZZARE MACCHINE LASER** prima di aver compreso a fondo queste pagine e aver completato tutti i controlli di sicurezza indicati.
 
 Per tornare all'indice di [Aiuto ai principianti](./Principianti:-0.-Index) click [qui](./Principianti:-0.-Index)
 
@@ -19,64 +19,65 @@ Per tornare all'indice di [Aiuto ai principianti](./Principianti:-0.-Index) clic
 * [Rischio di incendio](#Rischio-di-incendio)
 
 ## Sicurezza elettrica
-Sebbene si possa prendere una brutta scossa dalla tensione della rete di casa (240V), a condizione che si tratti di una scossa breve (ad esempio, quando si ha contatto rapido, fugace, piuttosto che una scossa continuativa e di lunga durata, ad esempio, quando non si riesce a lasciare il cavo a causa delle contrazioni muscolari), è molto improbabile che si possa morire, in particolare se si dispone di un interruttore differenziale nell'impianto di rete.
+Sebbene la tensione della rete domestica (240V) possa causare una brutta scossa, è molto improbabile che sia letale se il contatto è breve (ad esempio un tocco rapido e fugace, non una scossa prolungata dovuta alle contrazioni muscolari che impediscono di lasciare il cavo). Il rischio diminuisce ulteriormente se l’impianto è protetto da un interruttore differenziale.
 
 Tuttavia, i laser CO2 funzionano con **una tensione di ionizzante compresa tra 14.000 e 20.000 volt**, abbastanza elevata da fermare il cuore e uccidere in caso di scossa. Inoltre, l'alimentatore del laser è dotato di condensatori che possono mantenere questa alta tensione per alcune ore dopo lo spegnimento o lo scollegamento dalla rete elettrica, e prima che questi si siano scaricati si può ancora prendere una scossa ad una tensione abbastanza alta da uccidere. Pertanto, fate **massima attenzione** quando vi avvicinate alle aree ad alta tensione del laser.
 
-È inoltre essenziale che il telaio metallico della macchina laser sia adeguatamente collegato a terra, in modo che eventuali dispersioni o contatti accidentali, delle parti in alta tensione sul telaio, non costituiscano un pericolo mortale in caso di contatto dell'operatore con il telaio della macchina laser.
+Tuttavia, i laser CO2 funzionano con **una tensione di ionizzante compresa tra 14.000 e 20.000 volt**, abbastanza elevata da fermare il cuore e uccidere in caso di scossa. Inoltre, l'alimentatore del laser è dotato di condensatori che possono mantenere questa alta tensione per alcune ore dopo lo spegnimento o lo scollegamento dalla rete elettrica, e prima che questi si siano scaricati si può ancora prendere una scossa ad una tensione abbastanza alta da uccidere. Pertanto, fate **massima attenzione** quando vi avvicinate alle aree ad alta tensione del laser.
 
-Non proprio di vitale importanza, ma comunque importante. Molti riferiscono che la loro K40 è arrivata con il cablaggio interno mal eseguito. Uno sguardo attento, un controllo generale dello stato della macchina e in particolare dei cablaggi elettrici è consigliabile. Serrate tutti i morsetti, controllate i collegamenti e le giunture.
+Non è un aspetto vitale, ma resta comunque importante. Molti utenti segnalano che la loro K40 è arrivata con il cablaggio interno eseguito in modo approssimativo. È quindi consigliabile un controllo accurato dello stato generale della macchina, con particolare attenzione ai cablaggi elettrici. Serrate tutti i morsetti e verificate collegamenti e giunzioni. Un controllo, anche su altre macchine, non necessariamente della famiglia K40, è sempre consigliato.
 
-Insomma un attento controllo al cablaggio elettrico vi mette al riparo da possibili rischi (e guasti) e vi assicura che la vostra K40 (ma vale anche per altri prodotti) sia sicura dal punto di vista elettrico.
+In breve, un controllo accurato del cablaggio elettrico vi protegge da possibili rischi (e guasti) e garantisce che la vostra K40 — come qualsiasi altro prodotto simile — sia sicura dal punto di vista elettrico.
 
 ## Protezione degli occhi
-Un tubo laser CO2 produce un raggio molto stretto di luce infrarossa che normalmente viene completamente riflesso dagli specchi (3 o 4 a seconda delle configurazioni) della macchina. Tuttavia, se qualcosa interrompe questo fascio, il materiale riflettente è danneggiato, l'allineamento degli specchi non corretto, allora anche se una piccola parte del fascio laser finisce negli occhi può risultare dannosa. Si può rimanere accecati quasi istantaneamente e in modo permanente. Se volete vedere alcuni esempi di quanto breve sia l'impulso di luce laser necessario per causare danni gravi, date un'occhiata a [questo video](https://www.youtube.com/watch?v=-wXApAAh8xA).
+Un tubo laser CO2 produce un raggio molto stretto di luce infrarossa che, in condizioni normali, viene completamente riflesso dagli specchi della macchina (3 o 4 a seconda della configurazione). Tuttavia, se qualcosa interrompe il fascio, se il materiale riflettente è danneggiato o se l’allineamento degli specchi non è corretto, anche una piccola porzione del raggio che raggiunge gli occhi può risultare pericolosa. Il rischio di accecamento è quasi istantaneo e permanente. Per capire quanto breve possa essere l’impulso di luce laser necessario a causare danni gravi, potete dare un’occhiata a [questo video](https://www.youtube.com/watch?v=-wXApAAh8xA).
 
-Durante il funzionamento, il tubo produce anche luce non laser in altre frequenze, tra cui l'ultravioletto, che può uscire dal tubo in molte direzioni e riflettersi sugli specchi laser.
+Durante il funzionamento, il tubo produce anche luce non laser a diverse frequenze, inclusa quella ultravioletta, che può fuoriuscire dal tubo in varie direzioni e riflettersi sugli specchi del sistema ottico.
 
-**Nota:** _un altro elemento che rende pericoloso e molto insidioso il fascio di un tubo laser CO2 risiede nella lunghezza d'onda della luce prodotta (sia primaria che secondaria), che risulta invisibile ai nostri occhi._
+**Nota:** _un altro elemento che rende pericoloso e insidioso il fascio di un tubo laser CO2 è la lunghezza d’onda della luce prodotta (sia primaria che secondaria), che risulta invisibile ai nostri occhi._
 
-A seconda dell'intensità del fascio e del materiale che si sta lavorando, la bruciatura creerà un punto **luminoso** sul materiale. Anche con il coperchio abbassato e guardando attraverso la finestra “protettiva”, questo punto estremamente luminoso **può danneggiare** gli occhi. E **non** si tratta nemmeno della luce laser in sé, ma solo dell'effetto che essa ha sul materiale che colpisce. L'intensa luce insomma! 
+A seconda dell’intensità del fascio e del materiale in lavorazione, la bruciatura genera un punto **luminoso** sulla superficie. Anche con il coperchio abbassato e osservando attraverso la finestra “protettiva”, questo punto estremamente brillante **può danneggiare** gli occhi. E non si tratta nemmeno della luce laser in sé, ma dell’intensa luce prodotta dall’interazione del raggio con il materiale.
 
-Tuttavia, se si prendono le dovute precauzioni per proteggere gli occhi, Una CNC laser può essere utilizzato in modo sicuro senza alcun rischio per la vista.
+Tuttavia, adottando le adeguate precauzioni per la protezione degli occhi, una CNC laser può essere utilizzata in modo sicuro e senza rischi per la vista.
 
 ## Fumi
-Alcuni materiali bruciano con fumi sgradevoli. Altri materiali possono emettere fumi veramente tossici, per cui è necessario documentarsi sui materiali in uso per essere certi di conoscerne i rischi. In ogni caso, non devi respirare questi fumi.
+Alcuni materiali producono fumi sgradevoli quando vengono bruciati. Altri possono generare vapori realmente tossici, quindi è fondamentale informarsi sui materiali utilizzati per conoscerne i rischi. In ogni caso, questi fumi non devono essere respirati.
 
-La ventola di aspirazione fornita con la K40 (e con altre macchine laser, si questa stessa fascia di prezzo) è generalmente considerata inadeguata, il tubo di scarico in plastica è fragile e talmente scadente da essere inutile e/o potenzialmente pericoloso.
+La ventola di aspirazione fornita con la K40 (e con altre macchine laser della stessa fascia di prezzo) è generalmente considerata insufficiente; inoltre, il tubo di scarico in plastica è fragile e di qualità talmente bassa da risultare inutile o persino pericoloso.
 
-Tuttavia, se si conoscono i materiali che si stanno bruciando e si migliora l'estrazione dei fumi, la macchina laser (k40 o altro) può essere utilizzata senza il rischio di intossicarsi e senza la diffusione di odori sgradevoli anche se non velenosi.
+Tuttavia, conoscendo i materiali che si stanno lavorando e migliorando il sistema di estrazione dei fumi, la macchina laser può essere utilizzata senza rischi di intossicazione e senza la diffusione di odori sgradevoli, anche quando non sono velenosi.
 
 ## Rischio di incendio
-La lavorazione laser (taglio, incisione, raster) funziona solo perché il raggio laser è sufficientemente caldo da bruciare o fondere/evaporare il materiale. Di solito l'esposizione al livello di calore necessario per ottenere questo risultato è sufficientemente breve e locale da non provocare un incendio grave (anche se è frequente che si verifichi un'eccessiva carbonizzazione a causa di fiamme localizzate intorno al raggio laser), ma è chiaro che esiste il rischio che il materiale si scaldi troppo e prenda fuoco. Se per qualsiasi motivo la testa del laser smette di muoversi mentre il laser continua a funzionare (perché qualcosa si inceppa o perché i motori passo-passo smettono di funzionare), è facile che si sviluppi un incendio che può poi diffondersi al resto della casa. **Il rischio di incendio** di una macchina _specificamente progettata_ per **bruciare non deve essere ignorato**.
+La lavorazione laser (taglio, incisione, raster) è possibile perché il raggio è abbastanza caldo da bruciare, fondere o evaporare il materiale. In genere, l’esposizione al calore necessario è così breve e localizzata da non provocare incendi gravi, anche se piccole fiamme o carbonizzazioni localizzate intorno al punto di incisione sono piuttosto comuni. Tuttavia, esiste sempre il rischio che il materiale si surriscaldi e prenda fuoco.
+
+Se per qualsiasi motivo la testa del laser smette di muoversi mentre il raggio continua a essere emesso (ad esempio per un inceppamento o per l’arresto dei motori passo‑passo), l’incendio può svilupparsi rapidamente e propagarsi anche al resto dell’abitazione. **Il rischio di incendio** di una macchina _progettata appositamente_ per **bruciare materiali non deve essere ignorato**.
 
 ![image](https://user-images.githubusercontent.com/3001893/127776345-35740740-fcf6-4b00-bc83-db9469012b1a.png)
 
 Questi rischi possono essere mitigati da:
 
 * Controllare ogni volta il libero movimento delle guide prima di accendere la CNC laser.
-* Installare un sistema di soppressione degli incendi all'interno della macchina (come le [strisce Kordo](https://www.amazon.com/dp/B086LKHCC4))
-* Installazione di un termofusibile (vedi [WikiPedia](https://it.wikipedia.org/wiki/Termofusibile))
-* Installazione di un rilevatore di fumo domestico al di sopra la macchina.
-* Essere presenti per l'intero periodo della lavorazione/funzionamento
-* Assicurarsi che la macchina sia dotato di un pulsante di arresto di emergenza/interruttore di spegnimento e verificarne regolarmente il funzionamento.
+* Installare un sistema di soppressione degli incendi all’interno della macchina (come le [strisce Kordo](https://www.amazon.com/dp/B086LKHCC4)).
+* Installare un termofusibile (vedi [WikiPedia](https://it.wikipedia.org/wiki/Termofusibile)).
+* Installare un rilevatore di fumo domestico sopra la macchina.
+* Rimanere presenti per l’intera durata della lavorazione/funzionamento.
+* Assicurarsi che la macchina sia dotata di un pulsante di arresto di emergenza/interruttore di spegnimento e verificarne regolarmente il funzionamento.
 * Tenere a portata di mano un estintore a CO2 in buono stato di manutenzione.
-* Tenere a portata di mano un flacone d'acqua (consiglio un nebulizzatore) per soffocare le piccole fiamme che possono carbonizzare il materiale (e che potrebbero trasformarsi in un incendio di grandi dimensioni).
+* Tenere a portata di mano un flacone d’acqua (preferibilmente un nebulizzatore) per spegnere rapidamente piccole fiamme che possono carbonizzare il materiale e potenzialmente trasformarsi in un incendio più serio.
 
 Con le dovute precauzioni, una CNC laser può essere utilizzata senza rischiare di bruciare la casa. 😉
 
 ## Ustioni
-Sebbene l'ustione da laser possa sembrare istintivamente un rischio elevato (o forse il rischio più elevato), un'ustione da laser può essere dolorosa ma è molto meno probabile che crei gravi problemi di salute di lunga durata o la morte. 
+Sebbene le ustioni da laser possano sembrare istintivamente uno dei rischi maggiori, nella pratica sono dolorose ma molto meno probabili rispetto ad altri pericoli gravi, e raramente comportano danni permanenti o rischi letali.
 
-Tuttavia, dato che la luce del tubo laser di una macchina CNC è una luce infrarossa invisibile, è necessario fare attenzione che i vestiti o le parti del corpo non interrompano il raggio laser.
+Tuttavia, poiché la luce emessa dal tubo laser di una CNC è infrarossa e quindi invisibile, è fondamentale evitare che vestiti o parti del corpo intercettino accidentalmente il raggio.
 
-Con le precauzioni di base (come assicurarsi che il coperchio sia sempre chiuso) si dovrebbe essere in grado di utilizzare la macchina senza rischi di ustioni.
+Con le normali precauzioni (come assicurarsi che il coperchio sia sempre chiuso), la macchina può essere utilizzata senza rischi significativi di ustioni.
 
 ## Pagina successiva
-Ci auguriamo che questo vi abbia aiutato a comprendere i rischi potenziali dell'uso di un laser CO2 come il K40. Ora è il momento di [preparare il laser K40](./Pprincipianti:-2.-Preparazione-Hw-K40) per garantire che sia sicuro da usare e per aiutarvi a ottenere risultati di qualità.
-
+Ci auguriamo che questa sezione vi abbia aiutato a comprendere i potenziali rischi legati all’uso di un laser CO2 come il K40. Ora è il momento di [preparare il laser K40](./Pprincipianti:-2.-Preparazione-Hw-K40) per garantirne la sicurezza d’uso e ottenere risultati di qualità.
 Se si desidera tornare all'[indice della sezione principianti](./Principianti:-0.-Index) fare clic su [qui](./Principianti:-0.-Index).
 
 ---
 ### Autori
-Il team di MeerK40t è grato per l'aiuto di @Sophist-UK nella creazione di questa pagina. Se **tu** pensi che possa essere ulteriormente migliorata, sentiti libero di modificare la pagina e di aggiungere il tuo userid a questo elenco. 😃
+Il team di MeerK40t è grato per l'aiuto di @Sophist-UK e @Betaeta nella creazione di questa pagina. Se **tu** pensi che possa essere ulteriormente migliorata, sentiti libero di modificare la pagina e di aggiungere il tuo userid a questo elenco. 😃
