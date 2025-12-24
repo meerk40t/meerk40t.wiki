@@ -17,13 +17,17 @@ I passi seguiti sono:
 
 <img src="https://github.com/user-attachments/assets/d8880cdb-16c9-40f9-8707-a3f3753f1774" width="600" />
 
-## Installazione di MeerK40t
+## Avvio di MeerK40t
 
-Dopo aver scaricato la versione eseguibile stabile, avviare MeerK40t.  
+Dopo aver scaricato la versione eseguibile stabile, posizionare il file in una cartella di proprio gradimento e avviare MeerK40t.  
 È importante verificare che il programma riconosca correttamente la macchina laser: per farlo, aprire il menu **Strumenti**, selezionare **Controllo dispositivi** e quindi la prima voce dell’elenco, che corrisponde al driver installato in precedenza.
 
-In alternativa, è possibile aprire la stessa finestra tramite la riga di comando interna digitando:window open Controller
+In alternativa, è possibile aprire la stessa finestra tramite la riga di comando interna digitando:```window open Controller```
 
+## Avvio Merrk40t dal codice sorgente
+*(da ampliare e sviluppare)*
+* Installazione Python e librerie, configurazione
+* Copia in locale di una versione dei sorgenti
 
 ## Pagina successiva
 Dopo aver installato il driver, il passo successivo nel percorso per principianti consiste nel  
