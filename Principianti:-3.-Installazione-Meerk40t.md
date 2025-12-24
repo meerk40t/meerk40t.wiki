@@ -15,10 +15,10 @@ Per tornare all'[indice dei principianti](./Principianti:-0.-Index), fare clic [
 
 ## Quale versione utilizzare
 Al momento dell’aggiornamento di questo paragrafo erano disponibili diversi rami di MeerK40t:
-* **0.6.x** – la versione precedente di MeerK40t  
-* **0.7.x** – l’ultima versione stabile  
-* **0.7.x.by** – una versione beta della futura release stabile, con piccoli miglioramenti  
-* **0.8.0.bx** – una prima anteprima della prossima versione principale, non adatta all’uso in produzione
+* **0.8.x** – la versione precedente di MeerK40t  
+* **0.9.8.x** – l’ultima versione stabile  
+* **0.9.8.x.by** – una versione beta della futura release stabile, con piccoli miglioramenti  
+* **0.9.9.bx** – una prima anteprima della prossima versione principale, non adatta all’uso in produzione
 
 Gli utenti meno esperti, o chi utilizza MeerK40t per lavorazioni “di produzione” e desidera ridurre al minimo i problemi legati al software, dovrebbero scegliere la versione stabile **0.7.x**.
 
