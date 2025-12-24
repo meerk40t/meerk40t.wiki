@@ -39,5 +39,8 @@ Per tornare all’indice dei principianti, fare clic [qui](./Principianti:-0.-In
 Dopo aver installato il driver, il passo successivo nel percorso per principianti consiste nel  
 [comprendere le basi delle lavorazioni laser](./Principianti:-4.-Nozioni-base-sulle-lavorazioni-laser).
 
-Per tornare all’indice dei principianti, fare clic  
-[qui](./Principianti:-0.-Index).
+Per tornare all’indice dei principianti, fare clic [qui](./Principianti:-0.-Index).
+
+---
+### Autori
+Il team di MeerK40t è grato per l'aiuto di @Betaeta nella creazione di questa pagina. Se **tu** pensi che possa essere ulteriormente migliorata, sentiti libero di modificare la pagina e di aggiungere il tuo userid a questo elenco. 😃
