@@ -33,8 +33,8 @@ In alternativa, è possibile aprire la stessa finestra tramite la riga di comand
 Dopo aver installato il driver, il passo successivo nel percorso per principianti consiste nel  
 [comprendere le basi delle lavorazioni laser](./Principianti:-4.-Nozioni-base-sulle-lavorazioni-laser).
 
-Per tornare all’indice dei principianti, fare clic  
-[qui](./Principianti:-0.-Index).
+Per tornare all’indice dei principianti, fare clic [qui](./Principianti:-0.-Index).
+
 ## Pagina successiva
 Dopo aver installato il driver, il passo successivo nel percorso per principianti consiste nel  
 [comprendere le basi delle lavorazioni laser](./Principianti:-4.-Nozioni-base-sulle-lavorazioni-laser).
