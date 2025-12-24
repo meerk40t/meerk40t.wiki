@@ -2,7 +2,7 @@
 
 Come prima operazione è necessario installare il driver della macchina laser.  
 Di norma il driver è fornito insieme al dispositivo: tuttavia, nel caso in cui non sia disponibile per le versioni più recenti di Windows, è possibile utilizzare **Zadig**, che consente di installare un driver compatibile e risolvere il problema.  
-(Almeno nel mio caso. In caso di problemi si può chiedere supporto alla comunità.)
+(Almeno nel mio caso questa soluzione ha funzionato). In ogni caso, qualora si incontrassero problemi, si può chiedere supporto alla comunità.
 
 I passi seguiti sono:
 
