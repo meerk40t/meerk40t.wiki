@@ -20,7 +20,7 @@ Al momento dell’aggiornamento di questo paragrafo erano disponibili diversi ra
 * **0.9.8.x.by** – una versione beta della futura release stabile, con piccoli miglioramenti  
 * **0.9.9.bx** – una prima anteprima della prossima versione principale, non adatta all’uso in produzione
 
-Gli utenti meno esperti, o chi utilizza MeerK40t per lavorazioni “di produzione” e desidera ridurre al minimo i problemi legati al software, dovrebbero scegliere la versione stabile **0.7.x**.
+Gli utenti meno esperti, o chi utilizza MeerK40t per lavorazioni “di produzione” e desidera ridurre al minimo i problemi legati al software, dovrebbero scegliere la versione stabile **0.9.8**. Comunque controllare sempre [qui](https://github.com/meerk40t/meerk40t/releases/tag/0.9.8100)
 
 ## Binari precompilati
 I binari precompilati sono disponibili all’indirizzo https://github.com/meerk40t/meerk40t/releases.
