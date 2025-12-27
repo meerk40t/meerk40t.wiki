@@ -180,7 +180,7 @@ Esistono diversi fattori che possono compromettere la qualità del taglio o dell
 6. [Messa a fuoco](#messa-a-fuoco)
 7. [Fumo](#fumo)
 8. [Bruciatura / carbonizzazione](#bruciatura-carbonizzazione)
-9. [Riflesso carbonizzato](#riflesso-carbonizzato)
+9. [Carbonizzazione per riflessione](#Carbonizzazione-per-riflessione)
 
 ## Pulizia degli specchi e della lente
 All’arrivo della macchina laser è molto probabile che gli specchi e la lente siano piuttosto sporchi. Se si accende il laser con le parti ottiche contaminate, la sporcizia presente sulla superficie assorbe l’energia del fascio nel punto in cui colpisce specchi o lente. Questo può causare, nel migliore dei casi, macchie di bruciatura e, nei casi peggiori, la rottura degli elementi ottici.
