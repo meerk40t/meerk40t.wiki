@@ -25,9 +25,10 @@ Dopo aver scaricato la versione eseguibile stabile, posizionare il file in una c
 In alternativa, è possibile aprire la stessa finestra tramite la riga di comando interna digitando:```window open Controller```
 
 ## Avvio Merrk40t dal codice sorgente
-*(da ampliare e sviluppare)*
 * Installazione Python e librerie, configurazione
 * Copia in locale di una versione dei sorgenti
+
+Per specifici dettagli si vada alla sezione Installation Guides (versione inglese) ❌ **[DaFare]** [Guida all'istallazione](./Install:-Index)
 
 ## Pagina successiva
 Dopo aver installato il driver, il passo successivo nel percorso per principianti consiste nel  
