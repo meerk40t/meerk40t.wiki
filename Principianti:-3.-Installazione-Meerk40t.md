@@ -6,7 +6,7 @@ Una volta letta e assimilata questa pagina, il passo successivo nella formazione
 
 Se non avete già letto le questioni di sicurezza elencate nella sezione [la sicurezza è importante](./Principianti:-1.-Questioni-di-Sicurezza) e controllato le questioni relative alla sicurezza dell'hardware elencate nelle pagine dedicate alla [preparazione dell'hardware del K40 e non solo](./principianti:-2.-Preparazione-Hw-K40-e-non-solo), vi consigliamo di tornare indietro e leggerle.
 
-Per tornare all'[indice dei principianti](./Principianti:-0.-Index), fare clic [qui](./Principianti:-0.-Index).
+Per tornare all'indice dei principianti, fare clic [qui](./Principianti:-0.-Index).
 
 ## Contenuti
 * [Quale versione utilizzare](#quale-versione-utilizzare)
@@ -29,14 +29,14 @@ Nella maggior parte dei casi è sufficiente scaricare i binari e installarli uti
 
 Sono disponibili istruzioni dettagliate per i seguenti sistemi operativi:
 
-* [ARM: Linux – Raspberry Pi](./Istalla:-Raspberry-Pi)
-* [Intel: Linux – Mint](./Istalla:-Linux-Mint)
-* [Intel: Linux – Ubuntu](./Istalla:-Linux-Ubunt)
-* [Intel: Linux – Ubuntu 18.04.03](./Istalla:-Linux-Ubuntu-18.04.03)
-* [Intel: macOS](./Istalla:-Mac-OSX)
+* ❌ **[DaFare]** [ARM: Linux – Raspberry Pi](./Istalla:-Raspberry-Pi)
+* ❌ **[DaFare]** [Intel: Linux – Mint](./Istalla:-Linux-Mint)
+* ❌ **[DaFare]** [Intel: Linux – Ubuntu](./Istalla:-Linux-Ubunt)
+* ❌ **[DaFare]** [Intel: Linux – Ubuntu 18.04.03](./Istalla:-Linux-Ubuntu-18.04.03)
+* ❌ **[DaFare]** [Intel: macOS](./Istalla:-Mac-OSX)
 * [Intel: Windows](./Istalla:-Windows)
 
-**Da fare:** come si può notare, alcune voci risultano duplicate o non completamente coerenti. Se potete contribuire testando queste istruzioni, segnalando problemi o correggendo parti duplicate o incongruenti, ogni aiuto è benvenuto.
+❌ **[DaAmpliare]** come si può notare, alcune voci risultano duplicate o non completamente coerenti. Se potete contribuire testando queste istruzioni, segnalando problemi o correggendo parti duplicate o incongruenti, ogni aiuto è benvenuto.
 
 **Note:**
 
