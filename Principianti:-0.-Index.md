@@ -6,7 +6,7 @@ Ci auguriamo che il software MeerK40t vi aiuti nel vostro percorso di apprendime
  
 > [!NOTE]
 > La wiki originale inglese, non solo è stata riadatta, talvolta integrata nella versione italiana. Non essendo in possesso di una K40
-> non posso certo fornire indicazioni esatte. Pertanto le pagine italiane si limitano a indicazioni generali evitando per quanto possibile riferimenti a  
+> non posso certo fornire indicazioni esatte. Pertanto le pagine italiane si limitano a indicazioni generali evitando per quanto possibile riferimenti a
 > qualsivoglia specifica macchina. Nel "Footer" il nome dell'autore della versione inglese @Sophist-UK, che ringrazio, ed è ringraziato per la 
 > realizzazione di "quelle" pagine è affiancato con quello dell'autore italiano, appunto perché autore di "queste" pagine (spero nessuno se ne voglia)
 
