@@ -1,5 +1,3 @@
-# Tech: Signals - Comprehensive Guide
-
 ## Overview
 
 The **Signal System** in MeerK40t provides event-driven communication between components in a thread-safe, efficient manner. Unlike channels (which are for continuous message streams), signals are designed for **state changes** and **events** where only the most recent information matters.
