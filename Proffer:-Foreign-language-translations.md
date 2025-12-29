@@ -96,4 +96,4 @@ eg ``python translate.py``
 - This creates a couple of new ``delta_xx.po`` files with the new strings
 - If i am not familiar with the language (and that is true for most of them) i open one after the another and do ask github copilot (in agent mode) to deal with them: **this is a file with msgid/msgstr pairs in gnu gettext format. Please translate all untranslated entries into Xxxxx. Please use the appropriate terminology for a laser engraving software. Leave all strings in curly brackets as is.** 
 - I then run ``python translate.py --integrate`` to integrate the content of the delta_xx.po files to the corresponding locale meerk40t.po file and to create the translated meerk40t.mo file
-- These updated meerk40t.po / meerk40t.mo pair can then be provide via a pull request for upstream integration
+- These updated meerk40t.po / meerk40t.mo pairs can then be provided for upstream integration via a pull request.
