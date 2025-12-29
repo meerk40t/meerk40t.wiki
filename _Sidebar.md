@@ -57,7 +57,11 @@ Incomplete Documentation about the new release of meerk40t with some insights ab
 * [The new GUI](./V0.8-New-GUI)
 * [New GUI-Features](./V0.8-New-Features)
 
-## Proffer aid
+## How to interact / control with MeerK40t remotely
+* [Web Interface](./Remote:-Web-Interface)
+* [Telnet](./Remote:-Telnet)
+
+## How to support and contribute
 We would welcome your help to deliver an even better experience.
 * [So you want to contribute](./Proffer:-Help-wanted)
 * [Helping with the Wiki](./Tech:-Creating-a-wiki-page)
