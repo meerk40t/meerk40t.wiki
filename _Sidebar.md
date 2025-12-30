@@ -57,7 +57,7 @@ Incomplete Documentation about the new release of meerk40t with some insights ab
 * [The new GUI](./V0.8-New-GUI)
 * [New GUI-Features](./V0.8-New-Features)
 
-## How to interact / control with MeerK40t remotely
+## How to interact with / control MeerK40t remotely
 * [Web Interface](./Remote:-Web-Interface)
 * [Telnet](./Remote:-Telnet)
 
