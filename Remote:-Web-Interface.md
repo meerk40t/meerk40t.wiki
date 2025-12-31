@@ -34,8 +34,6 @@ The web interface provides:
 
 1. Open MeerK40t
 2. Navigate to **Menu → Network → Web Server**
-3. Configure the port and bind address if needed
-4. Click **Start Server**
 
 ### From the Console
 
