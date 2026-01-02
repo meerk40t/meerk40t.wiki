@@ -77,6 +77,99 @@ speed = settings.read_persistent(int, "LaserSettings", "max_speed", 100)
 
 ---
 
+## Example snippet
+```
+[/]
+# Main program settings
+inkscape_path = 
+svg_not_supported = 0
+update_check = 1
+update_frequency = 1
+check_for_betas = False
+print_shutdown = False
+preferred_device = lhystudios
+activated_device = grbl
+
+[space]
+
+- origin_x = 0.0
+- origin_y = 0.0
+- right_positive = True
+
+[elements]
+# Generic settings for element behaviour
+use_undo = True
+undo_levels = 20
+classify_new = True
+...
+
+[planner]
+# Planner settings
+do_optimization = True
+auto_spooler = True
+opt_raster_optimisation = True
+...
+
+[lhystudios]
+# Configuration for a K40 device
+registered_path = provider/device/lhystudios
+name = LihuiyuDevice
+extension = egv
+...
+
+[themes]
+# Appearance settings
+forced_theme = light
+
+[colors]
+# UI Color valuesra
+manipulation = #A07FA0
+manipulation_handle = #A07FA0
+laserpath = #FF000040
+...
+
+[camera/0]
+# Settings for camera no 0 in the system
+width = 640
+height = 480
+fps = 30
+...
+
+[newly]
+# configuration for a newly device
+registered_path = provider/device/newly
+name = newly
+extension = hpgl
+
+[grbl]
+# configuration for a grbl device
+registered_path = provider/device/grbl
+name = GRBLDevice
+extension = gcode
+...
+
+[window/windowname]
+# section per window storing dimension and position
+width = 765
+height = 769
+x = 583
+y = 200
+
+[keymap] 
+# (command mappings)
+right = translate 1mm 0
+left = translate -1mm 0
+up = translate 0 -1mm
+...
+
+[alias]
++scale_up = .timerscale_up 0 0.1 .scale 1.02
++translate_right = .timertranslate_right 0 0.1 translate 1mm 0
+burn = planz clear copy preprocess validate blob preopt optimize spool
+...
+```
+---
+
 ## Where to look in the codebase 🔎
 - `meerk40t/kernel/settings.py` — implementation details for INI parsing, typed reads/writes, derivable sections and backups
 - `meerk40t/kernel/kernel.py` — Kernel initialization creates the primary `<profile>.cfg` via `Settings`
