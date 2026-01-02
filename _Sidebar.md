@@ -85,6 +85,8 @@ How some Meerk40t internals work for developers.
 * [Modules](./Tech:-Modules)
 * [Newlydraw Commands](./Tech:-Newlydraw-Commands)
 * [Persistent settings](./Tech:-Persistence-Settings)
+  - [Generic configuration](Tech:-Settings-‐-MeerK40ts-config-file)
+  - [Material Manager aka operation settings](Tech:-Settings-‐-Material-Library---Operation-storage)
 * [Plugins](./Tech:-Plugins)
 * [Plugin API examples](./Tech:-Plugin-API-examples)
 * [Registered objects](./Tech:-Registered-objects)
