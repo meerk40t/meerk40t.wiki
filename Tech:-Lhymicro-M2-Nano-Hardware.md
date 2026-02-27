@@ -25,12 +25,12 @@ The 8051 processor has 128 bytes of memory. With 30 byte packets this is enough 
 #### LHY Chip Pin Connections
 |Pin|Description||Pin|Description|
 |---|---|-|---|---|
-|1|HC-14, 13||23|CH341, 8, SLCT
-|2|A4988 X axis, 19||24|CH341, 1, RST#
-|3|A4988 y axis, 19||25|CH341, 25, WR#
-|4|A4988 x/y axis, 12++||26|CH341, 7, INT#
+|1|HC-13, A4988 ENABLE||23|CH341, 8, SLCT
+|2|A4988 X axis, 19 DIR||24|CH341, 1, RST#
+|3|A4988 Y axis, 19 DIR||25|CH341, 25, WR#
+|4|A4988 X+Y axis, 12 RESET||26|CH341, 7, INT#
 |5|ACTIVE Port Rx||27|-|
-|6|Ex+||28|-
+|6|Ex+ Job active signal||28|-
 |7|ACTIVE Port Tx||29|-
 |8|CH341, 4, DS#||30|CH341, 22, D7
 |9|CH341, 6, PEMP||31|CH341, 21, D6
@@ -42,12 +42,16 @@ The 8051 processor has 128 bytes of memory. With 30 byte packets this is enough 
 |14|-||36|CH341, 16, D1
 |15|-||37|CH341, 15, D0
 |16|GND||38|VDD
-|17|-||39|10k resistor -> W1A (Laser?)
-|18|-||40|HC-14, 2
-|19|-||41|HC-14, 6 ?
-|20|-||42|HC-14, 3
-|21|-||43|HC-14, 9
-|22|3.9k resistor -> CH341, 1, ACT#||44|HC-14, 11
+|17|-||39|A4988 X+Y 17 REF (via W1A)
+|18|-||40|HC-14, 2 Y-LIMIT
+|19|-||41|HC-14, 6 X-LIMIT
+|20|-||42|HC-14, 3 TL and LO (LASER Output via W1A Mosfet)
+|21|-||43|HC-14, 9 A4988 16 X-STEP
+|22|3.9k resistor -> CH341, 1, ACT#||44|HC-14, 11 A4988 16 Y-STEP
+
+Notes:
+- Both TL and LO are LASER outputs connected to the same mcu pin. Both are protected by a shared TVS diode but only the LO pin is protected by a fuse (M2:9 board 2018.01.08 with 78L05 present)
+- Pin 39 appears to be used to set the VREF for stepper current to zero - presumably this is for "releasing" the axes so they can be manually moved.
 
 #### Bit allocation
 * Bit7-Bit0<==>D7-D0 
